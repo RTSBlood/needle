@@ -1,0 +1,73 @@
+# Builds the signed APKs of a version and publishes them as a release, when a tag named
+# "v<version>" is pushed. The keystore and its passwords come from the secrets of the
+# repository (see CONTRIBUTING.md); nothing of them is ever in the sources.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Check that the tag is the version of the app
+        run: |
+          version="${TAG#v}"
+          grep --quiet "^version = \"$version\"$" Cargo.toml || { echo "Cargo.toml is not at version $version"; exit 1; }
+          grep --quiet "versionName = \"$version\"" app/android/app/build.gradle.kts || { echo "build.gradle.kts is not at version $version"; exit 1; }
+          grep --quiet "^## \[$version\]" CHANGELOG.md || { echo "CHANGELOG.md has no section for version $version"; exit 1; }
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
+        with:
+          gradle-version: "9.9.3"
+
+      - name: Install the Rust target, cargo-ndk and the Android NDK
+        run: |
+          rustup toolchain install stable --profile minimal --no-self-update && rustup default stable
+          rustup target add aarch64-linux-android
+          cargo install --locked cargo-ndk@4.1.2
+          # "yes" answers any licence question. It is cut off when sdkmanager ends, which must
+          # not count as a failure of the step: hence "|| true".
+          (yes || true) | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-36" "build-tools;36.0.0" "ndk;30.0.16248370" > /dev/null
+
+      - name: Build and sign both variants
+        env:
+          KEYSTORE_BASE64: ${{ secrets.NEEDLE_KEYSTORE_BASE64 }}
+          NEEDLE_KEYSTORE_PASSWORD: ${{ secrets.NEEDLE_KEYSTORE_PASSWORD }}
+          NEEDLE_KEY_ALIAS: ${{ secrets.NEEDLE_KEY_ALIAS }}
+          NEEDLE_KEY_PASSWORD: ${{ secrets.NEEDLE_KEY_PASSWORD }}
+        run: |
+          [ -n "$KEYSTORE_BASE64" ] || { echo "The signing secrets are not set: see CONTRIBUTING.md"; exit 1; }
+          export NEEDLE_KEYSTORE_FILE="$RUNNER_TEMP/release.keystore"
+          printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$NEEDLE_KEYSTORE_FILE"
+          gradle -p app/android :app:assembleFullRelease :app:assembleOfflineRelease
+          rm "$NEEDLE_KEYSTORE_FILE"
+
+      - name: Publish the release
+        run: |
+          version="${TAG#v}"
+          mkdir release
+          cp app/android/app/build/outputs/apk/full/release/app-full-release.apk "release/needle-$version.apk"
+          cp app/android/app/build/outputs/apk/offline/release/app-offline-release.apk "release/needle-$version-offline.apk"
+          (cd release && sha256sum -- *.apk > SHA256SUMS)
+          # The notes are the section of the version in the changelog.
+          awk -v heading="## [$version]" 'index($0, heading) == 1 { found = 1; next } /^## \[/ { found = 0 } found' CHANGELOG.md > notes.md
+          gh release create "$TAG" --title "Needle $version" --notes-file notes.md release/*

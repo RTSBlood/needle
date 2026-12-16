@@ -1,0 +1,92 @@
+# Checks every push and pull request: formatting, lints, tests, the licences and advisories of
+# the dependencies, and that both variants of the Android app build.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Install the current Rust toolchain
+        run: rustup toolchain install stable --profile minimal --component rustfmt,clippy --no-self-update && rustup default stable
+
+      # What the windowing and font libraries of the desktop simulator are built against.
+      - name: Install the system libraries of the simulator
+        run: sudo apt-get update && sudo apt-get install --yes libfontconfig1-dev libfreetype-dev libxkbcommon-dev libwayland-dev libegl1-mesa-dev
+
+      - name: Formatting
+        run: cargo fmt --all --check
+
+      # The second line is the variant without network access.
+      - name: Lints
+        run: |
+          cargo clippy --locked --workspace --all-targets -- -D warnings
+          cargo clippy --locked -p needle-app -p needle-core --no-default-features --all-targets -- -D warnings
+
+      - name: Tests
+        run: cargo test --locked --workspace
+
+  dependencies:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Install the current Rust toolchain, cargo-deny and cargo-audit
+        run: |
+          rustup toolchain install stable --profile minimal --no-self-update && rustup default stable
+          cargo install --locked cargo-deny cargo-audit
+
+      - name: Licences, sources and advisories
+        run: |
+          cargo deny check
+          cargo audit
+
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
+        with:
+          gradle-version: "9.9.3"
+
+      - name: Install the Rust target, cargo-ndk and the Android NDK
+        run: |
+          rustup toolchain install stable --profile minimal --no-self-update && rustup default stable
+          rustup target add aarch64-linux-android
+          cargo install --locked cargo-ndk@4.1.2
+          # "yes" answers any licence question. It is cut off when sdkmanager ends, which must
+          # not count as a failure of the step: hence "|| true".
+          (yes || true) | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-36" "build-tools;36.0.0" "ndk;30.0.16248370" > /dev/null
+
+      # Without a keystore the APKs are unsigned: this only proves that they build.
+      - name: Build both variants
+        run: gradle -p app/android :app:assembleFullRelease :app:assembleOfflineRelease
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: unsigned-apks
+          path: app/android/app/build/outputs/apk/*/release/*.apk
+          if-no-files-found: error
