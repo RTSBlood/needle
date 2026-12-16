@@ -1,0 +1,4983 @@
+{
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "areas": [
+    {
+      "id": "europe",
+      "name": "Europe",
+      "names": {
+        "ar": "أوروبا",
+        "de": "Europa",
+        "es": "Europa",
+        "hi": "यूरोप",
+        "it": "Europa",
+        "ja": "ヨーロッパ",
+        "nl": "Europa",
+        "pt": "Europa",
+        "ru": "Европа",
+        "tr": "Avrupa",
+        "zh": "欧洲"
+      },
+      "kind": "continent"
+    },
+    {
+      "id": "europe/albania",
+      "parent": "europe",
+      "name": "Albania",
+      "names": {
+        "ar": "ألبانيا",
+        "de": "Albanien",
+        "fr": "Albanie",
+        "hi": "अल्बानिया",
+        "ja": "アルバニア",
+        "nl": "Albanië",
+        "pt": "Albânia",
+        "ru": "Албания",
+        "tr": "Arnavutluk",
+        "zh": "阿爾巴尼亞"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/albania/albania-latest.osm.pbf"
+    },
+    {
+      "id": "europe/andorra",
+      "parent": "europe",
+      "name": "Andorra",
+      "names": {
+        "ar": "أندورا",
+        "fr": "Andorre",
+        "hi": "अण्डोरा",
+        "ja": "アンドラ",
+        "ru": "Андорра",
+        "zh": "安道尔"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/andorra/andorra-latest.osm.pbf"
+    },
+    {
+      "id": "europe/austria",
+      "parent": "europe",
+      "name": "Austria",
+      "names": {
+        "ar": "النمسا",
+        "de": "Österreich",
+        "fr": "Autriche",
+        "hi": "ऑस्ट्रिया",
+        "ja": "オーストリア",
+        "nl": "Oostenrijk",
+        "pt": "Áustria",
+        "ru": "Австрия",
+        "tr": "Avusturya",
+        "zh": "奧地利"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/austria/austria-latest.osm.pbf"
+    },
+    {
+      "id": "europe/belarus",
+      "parent": "europe",
+      "name": "Belarus",
+      "names": {
+        "ar": "بيلاروس",
+        "es": "Bielorrusia",
+        "fr": "Biélorussie",
+        "hi": "बेलारूस",
+        "it": "Bielorussia",
+        "ja": "ベラルーシ",
+        "nl": "Wit-Rusland",
+        "pt": "Bielorrússia",
+        "ru": "Беларусь",
+        "zh": "白俄羅斯"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/belarus/belarus-latest.osm.pbf"
+    },
+    {
+      "id": "europe/belgium",
+      "parent": "europe",
+      "name": "Belgium",
+      "names": {
+        "ar": "بلجيكا",
+        "de": "Belgien",
+        "es": "Bélgica",
+        "fr": "Belgique",
+        "hi": "बेल्जियम",
+        "it": "Belgio",
+        "ja": "ベルギー",
+        "nl": "België",
+        "pt": "Bélgica",
+        "ru": "Бельгия",
+        "tr": "Belçika",
+        "zh": "比利時"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/belgium/belgium-latest.osm.pbf"
+    },
+    {
+      "id": "europe/bosnia-herzegovina",
+      "parent": "europe",
+      "name": "Bosnia-Herzegovina",
+      "names": {
+        "ar": "البوسنة والهرسك",
+        "de": "Bosnien und Herzegowina",
+        "en": "Bosnia and Herzegovina",
+        "es": "Bosnia y Herzegovina",
+        "fr": "Bosnie-Herzégovine",
+        "hi": "बोस्निया और हर्ज़ेगोविना",
+        "it": "Bosnia ed Erzegovina",
+        "ja": "ボスニア・ヘルツェゴビナ",
+        "nl": "Bosnië en Herzegovina",
+        "pt": "Bósnia e Herzegovina",
+        "ru": "Босния и Герцеговина",
+        "tr": "Bosna Hersek",
+        "zh": "波斯尼亚和黑塞哥维那"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/bosnia-herzegovina/bosnia-herzegovina-latest.osm.pbf"
+    },
+    {
+      "id": "europe/bulgaria",
+      "parent": "europe",
+      "name": "Bulgaria",
+      "names": {
+        "ar": "بلغاريا",
+        "de": "Bulgarien",
+        "fr": "Bulgarie",
+        "hi": "बुल्गारिया",
+        "ja": "ブルガリア",
+        "nl": "Bulgarije",
+        "pt": "Bulgária",
+        "ru": "Болгария",
+        "tr": "Bulgaristan",
+        "zh": "保加利亚"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/bulgaria/bulgaria-latest.osm.pbf"
+    },
+    {
+      "id": "europe/croatia",
+      "parent": "europe",
+      "name": "Croatia",
+      "names": {
+        "ar": "كرواتيا",
+        "de": "Kroatien",
+        "es": "Croacia",
+        "fr": "Croatie",
+        "hi": "क्रोएशिया",
+        "it": "Croazia",
+        "ja": "クロアチア",
+        "nl": "Kroatië",
+        "pt": "Croácia",
+        "ru": "Хорватия",
+        "tr": "Hırvatistan",
+        "zh": "克羅地亞"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/croatia/croatia-latest.osm.pbf"
+    },
+    {
+      "id": "europe/cyprus",
+      "parent": "europe",
+      "name": "Cyprus",
+      "names": {
+        "ar": "قبرص",
+        "de": "Zypern",
+        "es": "Isla de Chipre",
+        "fr": "Chypre",
+        "hi": "साइप्रस",
+        "it": "Cipro",
+        "ja": "キプロス島",
+        "pt": "Chipre",
+        "ru": "Кипр",
+        "tr": "Kıbrıs",
+        "zh": "塞浦路斯島"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/cyprus/cyprus-latest.osm.pbf"
+    },
+    {
+      "id": "europe/czech-republic",
+      "parent": "europe",
+      "name": "Czech Republic",
+      "names": {
+        "ar": "جمهورية التشيك",
+        "de": "Tschechien",
+        "es": "República Checa",
+        "fr": "Tchéquie",
+        "hi": "चेक गणराज्य",
+        "it": "Repubblica Ceca",
+        "ja": "チェコ共和国",
+        "nl": "Tsjechië",
+        "pt": "Chéquia",
+        "ru": "Чехия",
+        "tr": "Çekya",
+        "zh": "捷克"
+      },
+      "kind": "country"
+    },
+    {
+      "id": "europe/czech-republic/jihocesky",
+      "parent": "europe/czech-republic",
+      "name": "Jihočeský kraj",
+      "names": {
+        "ar": "إقليم جنوب بوهيميا",
+        "en": "South Bohemian Region",
+        "es": "Región de Bohemia Meridional",
+        "fr": "Bohême-du-Sud",
+        "hi": "दक्षिण बोहेमियाई क्षेत्र",
+        "it": "Boemia Meridionale",
+        "ja": "南ボヘミア州",
+        "nl": "Zuid-Bohemen",
+        "pt": "Boêmia do Sul",
+        "ru": "Южночешский край",
+        "tr": "Güney Bohemya ili",
+        "zh": "南捷克州"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/czech-republic/jihocesky/jihocesky-latest.osm.pbf"
+    },
+    {
+      "id": "europe/czech-republic/jihomoravsky",
+      "parent": "europe/czech-republic",
+      "name": "Jihomoravský kraj",
+      "names": {
+        "ar": "إقليم جنوب مورافيا",
+        "en": "South Moravian Region",
+        "es": "Región de Moravia Meridional",
+        "fr": "Moravie-du-Sud",
+        "hi": "दक्षिण मोरावियाई क्षेत्र",
+        "it": "Moravia Meridionale",
+        "ja": "南モラヴィア州",
+        "nl": "Zuid-Moravië",
+        "pt": "Morávia do Sul",
+        "ru": "Южноморавский край",
+        "tr": "Güney Moravya ili",
+        "zh": "南摩拉維亞州"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/czech-republic/jihomoravsky/jihomoravsky-latest.osm.pbf"
+    },
+    {
+      "id": "europe/czech-republic/karlovarsky",
+      "parent": "europe/czech-republic",
+      "name": "Karlovarský kraj",
+      "names": {
+        "ar": "إقليم كارلوفي فاري",
+        "en": "Karlovy Vary Region",
+        "es": "Región de Karlovy Vary",
+        "fr": "Karlovy Vary",
+        "hi": "कार्लोवी वारी क्षेत्र",
+        "it": "regione di Karlovy Vary",
+        "ja": "カルロヴィ・ヴァリ州",
+        "nl": "Karlsbad",
+        "pt": "Karlovy Vary",
+        "ru": "Карловарский край",
+        "tr": "Karlovy Vary ili",
+        "zh": "卡羅維發利州"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/czech-republic/karlovarsky/karlovarsky-latest.osm.pbf"
+    },
+    {
+      "id": "europe/czech-republic/kralovehradecky",
+      "parent": "europe/czech-republic",
+      "name": "Královéhradecký kraj",
+      "names": {
+        "ar": "إقليم هرادتس كرالوفه",
+        "en": "Hradec Králové Region",
+        "es": "Región de Hradec Králové",
+        "fr": "région de Hradec Králové",
+        "hi": "ह्रादेत्स क्रालोवे क्षेत्र",
+        "it": "regione di Hradec Králové",
+        "ja": "フラデツ・クラーロヴェー州",
+        "nl": "Hradec Králové",
+        "pt": "Hradec Králové",
+        "ru": "Краловеградецкий край",
+        "tr": "Hradec Králové ili",
+        "zh": "赫拉德茨-克拉洛韋州"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/czech-republic/kralovehradecky/kralovehradecky-latest.osm.pbf"
+    },
+    {
+      "id": "europe/czech-republic/liberecky",
+      "parent": "europe/czech-republic",
+      "name": "Liberecký kraj",
+      "names": {
+        "ar": "إقليم ليبيريتس",
+        "en": "Liberec Region",
+        "es": "Región de Liberec",
+        "fr": "région de Liberec",
+        "hi": "लिबेरेत्स क्षेत्र",
+        "it": "regione di Liberec",
+        "ja": "リベレツ州",
+        "nl": "Liberec",
+        "pt": "Liberec",
+        "ru": "Либерецкий край",
+        "tr": "Liberec Bölgesi",
+        "zh": "利贝雷茨州"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/czech-republic/liberecky/liberecky-latest.osm.pbf"
+    },
+    {
+      "id": "europe/czech-republic/moravskoslezky",
+      "parent": "europe/czech-republic",
+      "name": "Moravskoslezský kraj",
+      "names": {
+        "ar": "إقليم مورافيا-سيليزيا",
+        "en": "Moravian-Silesian Region",
+        "es": "Región de Moravia-Silesia",
+        "fr": "Moravie-Silésie",
+        "hi": "मोरावियाई-साइलेशियाई क्षेत्र",
+        "it": "regione di Moravia-Slesia",
+        "ja": "モラヴィア・スレスコ州",
+        "nl": "Moravië-Silezië",
+        "pt": "Morávia-Silésia",
+        "ru": "Моравско-Силезский край",
+        "tr": "Moravya-Silezya Bölgesi",
+        "zh": "摩拉维亚-西里西亚州"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/czech-republic/moravskoslezky/moravskoslezky-latest.osm.pbf"
+    },
+    {
+      "id": "europe/czech-republic/olomoucky",
+      "parent": "europe/czech-republic",
+      "name": "Olomoucký kraj",
+      "names": {
+        "ar": "إقليم أولوموتس",
+        "en": "Olomouc Region",
+        "es": "Región de Olomouc",
+        "fr": "Olomouc",
+        "hi": "ओलोमोउत्स क्षेत्र",
+        "it": "regione di Olomouc",
+        "ja": "オロモウツ州",
+        "nl": "Olomouc",
+        "pt": "Olomouc",
+        "ru": "Оломоуцкий край",
+        "tr": "Olomuc Bölgesi",
+        "zh": "奥洛莫乌茨州"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/czech-republic/olomoucky/olomoucky-latest.osm.pbf"
+    },
+    {
+      "id": "europe/czech-republic/pardubicky",
+      "parent": "europe/czech-republic",
+      "name": "Pardubický kraj",
+      "names": {
+        "ar": "إقليم باردوبيتسه",
+        "en": "Pardubice Region",
+        "es": "Región de Pardubice",
+        "fr": "Pardubice",
+        "hi": "पार्दुबित्से क्षेत्र",
+        "it": "regione di Pardubice",
+        "ja": "パルドゥビツェ州",
+        "nl": "Pardubice",
+        "pt": "Pardubice",
+        "ru": "Пардубицкий край",
+        "tr": "Pardubice Bölgesi",
+        "zh": "帕爾杜比采州"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/czech-republic/pardubicky/pardubicky-latest.osm.pbf"
+    },
+    {
+      "id": "europe/czech-republic/plzensky",
+      "parent": "europe/czech-republic",
+      "name": "Plzeňský kraj",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/czech-republic/plzensky/plzensky-latest.osm.pbf"
+    },
+    {
+      "id": "europe/czech-republic/praha",
+      "parent": "europe/czech-republic",
+      "name": "Praha",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/czech-republic/praha/praha-latest.osm.pbf"
+    },
+    {
+      "id": "europe/czech-republic/stredocesky",
+      "parent": "europe/czech-republic",
+      "name": "Středočeský kraj (with Praha)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/czech-republic/stredocesky/stredocesky-latest.osm.pbf"
+    },
+    {
+      "id": "europe/czech-republic/ustecky",
+      "parent": "europe/czech-republic",
+      "name": "Ústecký kraj",
+      "names": {
+        "ar": "إقليم أوستي ناد لابم",
+        "en": "Ústí nad Labem Region",
+        "es": "Región de Ústí nad Labem",
+        "fr": "région d'Ústí nad Labem",
+        "hi": "ऊस्ती नाद लाबेम क्षेत्र",
+        "it": "regione di Ústí nad Labem",
+        "ja": "ウースチー州",
+        "nl": "Ústí nad Labem",
+        "pt": "Ústí nad Labem",
+        "ru": "Устецкий край",
+        "tr": "Ústí nad Labem",
+        "zh": "烏斯季州"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/czech-republic/ustecky/ustecky-latest.osm.pbf"
+    },
+    {
+      "id": "europe/czech-republic/vysocina",
+      "parent": "europe/czech-republic",
+      "name": "Kraj Vysočina",
+      "names": {
+        "ar": "إقليم فيسوتشنا",
+        "en": "Vysočina Region",
+        "es": "Región de Vysočina",
+        "fr": "Vysočina",
+        "hi": "विसोचिना क्षेत्र",
+        "it": "regione di Vysočina",
+        "ja": "ヴィソチナ州",
+        "nl": "Vysočina",
+        "pt": "Vysočina",
+        "ru": "Высочина",
+        "tr": "Vysocina Bölgesi",
+        "zh": "维索奇纳州"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/czech-republic/vysocina/vysocina-latest.osm.pbf"
+    },
+    {
+      "id": "europe/czech-republic/zlinsky",
+      "parent": "europe/czech-republic",
+      "name": "Zlínský kraj",
+      "names": {
+        "ar": "إقليم زلين",
+        "en": "Zlín Region",
+        "es": "Región de Zlín",
+        "fr": "Zlín",
+        "hi": "ज़्लीन क्षेत्र",
+        "it": "regione di Zlín",
+        "ja": "ズリーン州",
+        "nl": "Zlín",
+        "pt": "Zlín",
+        "ru": "Злинский край",
+        "tr": "Zlin Bölgesi",
+        "zh": "兹林州"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/czech-republic/zlinsky/zlinsky-latest.osm.pbf"
+    },
+    {
+      "id": "europe/denmark",
+      "parent": "europe",
+      "name": "Denmark",
+      "names": {
+        "ar": "الدنمارك",
+        "de": "Dänemark",
+        "es": "Dinamarca",
+        "fr": "Danemark",
+        "hi": "डेनमार्क",
+        "it": "Danimarca",
+        "ja": "デンマーク",
+        "nl": "Denemarken",
+        "pt": "Dinamarca",
+        "ru": "Дания",
+        "tr": "Danimarka",
+        "zh": "丹麥"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/denmark/denmark-latest.osm.pbf"
+    },
+    {
+      "id": "europe/estonia",
+      "parent": "europe",
+      "name": "Estonia",
+      "names": {
+        "ar": "إستونيا",
+        "de": "Estland",
+        "fr": "Estonie",
+        "hi": "एस्टोनिया",
+        "ja": "エストニア",
+        "nl": "Estland",
+        "pt": "Estónia",
+        "ru": "Эстония",
+        "tr": "Estonya",
+        "zh": "愛沙尼亞"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/estonia/estonia-latest.osm.pbf"
+    },
+    {
+      "id": "europe/faroe-islands",
+      "parent": "europe",
+      "name": "Faroe Islands",
+      "names": {
+        "ar": "جزر فارو",
+        "de": "Färöer",
+        "es": "Islas Feroe",
+        "fr": "îles Féroé",
+        "hi": "फ़रो द्वीपसमूह",
+        "it": "Fær Øer",
+        "ja": "フェロー諸島",
+        "nl": "Faeröer",
+        "pt": "Ilhas Feroe",
+        "ru": "Фарерские острова",
+        "tr": "Faroe Adaları",
+        "zh": "法罗群岛"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/faroe-islands/faroe-islands-latest.osm.pbf"
+    },
+    {
+      "id": "europe/finland",
+      "parent": "europe",
+      "name": "Finland",
+      "names": {
+        "ar": "فنلندا",
+        "de": "Finnland",
+        "es": "Finlandia",
+        "fr": "Finlande",
+        "hi": "फ़िनलैण्ड",
+        "it": "Finlandia",
+        "ja": "フィンランド",
+        "pt": "Finlândia",
+        "ru": "Финляндия",
+        "tr": "Finlandiya",
+        "zh": "芬蘭"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/finland/finland-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france",
+      "parent": "europe",
+      "name": "France",
+      "names": {
+        "ar": "فرنسا",
+        "de": "Frankreich",
+        "es": "Francia",
+        "hi": "फ़्रान्स",
+        "it": "Francia",
+        "ja": "フランス",
+        "nl": "Frankrijk",
+        "pt": "França",
+        "ru": "Франция",
+        "tr": "Fransa",
+        "zh": "法國"
+      },
+      "kind": "country"
+    },
+    {
+      "id": "europe/france/alsace",
+      "parent": "europe/france",
+      "name": "Alsace",
+      "names": {
+        "ar": "ألزس",
+        "de": "Elsass",
+        "es": "Alsacia",
+        "hi": "अलज़ास",
+        "it": "Alsazia",
+        "ja": "アルザス地域圏",
+        "nl": "Elzas",
+        "pt": "Alsácia",
+        "ru": "Эльзас",
+        "tr": "Alsas",
+        "zh": "阿尔萨斯"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/alsace/alsace-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/alsace/bas-rhin",
+      "parent": "europe/france/alsace",
+      "name": "Bas-Rhin",
+      "names": {
+        "ar": "الراين الأسفل",
+        "es": "Bajo Rin",
+        "hi": "बा-रें",
+        "it": "Basso Reno",
+        "ja": "バ＝ラン県",
+        "pt": "Baixo Reno",
+        "ru": "Нижний Рейн",
+        "zh": "下萊茵省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/alsace/bas_rhin.osm.pbf"
+    },
+    {
+      "id": "europe/france/alsace/haut-rhin",
+      "parent": "europe/france/alsace",
+      "name": "Haut-Rhin",
+      "names": {
+        "ar": "الراين الأعلى",
+        "de": "Département Haut-Rhin",
+        "es": "Alto Rin",
+        "hi": "ओत-रें",
+        "it": "Alto Reno",
+        "ja": "オー＝ラン県",
+        "pt": "Alto Reno",
+        "ru": "Верхний Рейн",
+        "zh": "上莱茵省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/alsace/haut_rhin.osm.pbf"
+    },
+    {
+      "id": "europe/france/aquitaine",
+      "parent": "europe/france",
+      "name": "Aquitaine",
+      "names": {
+        "ar": "أقطانية",
+        "de": "Aquitanien",
+        "es": "Aquitania",
+        "hi": "अकितेन",
+        "it": "Aquitania",
+        "ja": "アキテーヌ地域圏",
+        "nl": "Aquitanië",
+        "pt": "Aquitânia",
+        "ru": "Аквитания",
+        "tr": "Akitanya",
+        "zh": "阿基坦"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/aquitaine/aquitaine-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/aquitaine/dordogne",
+      "parent": "europe/france/aquitaine",
+      "name": "Dordogne",
+      "names": {
+        "ar": "دردنية",
+        "es": "Dordoña",
+        "hi": "दोर्दोन्य",
+        "it": "Dordogna",
+        "ja": "ドルドーニュ県",
+        "pt": "Dordonha",
+        "ru": "Дордонь",
+        "zh": "多爾多涅省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/aquitaine/dordogne.osm.pbf"
+    },
+    {
+      "id": "europe/france/aquitaine/gironde",
+      "parent": "europe/france/aquitaine",
+      "name": "Gironde",
+      "names": {
+        "ar": "جرندة",
+        "es": "Gironda",
+        "hi": "जिरोंद",
+        "it": "Gironda",
+        "ja": "ジロンド県",
+        "pt": "Gironda",
+        "ru": "Жиронда",
+        "zh": "吉倫特省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/aquitaine/gironde.osm.pbf"
+    },
+    {
+      "id": "europe/france/aquitaine/landes",
+      "parent": "europe/france/aquitaine",
+      "name": "Landes",
+      "names": {
+        "ar": "لاند",
+        "de": "Département Landes",
+        "es": "Landas",
+        "hi": "लाँद",
+        "ja": "ランド県",
+        "ru": "Ланды",
+        "zh": "朗德省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/aquitaine/landes.osm.pbf"
+    },
+    {
+      "id": "europe/france/aquitaine/lot-et-garonne",
+      "parent": "europe/france/aquitaine",
+      "name": "Lot-et-Garonne",
+      "names": {
+        "ar": "لوت وغارون",
+        "de": "Département Lot-et-Garonne",
+        "es": "Lot y Garona",
+        "hi": "लोत-ए-गारोन",
+        "it": "Lot e Garonna",
+        "ja": "ロット＝エ＝ガロンヌ県",
+        "pt": "Lot e Garona",
+        "ru": "Ло и Гаронна",
+        "zh": "洛特-加龍省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/aquitaine/lot_et_garonne.osm.pbf"
+    },
+    {
+      "id": "europe/france/aquitaine/pyrenees-atlantiques",
+      "parent": "europe/france/aquitaine",
+      "name": "Pyrénées-Atlantiques",
+      "names": {
+        "ar": "البرانس الأطلسية",
+        "es": "Pirineos Atlánticos",
+        "hi": "पायरेनीज़-अटलांटिकेस",
+        "it": "Pirenei Atlantici",
+        "ja": "ピレネー＝アトランティック県",
+        "pt": "Pirenéus Atlânticos",
+        "ru": "Атлантические Пиренеи",
+        "zh": "大西洋比利牛斯省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/aquitaine/pyrenees_atlantiques.osm.pbf"
+    },
+    {
+      "id": "europe/france/auvergne",
+      "parent": "europe/france",
+      "name": "Auvergne",
+      "names": {
+        "ar": "أوفرنية",
+        "es": "Auvernia",
+        "hi": "ओवेर्न्य",
+        "it": "Alvernia",
+        "ja": "オーヴェルニュ地域圏",
+        "pt": "Auvérnia",
+        "ru": "Овернь",
+        "zh": "奥弗涅"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/auvergne/auvergne-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/auvergne/allier",
+      "parent": "europe/france/auvergne",
+      "name": "Allier",
+      "names": {
+        "ar": "أليي",
+        "de": "Département Allier",
+        "hi": "अलिये",
+        "ja": "アリエ県",
+        "ru": "Алье",
+        "zh": "阿列省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/auvergne/allier.osm.pbf"
+    },
+    {
+      "id": "europe/france/auvergne/cantal",
+      "parent": "europe/france/auvergne",
+      "name": "Cantal",
+      "names": {
+        "ar": "كنتال",
+        "de": "Département Cantal",
+        "hi": "काँताल",
+        "ja": "カンタル県",
+        "ru": "Канталь",
+        "zh": "康塔爾省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/auvergne/cantal.osm.pbf"
+    },
+    {
+      "id": "europe/france/auvergne/haute-loire",
+      "parent": "europe/france/auvergne",
+      "name": "Haute-Loire",
+      "names": {
+        "ar": "لوار العليا",
+        "de": "Département Haute-Loire",
+        "es": "Alto Loira",
+        "hi": "ओत-ल्वार",
+        "it": "Alta Loira",
+        "ja": "オート＝ロワール県",
+        "ru": "Верхняя Луара",
+        "zh": "上盧瓦爾省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/auvergne/haute_loire.osm.pbf"
+    },
+    {
+      "id": "europe/france/auvergne/puy-de-dome",
+      "parent": "europe/france/auvergne",
+      "name": "Puy-de-Dôme",
+      "names": {
+        "ar": "بوي دي دوم",
+        "de": "Département Puy-de-Dôme",
+        "hi": "पुई-द-दोम",
+        "ja": "ピュイ＝ド＝ドーム県",
+        "ru": "Пюи-де-Дом",
+        "zh": "多姆山省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/auvergne/puy_de_dome.osm.pbf"
+    },
+    {
+      "id": "europe/france/basse-normandie",
+      "parent": "europe/france",
+      "name": "Basse-Normandie",
+      "names": {
+        "ar": "نرمندية السفلى",
+        "de": "Niedernormandie",
+        "en": "Lower Normandy",
+        "es": "Baja Normandía",
+        "it": "Bassa Normandia",
+        "ja": "バス＝ノルマンディー地域圏",
+        "pt": "Baixa Normandia",
+        "ru": "Нижняя Нормандия",
+        "tr": "Aşağı Normandiya",
+        "zh": "下诺曼底"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/basse-normandie/basse-normandie-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/basse-normandie/calvados",
+      "parent": "europe/france/basse-normandie",
+      "name": "Calvados",
+      "names": {
+        "ar": "كلفادوس",
+        "de": "Département Calvados",
+        "hi": "काल्वादोस",
+        "ja": "カルヴァドス県",
+        "ru": "Кальвадос",
+        "zh": "卡爾瓦多斯省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/basse_normandie/calvados.osm.pbf"
+    },
+    {
+      "id": "europe/france/basse-normandie/manche",
+      "parent": "europe/france/basse-normandie",
+      "name": "Manche",
+      "names": {
+        "ar": "المنش",
+        "de": "Département Manche",
+        "es": "Mancha",
+        "hi": "माँश",
+        "it": "Manica",
+        "ja": "マンシュ県",
+        "pt": "Mancha",
+        "ru": "Манш",
+        "zh": "芒什省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/basse_normandie/manche.osm.pbf"
+    },
+    {
+      "id": "europe/france/basse-normandie/orne",
+      "parent": "europe/france/basse-normandie",
+      "name": "Orne",
+      "names": {
+        "ar": "أورن",
+        "de": "Département Orne",
+        "hi": "ओर्न",
+        "ja": "オルヌ県",
+        "ru": "Орн",
+        "zh": "奧恩省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/basse_normandie/orne.osm.pbf"
+    },
+    {
+      "id": "europe/france/bourgogne",
+      "parent": "europe/france",
+      "name": "Bourgogne",
+      "names": {
+        "ar": "برغونية",
+        "de": "Burgund",
+        "en": "Burgundy",
+        "es": "Borgoña",
+        "hi": "बरगंडी",
+        "it": "Borgogna",
+        "ja": "ブルゴーニュ地域圏",
+        "nl": "Bourgondië",
+        "pt": "Borgonha",
+        "ru": "Бургундия",
+        "tr": "Burgonya",
+        "zh": "勃艮第"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/bourgogne/bourgogne-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/bourgogne/cote-d-or",
+      "parent": "europe/france/bourgogne",
+      "name": "Côte-d'Or",
+      "names": {
+        "ar": "كوت دور",
+        "de": "Département Côte-d’Or",
+        "en": "Côte-d’Or",
+        "es": "Côte-d’Or",
+        "hi": "कोत-दोर",
+        "it": "Côte-d’Or",
+        "ja": "コート＝ドール県",
+        "nl": "Côte-d’Or",
+        "pt": "Côte-d’Or",
+        "ru": "Кот-д’Ор",
+        "tr": "Côte-d’Or",
+        "zh": "科多尔省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/bourgogne/cote_d_or.osm.pbf"
+    },
+    {
+      "id": "europe/france/bourgogne/nievre",
+      "parent": "europe/france/bourgogne",
+      "name": "Nièvre",
+      "names": {
+        "ar": "نِيَفر",
+        "de": "Département Nièvre",
+        "hi": "निएवरे",
+        "ja": "ニエーヴル県",
+        "ru": "Ньевр",
+        "zh": "涅夫勒省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/bourgogne/nievre.osm.pbf"
+    },
+    {
+      "id": "europe/france/bourgogne/saone-et-loire",
+      "parent": "europe/france/bourgogne",
+      "name": "Saône-et-Loire",
+      "names": {
+        "ar": "سون ولوار",
+        "de": "Département Saône-et-Loire",
+        "es": "Saona y Loira",
+        "hi": "साओन-एट-लोइर",
+        "it": "Saona e Loira",
+        "ja": "ソーヌ＝エ＝ロワール県",
+        "ru": "Сона и Луара",
+        "zh": "索恩-卢瓦尔省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/bourgogne/saone_et_loire.osm.pbf"
+    },
+    {
+      "id": "europe/france/bourgogne/yonne",
+      "parent": "europe/france/bourgogne",
+      "name": "Yonne",
+      "names": {
+        "ar": "يون",
+        "de": "Département Yonne",
+        "hi": "योन",
+        "ja": "ヨンヌ県",
+        "ru": "Йонна",
+        "zh": "约讷省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/bourgogne/yonne.osm.pbf"
+    },
+    {
+      "id": "europe/france/bretagne",
+      "parent": "europe/france",
+      "name": "Bretagne",
+      "names": {
+        "ar": "برطانية",
+        "en": "Brittany",
+        "es": "Bretaña",
+        "it": "Bretagna",
+        "ja": "ブルターニュ地域圏",
+        "pt": "Bretanha",
+        "ru": "Бретань",
+        "tr": "Bretonya",
+        "zh": "布列塔尼大區"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/bretagne/bretagne-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/bretagne/cotes-d-armor",
+      "parent": "europe/france/bretagne",
+      "name": "Côtes-d'Armor",
+      "names": {
+        "ar": "كوت درمور",
+        "de": "Département Côtes-d’Armor",
+        "es": "Costas de Armor",
+        "hi": "कोत-दार्मोर",
+        "ja": "コート＝ダルモール県",
+        "ru": "Кот-д’Армор",
+        "zh": "阿摩尔滨海省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/bretagne/cotes_d_armor.osm.pbf"
+    },
+    {
+      "id": "europe/france/bretagne/finistere",
+      "parent": "europe/france/bretagne",
+      "name": "Finistère",
+      "names": {
+        "ar": "فنستير",
+        "de": "Département Finistère",
+        "es": "Finisterre",
+        "hi": "फ़िनिस्तेर",
+        "ja": "フィニステール県",
+        "ru": "Финистер",
+        "zh": "菲尼斯泰尔省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/bretagne/finistere.osm.pbf"
+    },
+    {
+      "id": "europe/france/bretagne/ille-et-vilaine",
+      "parent": "europe/france/bretagne",
+      "name": "Ille-et-Vilaine",
+      "names": {
+        "ar": "إيل وفيلان",
+        "de": "Département Ille-et-Vilaine",
+        "es": "Ille y Vilaine",
+        "hi": "इल-ए-विलेन",
+        "ja": "イル＝エ＝ヴィレーヌ県",
+        "ru": "Иль и Вилен",
+        "zh": "伊勒-维莱讷省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/bretagne/ille_et_vilaine.osm.pbf"
+    },
+    {
+      "id": "europe/france/bretagne/morbihan",
+      "parent": "europe/france/bretagne",
+      "name": "Morbihan",
+      "names": {
+        "ar": "مُربِيَان",
+        "de": "Département Morbihan",
+        "hi": "मोरबिहन",
+        "ja": "モルビアン県",
+        "ru": "Морбиан",
+        "zh": "莫尔比昂省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/bretagne/morbihan.osm.pbf"
+    },
+    {
+      "id": "europe/france/centre",
+      "parent": "europe/france",
+      "name": "Centre-Val de Loire",
+      "names": {
+        "ar": "الوسط وادي اللوار",
+        "es": "Centro-Valle de Loira",
+        "hi": "साँत्र-वाल द ल्वार",
+        "it": "Centro-Valle della Loira",
+        "ja": "サントル＝ヴァル・ド・ロワール",
+        "pt": "Centro-Vale do Loire",
+        "ru": "Центр — Долина Луары",
+        "tr": "Merkez-Val de Loire",
+        "zh": "中央-盧瓦爾河谷大區"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/centre/centre-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/centre/cher",
+      "parent": "europe/france/centre",
+      "name": "Cher",
+      "names": {
+        "ar": "شير",
+        "de": "Département Cher",
+        "hi": "शेर",
+        "ja": "シェール県",
+        "ru": "Шер",
+        "zh": "谢尔省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/centre/cher.osm.pbf"
+    },
+    {
+      "id": "europe/france/centre/eure-et-loir",
+      "parent": "europe/france/centre",
+      "name": "Eure-et-Loir",
+      "names": {
+        "ar": "أور ولوار",
+        "de": "Département Eure-et-Loir",
+        "es": "Eure y Loir",
+        "hi": "ओर-ए-ल्वार",
+        "ja": "ウール＝エ＝ロワール県",
+        "ru": "Эр и Луар",
+        "zh": "厄尔-卢瓦省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/centre/eure_et_loir.osm.pbf"
+    },
+    {
+      "id": "europe/france/centre/indre",
+      "parent": "europe/france/centre",
+      "name": "Indre",
+      "names": {
+        "ar": "أندر",
+        "de": "Département Indre",
+        "hi": "एँद्र",
+        "ja": "アンドル県",
+        "ru": "Эндр",
+        "zh": "安德尔省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/centre/indre.osm.pbf"
+    },
+    {
+      "id": "europe/france/centre/indre-et-loire",
+      "parent": "europe/france/centre",
+      "name": "Indre-et-Loire",
+      "names": {
+        "ar": "أندر ولوار",
+        "es": "Indre y Loira",
+        "hi": "एँद्र-ए-ल्वार",
+        "it": "Indre e Loira",
+        "ja": "アンドル＝エ＝ロワール県",
+        "ru": "Эндр и Луара",
+        "zh": "安德尔-卢瓦尔省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/centre/indre_et_loire.osm.pbf"
+    },
+    {
+      "id": "europe/france/centre/loir-et-cher",
+      "parent": "europe/france/centre",
+      "name": "Loir-et-Cher",
+      "names": {
+        "ar": "لوار وشير",
+        "es": "Loir y Cher",
+        "hi": "ल्वार-ए-शेर",
+        "ja": "ロワール＝エ＝シェール県",
+        "ru": "Луар и Шер",
+        "zh": "卢瓦-谢尔省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/centre/loir_et_cher.osm.pbf"
+    },
+    {
+      "id": "europe/france/centre/loiret",
+      "parent": "europe/france/centre",
+      "name": "Loiret",
+      "names": {
+        "ar": "لواريت",
+        "de": "Département Loiret",
+        "hi": "ल्वारे",
+        "ja": "ロワレ県",
+        "ru": "Луаре",
+        "zh": "卢瓦雷省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/centre/loiret.osm.pbf"
+    },
+    {
+      "id": "europe/france/champagne-ardenne",
+      "parent": "europe/france",
+      "name": "Champagne-Ardenne",
+      "names": {
+        "ar": "شامبان - أردان",
+        "es": "Champaña-Ardenas",
+        "hi": "शाँपान्य-आर्देन",
+        "ja": "シャンパーニュ＝アルデンヌ地域圏",
+        "pt": "Champanha-Ardenas",
+        "ru": "Шампань — Арденны",
+        "zh": "香槟-阿登"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/champagne-ardenne/champagne-ardenne-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/champagne-ardenne/ardennes",
+      "parent": "europe/france/champagne-ardenne",
+      "name": "Ardennes",
+      "names": {
+        "ar": "الأردين",
+        "de": "Département Ardennes",
+        "es": "Ardenas",
+        "hi": "आर्देन",
+        "it": "Ardenne",
+        "ja": "アルデンヌ県",
+        "pt": "Ardenas",
+        "ru": "Арденны",
+        "zh": "阿登省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/champagne_ardenne/ardennes.osm.pbf"
+    },
+    {
+      "id": "europe/france/champagne-ardenne/aube",
+      "parent": "europe/france/champagne-ardenne",
+      "name": "Aube",
+      "names": {
+        "ar": "أوب",
+        "de": "Département Aube",
+        "hi": "ओब",
+        "ja": "オーブ県",
+        "ru": "Об",
+        "zh": "奥布省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/champagne_ardenne/aube.osm.pbf"
+    },
+    {
+      "id": "europe/france/champagne-ardenne/haute-marne",
+      "parent": "europe/france/champagne-ardenne",
+      "name": "Haute-Marne",
+      "names": {
+        "ar": "المرن الأعلى",
+        "de": "Département Haute-Marne",
+        "es": "Alto Marne",
+        "hi": "ओत-मार्न",
+        "it": "Alta Marna",
+        "ja": "オート＝マルヌ県",
+        "ru": "Верхняя Марна",
+        "zh": "上马恩省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/champagne_ardenne/haute_marne.osm.pbf"
+    },
+    {
+      "id": "europe/france/champagne-ardenne/marne",
+      "parent": "europe/france/champagne-ardenne",
+      "name": "Marne",
+      "names": {
+        "ar": "المَرْن",
+        "hi": "मार्न",
+        "it": "Marna",
+        "ja": "マルヌ県",
+        "ru": "Марна",
+        "zh": "马恩省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/champagne_ardenne/marne.osm.pbf"
+    },
+    {
+      "id": "europe/france/corse",
+      "parent": "europe/france",
+      "name": "Corse",
+      "names": {
+        "ar": "كورسيكا",
+        "de": "Korsika",
+        "en": "Corsica",
+        "es": "Córcega",
+        "hi": "कोर्सिका",
+        "it": "Corsica",
+        "ja": "コルシカ島",
+        "nl": "Corsica",
+        "pt": "Córsega",
+        "ru": "Корсика",
+        "tr": "Korsika",
+        "zh": "科西嘉"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/corse/corse-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/corse/corse-du-sud",
+      "parent": "europe/france/corse",
+      "name": "Corse-du-Sud",
+      "names": {
+        "ar": "كورسيكا الجنوبية",
+        "es": "Córcega del Sur",
+        "hi": "कोर्स-दु-सुद",
+        "it": "Corsica del Sud",
+        "ja": "コルス＝デュ＝シュド県",
+        "pt": "Córsega do Sul",
+        "ru": "Южная Корсика",
+        "zh": "南科西嘉省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/corse/corse_du_sud.osm.pbf"
+    },
+    {
+      "id": "europe/france/corse/haute-corse",
+      "parent": "europe/france/corse",
+      "name": "Haute-Corse",
+      "names": {
+        "ar": "كورسيكا العليا",
+        "es": "Alta Córcega",
+        "hi": "ओत-कोर्स",
+        "it": "Alta Corsica",
+        "ja": "オート＝コルス県",
+        "pt": "Alta Córsega",
+        "ru": "Верхняя Корсика",
+        "zh": "上科西嘉省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/corse/haute_corse.osm.pbf"
+    },
+    {
+      "id": "europe/france/franche-comte",
+      "parent": "europe/france",
+      "name": "Franche-Comté",
+      "names": {
+        "ar": "فرانش كونتيه",
+        "es": "Franco Condado",
+        "it": "Franca Contea",
+        "ja": "フランシュ＝コンテ地域圏",
+        "pt": "Franco-Condado",
+        "ru": "Франш-Конте",
+        "zh": "弗朗什-孔泰"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/franche-comte/franche-comte-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/franche-comte/doubs",
+      "parent": "europe/france/franche-comte",
+      "name": "Doubs",
+      "names": {
+        "ar": "دو",
+        "de": "Département Doubs",
+        "hi": "दू",
+        "ja": "ドゥー県",
+        "ru": "Ду",
+        "zh": "杜省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/franche_comte/doubs.osm.pbf"
+    },
+    {
+      "id": "europe/france/franche-comte/haute-saone",
+      "parent": "europe/france/franche-comte",
+      "name": "Haute-Saône",
+      "names": {
+        "ar": "سون العليا",
+        "de": "Département Haute-Saône",
+        "es": "Alto Saona",
+        "hi": "ओत-सोन",
+        "it": "Alta Saona",
+        "ja": "オート＝ソーヌ県",
+        "ru": "Верхняя Сона",
+        "zh": "上索恩省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/franche_comte/haute_saone.osm.pbf"
+    },
+    {
+      "id": "europe/france/franche-comte/jura",
+      "parent": "europe/france/franche-comte",
+      "name": "Jura",
+      "names": {
+        "ar": "جورا",
+        "de": "Département Jura",
+        "hi": "जुरा",
+        "it": "Giura",
+        "ja": "ジュラ県",
+        "ru": "Юра",
+        "zh": "汝拉省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/franche_comte/jura.osm.pbf"
+    },
+    {
+      "id": "europe/france/franche-comte/territoire-de-belfort",
+      "parent": "europe/france/franche-comte",
+      "name": "Territoire de Belfort",
+      "names": {
+        "ar": "إقليم بلفور",
+        "es": "Territorio de Belfort",
+        "hi": "तेरित्वार द बेल्फ़ोर",
+        "it": "Territorio di Belfort",
+        "ja": "テリトワール・ド・ベルフォール県",
+        "pt": "Território de Belfort",
+        "ru": "Территория Бельфор",
+        "zh": "贝尔福地区省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/franche_comte/territoire_de_belfort.osm.pbf"
+    },
+    {
+      "id": "europe/france/guadeloupe",
+      "parent": "europe/france",
+      "name": "Guadeloupe",
+      "names": {
+        "ar": "غوادلوب",
+        "es": "Guadalupe",
+        "hi": "गुआदेलूप",
+        "it": "Guadalupa",
+        "ja": "グアドループ",
+        "pt": "Guadalupe",
+        "ru": "Гваделупа",
+        "zh": "瓜德羅普"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/guadeloupe/guadeloupe-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/guyane",
+      "parent": "europe/france",
+      "name": "Guyane",
+      "names": {
+        "ar": "غويانا الفرنسية",
+        "de": "Französisch-Guayana",
+        "en": "French Guiana",
+        "es": "Guayana Francesa",
+        "hi": "फ़्रान्सीसी गुयाना",
+        "it": "Guyana francese",
+        "ja": "フランス領ギアナ",
+        "nl": "Frans-Guyana",
+        "pt": "Guiana Francesa",
+        "ru": "Французская Гвиана",
+        "tr": "Fransız Guyanası",
+        "zh": "法屬圭亞那"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/guyane/guyane-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/haute-normandie",
+      "parent": "europe/france",
+      "name": "Haute-Normandie",
+      "names": {
+        "ar": "نرمندية العليا",
+        "en": "Upper Normandy",
+        "es": "Alta Normandía",
+        "it": "Alta Normandia",
+        "ja": "上ノルマンディー地域圏",
+        "pt": "Alta Normandia",
+        "ru": "Верхняя Нормандия",
+        "tr": "Yukarı Normandiya",
+        "zh": "上諾曼地"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/haute-normandie/haute-normandie-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/haute-normandie/eure",
+      "parent": "europe/france/haute-normandie",
+      "name": "Eure",
+      "names": {
+        "ar": "أور",
+        "hi": "ओर",
+        "ja": "ウール県",
+        "ru": "Эр",
+        "zh": "厄尔省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/haute_normandie/eure.osm.pbf"
+    },
+    {
+      "id": "europe/france/haute-normandie/seine-maritime",
+      "parent": "europe/france/haute-normandie",
+      "name": "Seine-Maritime",
+      "names": {
+        "ar": "السان البحرية",
+        "de": "Département Seine-Maritime",
+        "es": "Sena Marítimo",
+        "hi": "सेन-मारितिम",
+        "it": "Senna Marittima",
+        "ja": "セーヌ＝マリティーム県",
+        "pt": "Sena Marítimo",
+        "ru": "Приморская Сена",
+        "zh": "滨海塞纳省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/haute_normandie/seine_maritime.osm.pbf"
+    },
+    {
+      "id": "europe/france/ile-de-france",
+      "parent": "europe/france",
+      "name": "Île-de-France",
+      "names": {
+        "ar": "إيل دو فرانس",
+        "es": "Isla de Francia",
+        "hi": "ईल-द-फ़्राँस",
+        "ja": "イル＝ド＝フランス地域圏",
+        "pt": "Ilha de França",
+        "ru": "Иль-де-Франс",
+        "zh": "法蘭西島大區"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/ile-de-france/ile-de-france-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/ile-de-france/essonne",
+      "parent": "europe/france/ile-de-france",
+      "name": "Essonne",
+      "names": {
+        "ar": "إسون",
+        "de": "Département Essonne",
+        "hi": "एसोन",
+        "ja": "エソンヌ県",
+        "ru": "Эсон",
+        "zh": "埃松省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/ile_de_france/essonne.osm.pbf"
+    },
+    {
+      "id": "europe/france/ile-de-france/hauts-de-seine",
+      "parent": "europe/france/ile-de-france",
+      "name": "Hauts-de-Seine",
+      "names": {
+        "ar": "أو دو سين",
+        "es": "Altos del Sena",
+        "hi": "ओत-द-सेन",
+        "ja": "オー＝ド＝セーヌ県",
+        "pt": "Altos do Sena",
+        "ru": "О-де-Сен",
+        "zh": "上塞纳省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/ile_de_france/hauts_de_seine.osm.pbf"
+    },
+    {
+      "id": "europe/france/ile-de-france/paris",
+      "parent": "europe/france/ile-de-france",
+      "name": "Paris",
+      "names": {
+        "ar": "باريس",
+        "es": "París",
+        "hi": "पेरिस",
+        "it": "Parigi",
+        "ja": "パリ",
+        "nl": "Parijs",
+        "ru": "Париж",
+        "zh": "巴黎"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/ile_de_france/paris.osm.pbf"
+    },
+    {
+      "id": "europe/france/ile-de-france/seine-et-marne",
+      "parent": "europe/france/ile-de-france",
+      "name": "Seine-et-Marne",
+      "names": {
+        "ar": "سين ومرن",
+        "es": "Sena y Marne",
+        "hi": "सेन-ए-मार्न",
+        "it": "Senna e Marna",
+        "ja": "セーヌ＝エ＝マルヌ県",
+        "pt": "Sena e Marne",
+        "ru": "Сена и Марна",
+        "zh": "塞纳-马恩省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/ile_de_france/seine_et_marne.osm.pbf"
+    },
+    {
+      "id": "europe/france/ile-de-france/seine-saint-denis",
+      "parent": "europe/france/ile-de-france",
+      "name": "Seine-Saint-Denis",
+      "names": {
+        "ar": "سين سان دوني",
+        "es": "Sena-Saint Denis",
+        "hi": "सेन-सें-दनी",
+        "it": "Senna-Saint-Denis",
+        "ja": "セーヌ＝サン＝ドニ県",
+        "ru": "Сен-Сен-Дени",
+        "zh": "塞纳-圣但尼省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/ile_de_france/seine_saint_denis.osm.pbf"
+    },
+    {
+      "id": "europe/france/ile-de-france/val-d-oise",
+      "parent": "europe/france/ile-de-france",
+      "name": "Val-d'Oise",
+      "names": {
+        "ar": "وادي الواز",
+        "de": "Département Val-d’Oise",
+        "es": "Valle del Oise",
+        "hi": "वाल-द्वाज़",
+        "ja": "ヴァル＝ドワーズ県",
+        "ru": "Валь-д’Уаз",
+        "zh": "瓦兹河谷省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/ile_de_france/val_d_oise.osm.pbf"
+    },
+    {
+      "id": "europe/france/ile-de-france/val-de-marne",
+      "parent": "europe/france/ile-de-france",
+      "name": "Val-de-Marne",
+      "names": {
+        "ar": "وادي المرن",
+        "es": "Valle del Marne",
+        "hi": "वाल-द-मार्न",
+        "it": "Valle della Marna",
+        "ja": "ヴァル＝ド＝マルヌ県",
+        "ru": "Валь-де-Марн",
+        "zh": "马恩河谷省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/ile_de_france/val_de_marne.osm.pbf"
+    },
+    {
+      "id": "europe/france/ile-de-france/yvelines",
+      "parent": "europe/france/ile-de-france",
+      "name": "Yvelines",
+      "names": {
+        "ar": "الإيفلين",
+        "de": "Département Yvelines",
+        "hi": "इवलीन",
+        "ja": "イヴリーヌ県",
+        "ru": "Ивелин",
+        "zh": "伊夫林省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/ile_de_france/yvelines.osm.pbf"
+    },
+    {
+      "id": "europe/france/languedoc-roussillon",
+      "parent": "europe/france",
+      "name": "Languedoc-Roussillon",
+      "names": {
+        "ar": "لنكدوك روسيون",
+        "es": "Languedoc-Rosellón",
+        "hi": "लाँगदुक-रुसियों",
+        "it": "Linguadoca-Rossiglione",
+        "ja": "ラングドック＝ルシヨン地域圏",
+        "pt": "Languedoque-Rossilhão",
+        "ru": "Лангедок — Руссильон",
+        "zh": "朗格多克-鲁西永"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/languedoc-roussillon/languedoc-roussillon-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/languedoc-roussillon/aude",
+      "parent": "europe/france/languedoc-roussillon",
+      "name": "Aude",
+      "names": {
+        "ar": "أود",
+        "de": "Département Aude",
+        "hi": "ओद",
+        "ja": "オード県",
+        "ru": "Од",
+        "zh": "奥德省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/languedoc_roussillon/aude.osm.pbf"
+    },
+    {
+      "id": "europe/france/languedoc-roussillon/gard",
+      "parent": "europe/france/languedoc-roussillon",
+      "name": "Gard",
+      "names": {
+        "ar": "غارد",
+        "de": "Département Gard",
+        "hi": "गार",
+        "ja": "ガール県",
+        "ru": "Гар",
+        "zh": "加尔省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/languedoc_roussillon/gard.osm.pbf"
+    },
+    {
+      "id": "europe/france/languedoc-roussillon/herault",
+      "parent": "europe/france/languedoc-roussillon",
+      "name": "Hérault",
+      "names": {
+        "ar": "إيرو",
+        "de": "Département Hérault",
+        "hi": "एरो",
+        "ja": "エロー県",
+        "ru": "Эро",
+        "zh": "埃罗省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/languedoc_roussillon/herault.osm.pbf"
+    },
+    {
+      "id": "europe/france/languedoc-roussillon/lozere",
+      "parent": "europe/france/languedoc-roussillon",
+      "name": "Lozère",
+      "names": {
+        "ar": "لوزار",
+        "de": "Département Lozère",
+        "hi": "लोज़ेर",
+        "ja": "ロゼール県",
+        "ru": "Лозер",
+        "zh": "洛泽尔省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/languedoc_roussillon/lozere.osm.pbf"
+    },
+    {
+      "id": "europe/france/languedoc-roussillon/pyrenees-orientales",
+      "parent": "europe/france/languedoc-roussillon",
+      "name": "Pyrénées-Orientales",
+      "names": {
+        "ar": "البرانيس الشرقية",
+        "de": "Département Pyrénées-Orientales",
+        "es": "Pirineos Orientales",
+        "hi": "पायरेनीस-ओरियंटल्स",
+        "it": "Pirenei Orientali",
+        "ja": "ピレネー＝オリアンタル県",
+        "pt": "Pirenéus Orientais",
+        "ru": "Восточные Пиренеи",
+        "zh": "东比利牛斯省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/languedoc_roussillon/pyrenees_orientales.osm.pbf"
+    },
+    {
+      "id": "europe/france/limousin",
+      "parent": "europe/france",
+      "name": "Limousin",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/limousin/limousin-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/limousin/correze",
+      "parent": "europe/france/limousin",
+      "name": "Corrèze",
+      "names": {
+        "ar": "كوريز",
+        "de": "Département Corrèze",
+        "hi": "कोरेज़",
+        "ja": "コレーズ県",
+        "ru": "Коррез",
+        "zh": "科雷兹省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/limousin/correze.osm.pbf"
+    },
+    {
+      "id": "europe/france/limousin/creuse",
+      "parent": "europe/france/limousin",
+      "name": "Creuse",
+      "names": {
+        "ar": "كروز",
+        "de": "Département Creuse",
+        "hi": "क्रोज़",
+        "ja": "クルーズ県",
+        "ru": "Крёз",
+        "zh": "克勒兹省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/limousin/creuse.osm.pbf"
+    },
+    {
+      "id": "europe/france/limousin/haute-vienne",
+      "parent": "europe/france/limousin",
+      "name": "Haute-Vienne",
+      "names": {
+        "ar": "فيين العليا",
+        "de": "Département Haute-Vienne",
+        "es": "Alto Vienne",
+        "hi": "ओत-वियेन",
+        "it": "Alta Vienne",
+        "ja": "オート＝ヴィエンヌ県",
+        "ru": "Верхняя Вьенна",
+        "zh": "上维埃纳省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/limousin/haute_vienne.osm.pbf"
+    },
+    {
+      "id": "europe/france/lorraine",
+      "parent": "europe/france",
+      "name": "Lorraine",
+      "names": {
+        "ar": "لورين",
+        "de": "Lothringen",
+        "es": "Lorena",
+        "hi": "लोरेन",
+        "it": "Lorena",
+        "ja": "ロレーヌ地域圏",
+        "nl": "Lotharingen",
+        "pt": "Lorena",
+        "ru": "Лотарингия",
+        "zh": "洛林"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/lorraine/lorraine-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/lorraine/meurthe-et-moselle",
+      "parent": "europe/france/lorraine",
+      "name": "Meurthe-et-Moselle",
+      "names": {
+        "ar": "مورت وموزيل",
+        "de": "Département Meurthe-et-Moselle",
+        "es": "Meurthe y Mosela",
+        "hi": "मोर्त-ए-मोज़ेल",
+        "it": "Meurthe e Mosella",
+        "ja": "ムルト＝エ＝モゼル県",
+        "ru": "Мёрт и Мозель",
+        "zh": "默尔特-摩泽尔省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/lorraine/meurthe_et_moselle.osm.pbf"
+    },
+    {
+      "id": "europe/france/lorraine/meuse",
+      "parent": "europe/france/lorraine",
+      "name": "Meuse",
+      "names": {
+        "ar": "موز",
+        "de": "Département Meuse",
+        "es": "Mosa",
+        "hi": "मोज़",
+        "it": "Mosa",
+        "ja": "ムーズ県",
+        "ru": "Мёз",
+        "zh": "默兹省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/lorraine/meuse.osm.pbf"
+    },
+    {
+      "id": "europe/france/lorraine/moselle",
+      "parent": "europe/france/lorraine",
+      "name": "Moselle",
+      "names": {
+        "ar": "موزيل",
+        "de": "Département Moselle",
+        "es": "Mosela",
+        "hi": "मॉसेल",
+        "it": "Mosella",
+        "ja": "モゼル県",
+        "pt": "Mosela",
+        "ru": "Мозель",
+        "zh": "摩泽尔省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/lorraine/moselle.osm.pbf"
+    },
+    {
+      "id": "europe/france/lorraine/vosges",
+      "parent": "europe/france/lorraine",
+      "name": "Vosges",
+      "names": {
+        "ar": "فوج",
+        "de": "Département Vosges",
+        "es": "Vosgos",
+        "hi": "वोज",
+        "it": "Vosgi",
+        "ja": "ヴォージュ県",
+        "ru": "Вогезы",
+        "zh": "孚日省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/lorraine/vosges.osm.pbf"
+    },
+    {
+      "id": "europe/france/martinique",
+      "parent": "europe/france",
+      "name": "Martinique",
+      "names": {
+        "ar": "مارتينيك",
+        "es": "Martinica",
+        "hi": "मार्टीनिक",
+        "it": "Martinica",
+        "ja": "マルティニーク",
+        "pt": "Martinica",
+        "ru": "Мартиника",
+        "zh": "馬提尼克"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/martinique/martinique-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/mayotte",
+      "parent": "europe/france",
+      "name": "Mayotte",
+      "names": {
+        "ar": "مايوت",
+        "hi": "मेयोट",
+        "ja": "マヨット",
+        "ru": "Майотта",
+        "zh": "马约特"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/mayotte/mayotte-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/midi-pyrenees",
+      "parent": "europe/france",
+      "name": "Midi-Pyrénées",
+      "names": {
+        "ar": "ميدي بيرينيه",
+        "es": "Mediodía-Pirineos",
+        "hi": "मिदी-पिरेने",
+        "it": "Midi-Pirenei",
+        "ja": "ミディ＝ピレネー地域圏",
+        "pt": "Midi-Pirinéus",
+        "ru": "Юг — Пиренеи",
+        "zh": "南部-比利牛斯"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/midi-pyrenees/midi-pyrenees-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/midi-pyrenees/ariege",
+      "parent": "europe/france/midi-pyrenees",
+      "name": "Ariège",
+      "names": {
+        "ar": "أرييج",
+        "de": "Département Ariège",
+        "hi": "आरियेज",
+        "ja": "アリエージュ県",
+        "ru": "Арьеж",
+        "zh": "阿列日省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/midi_pyrenees/ariege.osm.pbf"
+    },
+    {
+      "id": "europe/france/midi-pyrenees/aveyron",
+      "parent": "europe/france/midi-pyrenees",
+      "name": "Aveyron",
+      "names": {
+        "ar": "أفيرون",
+        "hi": "अवेरों",
+        "ja": "アヴェロン県",
+        "ru": "Аверон",
+        "zh": "阿韦龙省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/midi_pyrenees/aveyron.osm.pbf"
+    },
+    {
+      "id": "europe/france/midi-pyrenees/gers",
+      "parent": "europe/france/midi-pyrenees",
+      "name": "Gers",
+      "names": {
+        "ar": "جارس",
+        "de": "Département Gers",
+        "hi": "जेर",
+        "ja": "ジェール県",
+        "ru": "Жер",
+        "zh": "热尔省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/midi_pyrenees/gers.osm.pbf"
+    },
+    {
+      "id": "europe/france/midi-pyrenees/haute-garonne",
+      "parent": "europe/france/midi-pyrenees",
+      "name": "Haute-Garonne",
+      "names": {
+        "ar": "غارون العليا",
+        "es": "Alto Garona",
+        "hi": "ओत-गारोन",
+        "it": "Alta Garonna",
+        "ja": "オート＝ガロンヌ県",
+        "pt": "Alta Garona",
+        "ru": "Верхняя Гаронна",
+        "zh": "上加龙省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/midi_pyrenees/haute_garonne.osm.pbf"
+    },
+    {
+      "id": "europe/france/midi-pyrenees/hautes-pyrenees",
+      "parent": "europe/france/midi-pyrenees",
+      "name": "Hautes-Pyrénées",
+      "names": {
+        "ar": "البرانيس العليا",
+        "de": "Département Hautes-Pyrénées",
+        "es": "Altos Pirineos",
+        "hi": "ओत-पिरेने",
+        "it": "Alti Pirenei",
+        "ja": "オート＝ピレネー県",
+        "pt": "Altos Pirenéus",
+        "ru": "Верхние Пиренеи",
+        "zh": "上比利牛斯省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/midi_pyrenees/hautes_pyrenees.osm.pbf"
+    },
+    {
+      "id": "europe/france/midi-pyrenees/lot",
+      "parent": "europe/france/midi-pyrenees",
+      "name": "Lot",
+      "names": {
+        "ar": "لوت",
+        "de": "Département Lot",
+        "hi": "लोत",
+        "ja": "ロット県",
+        "ru": "Ло",
+        "zh": "洛特省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/midi_pyrenees/lot.osm.pbf"
+    },
+    {
+      "id": "europe/france/midi-pyrenees/tarn",
+      "parent": "europe/france/midi-pyrenees",
+      "name": "Tarn",
+      "names": {
+        "ar": "تَرن",
+        "de": "Département Tarn",
+        "hi": "तार",
+        "ja": "タルヌ県",
+        "ru": "Тарн",
+        "zh": "塔恩省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/midi_pyrenees/tarn.osm.pbf"
+    },
+    {
+      "id": "europe/france/midi-pyrenees/tarn-et-garonne",
+      "parent": "europe/france/midi-pyrenees",
+      "name": "Tarn-et-Garonne",
+      "names": {
+        "ar": "تَرن وغارون",
+        "de": "Département Tarn-et-Garonne",
+        "es": "Tarn y Garona",
+        "hi": "तार-ए-गारोन",
+        "it": "Tarn e Garonna",
+        "ja": "タルヌ＝エ＝ガロンヌ県",
+        "ru": "Тарн и Гаронна",
+        "zh": "塔恩-加龙省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/midi_pyrenees/tarn_et_garonne.osm.pbf"
+    },
+    {
+      "id": "europe/france/nord-pas-de-calais",
+      "parent": "europe/france",
+      "name": "Nord-Pas-de-Calais",
+      "names": {
+        "ar": "نور با دو كاليه",
+        "es": "Norte-Paso de Calais",
+        "it": "Nord-Passo di Calais",
+        "ja": "ノール＝パ・ド・カレー地域圏",
+        "ru": "Нор — Па-де-Кале",
+        "zh": "北部-加来海峡"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/nord-pas-de-calais/nord-pas-de-calais-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/nord-pas-de-calais/nord",
+      "parent": "europe/france/nord-pas-de-calais",
+      "name": "Nord",
+      "names": {
+        "ar": "نور",
+        "es": "Norte",
+        "hi": "नोर",
+        "ja": "ノール県",
+        "nl": "Noorderdepartement",
+        "pt": "Norte",
+        "ru": "Нор",
+        "zh": "北部省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/nord_pas_de_calais/nord.osm.pbf"
+    },
+    {
+      "id": "europe/france/nord-pas-de-calais/pas-de-calais",
+      "parent": "europe/france/nord-pas-de-calais",
+      "name": "Pas-de-Calais",
+      "names": {
+        "ar": "با دو كاليه",
+        "de": "Département Pas-de-Calais",
+        "es": "Paso de Calais",
+        "hi": "पास-डी-कलाइस",
+        "it": "Passo di Calais",
+        "ja": "パ＝ド＝カレー県",
+        "ru": "Па-де-Кале",
+        "zh": "加来海峡省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/nord_pas_de_calais/pas_de_calais.osm.pbf"
+    },
+    {
+      "id": "europe/france/pays-de-la-loire",
+      "parent": "europe/france",
+      "name": "Pays de la Loire",
+      "names": {
+        "ar": "بايي دو لا لوار",
+        "es": "Países del Loira",
+        "hi": "पेई द ला ल्वार",
+        "it": "Paesi della Loira",
+        "ja": "ペイ・ド・ラ・ロワール地域圏",
+        "pt": "País do Loire",
+        "ru": "Пеи-де-ла-Луар",
+        "zh": "卢瓦尔河地区大区"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/pays-de-la-loire/pays-de-la-loire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/pays-de-la-loire/loire-atlantique",
+      "parent": "europe/france/pays-de-la-loire",
+      "name": "Loire-Atlantique",
+      "names": {
+        "ar": "لوار الأطلسية",
+        "de": "Département Loire-Atlantique",
+        "es": "Loira Atlántico",
+        "hi": "ल्वार-अतलाँतिक",
+        "it": "Loira Atlantica",
+        "ja": "ロワール＝アトランティック県",
+        "ru": "Атлантическая Луара",
+        "zh": "大西洋卢瓦尔省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/pays_de_la_loire/loire_atlantique.osm.pbf"
+    },
+    {
+      "id": "europe/france/pays-de-la-loire/maine-et-loire",
+      "parent": "europe/france/pays-de-la-loire",
+      "name": "Maine-et-Loire",
+      "names": {
+        "ar": "مان ولوار",
+        "de": "Département Maine-et-Loire",
+        "es": "Maine y Loira",
+        "hi": "मेन-ए-ल्वार",
+        "it": "Maine e Loira",
+        "ja": "メーヌ＝エ＝ロワール県",
+        "ru": "Мен и Луара",
+        "zh": "曼恩-卢瓦尔省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/pays_de_la_loire/maine_et_loire.osm.pbf"
+    },
+    {
+      "id": "europe/france/pays-de-la-loire/mayenne",
+      "parent": "europe/france/pays-de-la-loire",
+      "name": "Mayenne",
+      "names": {
+        "ar": "مَيْيِن",
+        "hi": "मायेन",
+        "ja": "マイエンヌ県",
+        "ru": "Майен",
+        "zh": "马耶讷省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/pays_de_la_loire/mayenne.osm.pbf"
+    },
+    {
+      "id": "europe/france/pays-de-la-loire/sarthe",
+      "parent": "europe/france/pays-de-la-loire",
+      "name": "Sarthe",
+      "names": {
+        "ar": "سارت",
+        "hi": "सार्थे",
+        "ja": "サルト県",
+        "ru": "Сарта",
+        "zh": "萨尔特省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/pays_de_la_loire/sarthe.osm.pbf"
+    },
+    {
+      "id": "europe/france/pays-de-la-loire/vendee",
+      "parent": "europe/france/pays-de-la-loire",
+      "name": "Vendée",
+      "names": {
+        "ar": "فونديه",
+        "de": "Département Vendée",
+        "es": "Vandea",
+        "hi": "वाँदे",
+        "it": "Vandea",
+        "ja": "ヴァンデ県",
+        "pt": "Vendeia",
+        "ru": "Вандея",
+        "zh": "旺代省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/pays_de_la_loire/vendee.osm.pbf"
+    },
+    {
+      "id": "europe/france/picardie",
+      "parent": "europe/france",
+      "name": "Picardie",
+      "names": {
+        "ar": "بيكارديا",
+        "en": "Picardy",
+        "es": "Picardía",
+        "it": "Piccardia",
+        "ja": "ピカルディ地域圏",
+        "nl": "Picardië",
+        "pt": "Picardia",
+        "ru": "Пикардия",
+        "zh": "皮卡第"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/picardie/picardie-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/picardie/aisne",
+      "parent": "europe/france/picardie",
+      "name": "Aisne",
+      "names": {
+        "ar": "أين",
+        "de": "Département Aisne",
+        "hi": "ऐन",
+        "ja": "エーヌ県",
+        "ru": "Эна",
+        "zh": "埃纳省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/picardie/aisne.osm.pbf"
+    },
+    {
+      "id": "europe/france/picardie/oise",
+      "parent": "europe/france/picardie",
+      "name": "Oise",
+      "names": {
+        "ar": "واز",
+        "de": "Département Oise",
+        "hi": "वाज़",
+        "ja": "オワーズ県",
+        "ru": "Уаза",
+        "zh": "瓦兹省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/picardie/oise.osm.pbf"
+    },
+    {
+      "id": "europe/france/picardie/somme",
+      "parent": "europe/france/picardie",
+      "name": "Somme",
+      "names": {
+        "ar": "سوم",
+        "de": "Département Somme",
+        "hi": "सोम",
+        "ja": "ソンム県",
+        "ru": "Сомма",
+        "zh": "索姆省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/picardie/somme.osm.pbf"
+    },
+    {
+      "id": "europe/france/poitou-charentes",
+      "parent": "europe/france",
+      "name": "Poitou-Charentes",
+      "names": {
+        "ar": "بواتو شَرَنت",
+        "ja": "ポワトゥー＝シャラント地域圏",
+        "ru": "Пуату — Шаранта",
+        "zh": "普瓦图-夏朗德"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/poitou-charentes/poitou-charentes-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/poitou-charentes/charente",
+      "parent": "europe/france/poitou-charentes",
+      "name": "Charente",
+      "names": {
+        "ar": "شَرَنت",
+        "hi": "शाराँत",
+        "ja": "シャラント県",
+        "ru": "Шаранта",
+        "zh": "夏朗德省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/poitou_charentes/charente.osm.pbf"
+    },
+    {
+      "id": "europe/france/poitou-charentes/charente-maritime",
+      "parent": "europe/france/poitou-charentes",
+      "name": "Charente-Maritime",
+      "names": {
+        "ar": "شرنت البحرية",
+        "es": "Charente Marítimo",
+        "hi": "शाराँत-मारितिम",
+        "it": "Charente Marittima",
+        "ja": "シャラント＝マリティーム県",
+        "ru": "Приморская Шаранта",
+        "zh": "滨海夏朗德省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/poitou_charentes/charente_maritime.osm.pbf"
+    },
+    {
+      "id": "europe/france/poitou-charentes/deux-sevres",
+      "parent": "europe/france/poitou-charentes",
+      "name": "Deux-Sèvres",
+      "names": {
+        "ar": "دو سيفر",
+        "de": "Département Deux-Sèvres",
+        "hi": "दो-सेव्र",
+        "ja": "ドゥー＝セーヴル県",
+        "ru": "Дё-Севр",
+        "zh": "德塞夫勒省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/poitou_charentes/deux_sevres.osm.pbf"
+    },
+    {
+      "id": "europe/france/poitou-charentes/vienne",
+      "parent": "europe/france/poitou-charentes",
+      "name": "Vienne",
+      "names": {
+        "ar": "فيين",
+        "de": "Département Vienne",
+        "hi": "वियेन",
+        "ja": "ヴィエンヌ県",
+        "ru": "Вьенна",
+        "zh": "維埃納省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/poitou_charentes/vienne.osm.pbf"
+    },
+    {
+      "id": "europe/france/provence-alpes-cote-d-azur",
+      "parent": "europe/france",
+      "name": "Provence-Alpes-Côte d'Azur",
+      "names": {
+        "ar": "بروفانس ألب كوت دازور",
+        "de": "Provence-Alpes-Côte d’Azur",
+        "es": "Provenza-Alpes-Costa Azul",
+        "hi": "प्रोवाँस-आल्प-कोत दाज़ुर",
+        "it": "Provenza-Alpi-Costa Azzurra",
+        "ja": "プロヴァンス＝アルプ＝コート・ダジュール地域圏",
+        "pt": "Provença-Alpes-Costa Azul",
+        "ru": "Прованс — Альпы — Лазурный Берег",
+        "zh": "普罗旺斯-阿尔卑斯-蔚蓝海岸大区"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/provence-alpes-cote-d-azur/provence-alpes-cote-d-azur-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/provence-alpes-cote-d-azur/alpes-de-haute-provence",
+      "parent": "europe/france/provence-alpes-cote-d-azur",
+      "name": "Alpes-de-Haute-Provence",
+      "names": {
+        "ar": "ألب بروفانس العليا",
+        "es": "Alpes de Alta Provenza",
+        "hi": "आल्प-द-ओत-प्रोवाँस",
+        "it": "Alpi dell'Alta Provenza",
+        "ja": "アルプ＝ド＝オート＝プロヴァンス県",
+        "pt": "Alpes da Alta Provença",
+        "ru": "Альпы Верхнего Прованса",
+        "zh": "上普罗旺斯阿尔卑斯省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/provence_alpes_cote_d_azur/alpes_de_haute_provence.osm.pbf"
+    },
+    {
+      "id": "europe/france/provence-alpes-cote-d-azur/alpes-maritimes",
+      "parent": "europe/france/provence-alpes-cote-d-azur",
+      "name": "Alpes-Maritimes",
+      "names": {
+        "ar": "الألب البحرية",
+        "de": "Département Alpes-Maritimes",
+        "es": "Alpes Marítimos",
+        "hi": "आल्प-मारितिम",
+        "it": "Alpi Marittime",
+        "ja": "アルプ＝マリティーム県",
+        "pt": "Alpes Marítimos",
+        "ru": "Приморские Альпы",
+        "zh": "滨海阿尔卑斯省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/provence_alpes_cote_d_azur/alpes_maritimes.osm.pbf"
+    },
+    {
+      "id": "europe/france/provence-alpes-cote-d-azur/bouches-du-rhone",
+      "parent": "europe/france/provence-alpes-cote-d-azur",
+      "name": "Bouches-du-Rhône",
+      "names": {
+        "ar": "بوش دو رون",
+        "de": "Département Bouches-du-Rhône",
+        "es": "Bocas del Ródano",
+        "hi": "बुश-दु-रोन",
+        "it": "Bocche del Rodano",
+        "ja": "ブーシュ＝デュ＝ローヌ県",
+        "pt": "Bocas do Ródano",
+        "ru": "Буш-дю-Рон",
+        "zh": "罗讷河口省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/provence_alpes_cote_d_azur/bouches_du_rhone.osm.pbf"
+    },
+    {
+      "id": "europe/france/provence-alpes-cote-d-azur/hautes-alpes",
+      "parent": "europe/france/provence-alpes-cote-d-azur",
+      "name": "Hautes-Alpes",
+      "names": {
+        "ar": "الألب العليا",
+        "de": "Département Hautes-Alpes",
+        "es": "Altos Alpes",
+        "hi": "ओत-आल्प",
+        "it": "Alte Alpi",
+        "ja": "オート＝アルプ県",
+        "pt": "Altos Alpes",
+        "ru": "Верхние Альпы",
+        "zh": "上阿尔卑斯省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/provence_alpes_cote_d_azur/hautes_alpes.osm.pbf"
+    },
+    {
+      "id": "europe/france/provence-alpes-cote-d-azur/var",
+      "parent": "europe/france/provence-alpes-cote-d-azur",
+      "name": "Var",
+      "names": {
+        "ar": "فار",
+        "de": "Département Var",
+        "hi": "वार",
+        "ja": "ヴァール県",
+        "ru": "Вар",
+        "zh": "瓦尔省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/provence_alpes_cote_d_azur/var.osm.pbf"
+    },
+    {
+      "id": "europe/france/provence-alpes-cote-d-azur/vaucluse",
+      "parent": "europe/france/provence-alpes-cote-d-azur",
+      "name": "Vaucluse",
+      "names": {
+        "ar": "فوكلوز",
+        "de": "Département Vaucluse",
+        "hi": "वोक्लुज़",
+        "ja": "ヴォクリューズ県",
+        "ru": "Воклюз",
+        "zh": "沃克吕兹省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/provence_alpes_cote_d_azur/vaucluse.osm.pbf"
+    },
+    {
+      "id": "europe/france/reunion",
+      "parent": "europe/france",
+      "name": "La Réunion",
+      "names": {
+        "ar": "ريونيون",
+        "de": "Réunion",
+        "en": "Réunion",
+        "es": "Reunión",
+        "hi": "रेयूनियों",
+        "it": "Riunione",
+        "ja": "レユニオン",
+        "nl": "Réunion",
+        "pt": "Reunião",
+        "ru": "Реюньон",
+        "tr": "Réunion",
+        "zh": "留尼汪"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/reunion/reunion-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/rhone-alpes",
+      "parent": "europe/france",
+      "name": "Rhône-Alpes",
+      "names": {
+        "ar": "رون ألب",
+        "es": "Ródano-Alpes",
+        "hi": "रोन-आल्प",
+        "it": "Rodano-Alpi",
+        "ja": "ローヌ＝アルプ地域圏",
+        "pt": "Ródano-Alpes",
+        "ru": "Рона — Альпы",
+        "zh": "罗讷-阿尔卑斯"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/rhone-alpes/rhone-alpes-latest.osm.pbf"
+    },
+    {
+      "id": "europe/france/rhone-alpes/ain",
+      "parent": "europe/france/rhone-alpes",
+      "name": "Ain",
+      "names": {
+        "ar": "آن",
+        "de": "Département Ain",
+        "hi": "एं",
+        "ja": "アン県",
+        "ru": "Эн",
+        "zh": "安省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/rhone_alpes/ain.osm.pbf"
+    },
+    {
+      "id": "europe/france/rhone-alpes/ardeche",
+      "parent": "europe/france/rhone-alpes",
+      "name": "Ardèche",
+      "names": {
+        "ar": "الأرديش",
+        "es": "Ardecha",
+        "hi": "आर्देश",
+        "ja": "アルデシュ県",
+        "ru": "Ардеш",
+        "zh": "阿尔代什省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/rhone_alpes/ardeche.osm.pbf"
+    },
+    {
+      "id": "europe/france/rhone-alpes/drome",
+      "parent": "europe/france/rhone-alpes",
+      "name": "Drôme",
+      "names": {
+        "ar": "دروم",
+        "de": "Département Drôme",
+        "hi": "द्रोम",
+        "ja": "ドローム県",
+        "ru": "Дром",
+        "zh": "德龙省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/rhone_alpes/drome.osm.pbf"
+    },
+    {
+      "id": "europe/france/rhone-alpes/haute-savoie",
+      "parent": "europe/france/rhone-alpes",
+      "name": "Haute-Savoie",
+      "names": {
+        "ar": "سافوا العليا",
+        "de": "Département Haute-Savoie",
+        "es": "Alta Saboya",
+        "hi": "ओत-साव्वा",
+        "it": "Alta Savoia",
+        "ja": "オート＝サヴォワ県",
+        "pt": "Alta Saboia",
+        "ru": "Верхняя Савойя",
+        "zh": "上萨瓦省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/rhone_alpes/haute_savoie.osm.pbf"
+    },
+    {
+      "id": "europe/france/rhone-alpes/isere",
+      "parent": "europe/france/rhone-alpes",
+      "name": "Isère",
+      "names": {
+        "ar": "إزار",
+        "de": "Département Isère",
+        "hi": "इज़ेर",
+        "ja": "イゼール県",
+        "ru": "Изер",
+        "zh": "伊泽尔省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/rhone_alpes/isere.osm.pbf"
+    },
+    {
+      "id": "europe/france/rhone-alpes/loire",
+      "parent": "europe/france/rhone-alpes",
+      "name": "Loire",
+      "names": {
+        "ar": "لوار",
+        "es": "Loira",
+        "hi": "ल्वार",
+        "it": "Loira",
+        "ja": "ロワール県",
+        "ru": "Луара",
+        "zh": "卢瓦尔省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/rhone_alpes/loire.osm.pbf"
+    },
+    {
+      "id": "europe/france/rhone-alpes/rhone",
+      "parent": "europe/france/rhone-alpes",
+      "name": "Rhône",
+      "names": {
+        "ar": "رون",
+        "de": "Circonscription départementale du Rhône",
+        "en": "departmental district of the Rhône",
+        "es": "Ródano",
+        "hi": "रोन (विभाग)",
+        "it": "Rodano",
+        "ja": "ローヌ県",
+        "pt": "Ródano",
+        "ru": "Рона",
+        "zh": "罗讷省级行政区"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/rhone_alpes/rhone.osm.pbf"
+    },
+    {
+      "id": "europe/france/rhone-alpes/savoie",
+      "parent": "europe/france/rhone-alpes",
+      "name": "Savoie",
+      "names": {
+        "ar": "سافوا",
+        "es": "Saboya",
+        "hi": "सवोई",
+        "it": "Savoia",
+        "ja": "サヴォワ",
+        "pt": "Saboia",
+        "ru": "Савойя",
+        "zh": "萨瓦省"
+      },
+      "kind": "district",
+      "source": "https://download.openstreetmap.fr/extracts/europe/france/rhone_alpes/savoie.osm.pbf"
+    },
+    {
+      "id": "europe/georgia",
+      "parent": "europe",
+      "name": "Georgia",
+      "names": {
+        "ar": "جورجيا",
+        "de": "Georgien",
+        "fr": "Géorgie",
+        "hi": "जॉर्जिया",
+        "ja": "ジョージア",
+        "nl": "Georgië",
+        "pt": "Geórgia",
+        "ru": "Грузия",
+        "tr": "Gürcistan",
+        "zh": "格鲁吉亚"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/georgia/georgia-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany",
+      "parent": "europe",
+      "name": "Germany",
+      "names": {
+        "ar": "ألمانيا",
+        "de": "Deutschland",
+        "es": "Alemania",
+        "fr": "Allemagne",
+        "hi": "जर्मनी",
+        "it": "Germania",
+        "ja": "ドイツ",
+        "nl": "Duitsland",
+        "pt": "Alemanha",
+        "ru": "Германия",
+        "tr": "Almanya",
+        "zh": "德國"
+      },
+      "kind": "country"
+    },
+    {
+      "id": "europe/germany/baden-wuerttemberg",
+      "parent": "europe/germany",
+      "name": "Baden-Württemberg",
+      "names": {
+        "ar": "بادن-فورتمبيرغ",
+        "es": "Baden-Wurtemberg",
+        "fr": "Bade-Wurtemberg",
+        "hi": "बाडन-वुर्टमबर्ग",
+        "ja": "バーデン＝ヴュルテンベルク州",
+        "ru": "Баден-Вюртемберг",
+        "zh": "巴登-符腾堡州"
+      },
+      "kind": "region"
+    },
+    {
+      "id": "europe/germany/baden-wuerttemberg/freiburg-regbez",
+      "parent": "europe/germany/baden-wuerttemberg",
+      "name": "Regierungsbezirk Freiburg",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/freiburg-regbez/freiburg-regbez-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/baden-wuerttemberg/karlsruhe-regbez",
+      "parent": "europe/germany/baden-wuerttemberg",
+      "name": "Regierungsbezirk Karlsruhe",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/karlsruhe-regbez/karlsruhe-regbez-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/baden-wuerttemberg/stuttgart-regbez",
+      "parent": "europe/germany/baden-wuerttemberg",
+      "name": "Regierungsbezirk Stuttgart",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/stuttgart-regbez/stuttgart-regbez-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/baden-wuerttemberg/tuebingen-regbez",
+      "parent": "europe/germany/baden-wuerttemberg",
+      "name": "Regierungsbezirk Tübingen",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/tuebingen-regbez/tuebingen-regbez-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/bayern",
+      "parent": "europe/germany",
+      "name": "Bayern",
+      "names": {
+        "ar": "بافاريا",
+        "en": "Bavaria",
+        "es": "Baviera",
+        "fr": "Bavière",
+        "hi": "बायर्न",
+        "it": "Baviera",
+        "ja": "バイエルン州",
+        "nl": "Beieren",
+        "pt": "Baviera",
+        "ru": "Бавария",
+        "tr": "Bavyera",
+        "zh": "巴伐利亚州"
+      },
+      "kind": "region"
+    },
+    {
+      "id": "europe/germany/bayern/mittelfranken",
+      "parent": "europe/germany/bayern",
+      "name": "Mittelfranken",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/germany/bayern/mittelfranken/mittelfranken-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/bayern/niederbayern",
+      "parent": "europe/germany/bayern",
+      "name": "Niederbayern",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/germany/bayern/niederbayern/niederbayern-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/bayern/oberbayern",
+      "parent": "europe/germany/bayern",
+      "name": "Oberbayern",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/germany/bayern/oberbayern/oberbayern-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/bayern/oberfranken",
+      "parent": "europe/germany/bayern",
+      "name": "Oberfranken",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/germany/bayern/oberfranken/oberfranken-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/bayern/oberpfalz",
+      "parent": "europe/germany/bayern",
+      "name": "Oberpfalz",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/germany/bayern/oberpfalz/oberpfalz-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/bayern/schwaben",
+      "parent": "europe/germany/bayern",
+      "name": "Schwaben",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/germany/bayern/schwaben/schwaben-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/bayern/unterfranken",
+      "parent": "europe/germany/bayern",
+      "name": "Unterfranken",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/germany/bayern/unterfranken/unterfranken-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/berlin",
+      "parent": "europe/germany",
+      "name": "Berlin",
+      "names": {
+        "ar": "برلين",
+        "es": "Berlín",
+        "hi": "बर्लिन",
+        "it": "Berlino",
+        "ja": "ベルリン",
+        "nl": "Berlijn",
+        "pt": "Berlim",
+        "ru": "Берлин",
+        "zh": "柏林"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/germany/berlin/berlin-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/brandenburg",
+      "parent": "europe/germany",
+      "name": "Brandenburg (mit Berlin)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/germany/brandenburg/brandenburg-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/bremen",
+      "parent": "europe/germany",
+      "name": "Bremen",
+      "names": {
+        "ar": "ولاية بريمن",
+        "de": "Freie Hansestadt Bremen",
+        "fr": "land de Brême",
+        "hi": "ब्रेमेन",
+        "it": "Brema",
+        "ja": "ブレーメン州",
+        "ru": "Бремен",
+        "zh": "不來梅州"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/germany/bremen/bremen-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/hamburg",
+      "parent": "europe/germany",
+      "name": "Hamburg",
+      "names": {
+        "ar": "هامبورغ",
+        "es": "Hamburgo",
+        "fr": "Hambourg",
+        "hi": "हैम्बर्ग",
+        "it": "Amburgo",
+        "ja": "ハンブルク",
+        "pt": "Hamburgo",
+        "ru": "Гамбург",
+        "zh": "汉堡"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/germany/hamburg/hamburg-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/hessen",
+      "parent": "europe/germany",
+      "name": "Hessen",
+      "names": {
+        "ar": "هسن",
+        "en": "Hesse",
+        "es": "Hesse",
+        "fr": "Hesse",
+        "hi": "हेसे",
+        "it": "Assia",
+        "ja": "ヘッセン州",
+        "pt": "Hesse",
+        "ru": "Гессен",
+        "zh": "黑森州"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/germany/hessen/hessen-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/mecklenburg-vorpommern",
+      "parent": "europe/germany",
+      "name": "Mecklenburg-Vorpommern",
+      "names": {
+        "ar": "مكلنبورغ فوربومرن",
+        "es": "Mecklemburgo-Pomerania Occidental",
+        "fr": "Mecklembourg-Poméranie-Occidentale",
+        "hi": "मेक्लनबर्ग-फ़ोरपॉमर्न",
+        "it": "Meclemburgo-Pomerania Anteriore",
+        "ja": "メクレンブルク＝フォアポンメルン州",
+        "nl": "Mecklenburg-Voor-Pommeren",
+        "pt": "Mecklemburgo-Pomerânia Ocidental",
+        "ru": "Мекленбург-Передняя Померания",
+        "zh": "梅克伦堡－前波美拉尼亚"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/germany/mecklenburg-vorpommern/mecklenburg-vorpommern-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/niedersachsen",
+      "parent": "europe/germany",
+      "name": "Niedersachsen (mit Bremen)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/germany/niedersachsen/niedersachsen-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/nordrhein-westfalen",
+      "parent": "europe/germany",
+      "name": "Nordrhein-Westfalen",
+      "names": {
+        "ar": "شمال الراين-وستفاليا",
+        "en": "North Rhine-Westphalia",
+        "es": "Renania del Norte-Westfalia",
+        "fr": "Rhénanie-du-Nord-Westphalie",
+        "hi": "उत्तर राइन-वेस्टफ़ालन",
+        "it": "Renania Settentrionale-Vestfalia",
+        "ja": "ノルトライン＝ヴェストファーレン州",
+        "nl": "Noordrijn-Westfalen",
+        "pt": "Renânia do Norte-Vestfália",
+        "ru": "Северный Рейн-Вестфалия",
+        "tr": "Kuzey Ren-Vestfalya",
+        "zh": "北莱茵-威斯特法伦州"
+      },
+      "kind": "region"
+    },
+    {
+      "id": "europe/germany/nordrhein-westfalen/arnsberg-regbez",
+      "parent": "europe/germany/nordrhein-westfalen",
+      "name": "Regierungsbezirk Arnsberg",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/arnsberg-regbez/arnsberg-regbez-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/nordrhein-westfalen/detmold-regbez",
+      "parent": "europe/germany/nordrhein-westfalen",
+      "name": "Regierungsbezirk Detmold",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/detmold-regbez/detmold-regbez-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/nordrhein-westfalen/duesseldorf-regbez",
+      "parent": "europe/germany/nordrhein-westfalen",
+      "name": "Regierungsbezirk Düsseldorf",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/duesseldorf-regbez/duesseldorf-regbez-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/nordrhein-westfalen/koeln-regbez",
+      "parent": "europe/germany/nordrhein-westfalen",
+      "name": "Regierungsbezirk Köln",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/koeln-regbez/koeln-regbez-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/nordrhein-westfalen/muenster-regbez",
+      "parent": "europe/germany/nordrhein-westfalen",
+      "name": "Regierungsbezirk Münster",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/muenster-regbez/muenster-regbez-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/rheinland-pfalz",
+      "parent": "europe/germany",
+      "name": "Rheinland-Pfalz",
+      "names": {
+        "ar": "راينلند بالاتينات",
+        "en": "Rhineland-Palatinate",
+        "es": "Renania-Palatinado",
+        "fr": "Rhénanie-Palatinat",
+        "hi": "राइनलांड-प्फ़ाल्त्स",
+        "it": "Renania-Palatinato",
+        "ja": "ラインラント＝プファルツ州",
+        "nl": "Rijnland-Palts",
+        "pt": "Renânia-Palatinado",
+        "ru": "Рейнланд-Пфальц",
+        "tr": "Renanya-Palatina",
+        "zh": "莱茵兰-普法尔茨州"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/germany/rheinland-pfalz/rheinland-pfalz-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/saarland",
+      "parent": "europe/germany",
+      "name": "Saarland",
+      "names": {
+        "ar": "سارلاند",
+        "es": "Sarre",
+        "fr": "Sarre",
+        "hi": "सार प्रदेश",
+        "ja": "ザールラント州",
+        "pt": "Sarre",
+        "ru": "Саар",
+        "zh": "萨尔兰州"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/germany/saarland/saarland-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/sachsen",
+      "parent": "europe/germany",
+      "name": "Sachsen",
+      "names": {
+        "ar": "سكسونيا",
+        "en": "Saxony",
+        "es": "Sajonia",
+        "fr": "Saxe",
+        "hi": "सैक्सनी",
+        "it": "Sassonia",
+        "ja": "ザクセン州",
+        "nl": "Saksen",
+        "pt": "Saxónia",
+        "ru": "Саксония",
+        "tr": "Saksonya",
+        "zh": "萨克森自由州"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/germany/sachsen/sachsen-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/sachsen-anhalt",
+      "parent": "europe/germany",
+      "name": "Sachsen-Anhalt",
+      "names": {
+        "ar": "سكسونيا أنهالت",
+        "en": "Saxony-Anhalt",
+        "es": "Sajonia-Anhalt",
+        "fr": "Saxe-Anhalt",
+        "hi": "सैक्सनी-अनहाल्ट",
+        "it": "Sassonia-Anhalt",
+        "ja": "ザクセン＝アンハルト州",
+        "nl": "Saksen-Anhalt",
+        "pt": "Saxónia-Anhalt",
+        "ru": "Саксония-Анхальт",
+        "tr": "Saksonya-Anhalt",
+        "zh": "萨克森-安哈尔特州"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/germany/sachsen-anhalt/sachsen-anhalt-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/schleswig-holstein",
+      "parent": "europe/germany",
+      "name": "Schleswig-Holstein",
+      "names": {
+        "ar": "شلسفيغ هولشتاين",
+        "hi": "श्लेसविग-होलश्टाइन",
+        "ja": "シュレースヴィヒ＝ホルシュタイン州",
+        "nl": "Sleeswijk-Holstein",
+        "ru": "Шлезвиг-Гольштейн",
+        "zh": "石勒苏益格-荷尔斯泰因"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/germany/schleswig-holstein/schleswig-holstein-latest.osm.pbf"
+    },
+    {
+      "id": "europe/germany/thueringen",
+      "parent": "europe/germany",
+      "name": "Thüringen",
+      "names": {
+        "ar": "تورينغن",
+        "en": "Thuringia",
+        "es": "Turingia",
+        "fr": "Thuringe",
+        "hi": "ठुरुंगिया",
+        "it": "Turingia",
+        "ja": "テューリンゲン州",
+        "pt": "Turíngia",
+        "ru": "Тюрингия",
+        "tr": "Türingiya",
+        "zh": "圖林根州"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/germany/thueringen/thueringen-latest.osm.pbf"
+    },
+    {
+      "id": "europe/greece",
+      "parent": "europe",
+      "name": "Greece",
+      "names": {
+        "ar": "اليونان",
+        "de": "Griechenland",
+        "es": "Grecia",
+        "fr": "Grèce",
+        "hi": "यूनान",
+        "it": "Grecia",
+        "ja": "ギリシャ",
+        "nl": "Griekenland",
+        "pt": "Grécia",
+        "ru": "Греция",
+        "tr": "Yunanistan",
+        "zh": "希腊"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/greece/greece-latest.osm.pbf"
+    },
+    {
+      "id": "europe/guernsey-jersey",
+      "parent": "europe",
+      "name": "Guernsey and Jersey",
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/guernsey-jersey/guernsey-jersey-latest.osm.pbf"
+    },
+    {
+      "id": "europe/hungary",
+      "parent": "europe",
+      "name": "Hungary",
+      "names": {
+        "ar": "المجر",
+        "de": "Ungarn",
+        "es": "Hungría",
+        "fr": "Hongrie",
+        "hi": "हंगरी",
+        "it": "Ungheria",
+        "ja": "ハンガリー",
+        "nl": "Hongarije",
+        "pt": "Hungria",
+        "ru": "Венгрия",
+        "tr": "Macaristan",
+        "zh": "匈牙利"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/hungary/hungary-latest.osm.pbf"
+    },
+    {
+      "id": "europe/iceland",
+      "parent": "europe",
+      "name": "Iceland",
+      "names": {
+        "ar": "آيسلندا",
+        "de": "Island",
+        "es": "Islandia",
+        "fr": "Islande",
+        "hi": "आइसलैण्ड",
+        "it": "Islanda",
+        "ja": "アイスランド",
+        "nl": "IJsland",
+        "pt": "Islândia",
+        "ru": "Исландия",
+        "tr": "İzlanda",
+        "zh": "冰島"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/iceland/iceland-latest.osm.pbf"
+    },
+    {
+      "id": "europe/ireland-and-northern-ireland",
+      "parent": "europe",
+      "name": "Ireland and Northern Ireland",
+      "names": {
+        "ar": "أيرلندا",
+        "de": "Irland",
+        "en": "Ireland",
+        "es": "Irlanda",
+        "fr": "Irlande",
+        "hi": "आयरलैण्ड",
+        "it": "Irlanda",
+        "ja": "アイルランド",
+        "nl": "Ierland",
+        "pt": "Irlanda",
+        "ru": "Ирландия",
+        "tr": "İrlanda",
+        "zh": "愛爾蘭共和國"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-latest.osm.pbf"
+    },
+    {
+      "id": "europe/isle-of-man",
+      "parent": "europe",
+      "name": "Isle of Man",
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/isle-of-man/isle-of-man-latest.osm.pbf"
+    },
+    {
+      "id": "europe/italy",
+      "parent": "europe",
+      "name": "Italy",
+      "names": {
+        "ar": "إيطاليا",
+        "de": "Italien",
+        "es": "Italia",
+        "fr": "Italie",
+        "hi": "इटली",
+        "it": "Italia",
+        "ja": "イタリア",
+        "nl": "Italië",
+        "pt": "Itália",
+        "ru": "Италия",
+        "tr": "İtalya",
+        "zh": "意大利"
+      },
+      "kind": "country"
+    },
+    {
+      "id": "europe/italy/centro",
+      "parent": "europe/italy",
+      "name": "Centro",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/italy/centro/centro-latest.osm.pbf"
+    },
+    {
+      "id": "europe/italy/isole",
+      "parent": "europe/italy",
+      "name": "Isole",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/italy/isole/isole-latest.osm.pbf"
+    },
+    {
+      "id": "europe/italy/nord-est",
+      "parent": "europe/italy",
+      "name": "Nord-Est",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/italy/nord-est/nord-est-latest.osm.pbf"
+    },
+    {
+      "id": "europe/italy/nord-ovest",
+      "parent": "europe/italy",
+      "name": "Nord-Ovest",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/italy/nord-ovest/nord-ovest-latest.osm.pbf"
+    },
+    {
+      "id": "europe/italy/sud",
+      "parent": "europe/italy",
+      "name": "Sud",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/italy/sud/sud-latest.osm.pbf"
+    },
+    {
+      "id": "europe/kosovo",
+      "parent": "europe",
+      "name": "Kosovo",
+      "names": {
+        "ar": "قوصوة ومتوخية",
+        "de": "Autonome Provinz Kosovo und Metochien",
+        "en": "Kosovo and Metohija",
+        "es": "Provincia Autónoma de Kosovo y Metohija",
+        "fr": "Kosovo-et-Métochie",
+        "it": "Provincia autonoma del Kosovo e Metochia",
+        "ja": "コソボ・メトヒヤ自治州",
+        "nl": "Autonome Provincie Kosovo en Metohija",
+        "pt": "Província Autônoma de Kosovo e Metohija",
+        "ru": "Косово и Метохия",
+        "tr": "Kosova ve Metohiya Özerk Bölgesi",
+        "zh": "科索沃和梅托希亚自治省"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/kosovo/kosovo-latest.osm.pbf"
+    },
+    {
+      "id": "europe/latvia",
+      "parent": "europe",
+      "name": "Latvia",
+      "names": {
+        "ar": "لاتفيا",
+        "de": "Lettland",
+        "es": "Letonia",
+        "fr": "Lettonie",
+        "hi": "लातविया",
+        "it": "Lettonia",
+        "ja": "ラトビア",
+        "nl": "Letland",
+        "pt": "Letónia",
+        "ru": "Латвия",
+        "tr": "Letonya",
+        "zh": "拉脫維亞"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/latvia/latvia-latest.osm.pbf"
+    },
+    {
+      "id": "europe/liechtenstein",
+      "parent": "europe",
+      "name": "Liechtenstein",
+      "names": {
+        "ar": "ليختنشتاين",
+        "hi": "लिक्टेन्स्टाइन",
+        "ja": "リヒテンシュタイン",
+        "ru": "Лихтенштейн",
+        "tr": "Lihtenştayn",
+        "zh": "列支敦斯登"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/liechtenstein/liechtenstein-latest.osm.pbf"
+    },
+    {
+      "id": "europe/lithuania",
+      "parent": "europe",
+      "name": "Lithuania",
+      "names": {
+        "ar": "لتوانيا",
+        "de": "Litauen",
+        "es": "Lituania",
+        "fr": "Lituanie",
+        "hi": "लिथुआनिया",
+        "it": "Lituania",
+        "ja": "リトアニア",
+        "nl": "Litouwen",
+        "pt": "Lituânia",
+        "ru": "Литва",
+        "tr": "Litvanya",
+        "zh": "立陶宛"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/lithuania/lithuania-latest.osm.pbf"
+    },
+    {
+      "id": "europe/luxembourg",
+      "parent": "europe",
+      "name": "Luxembourg",
+      "names": {
+        "ar": "لوكسمبورغ",
+        "de": "Luxemburg",
+        "es": "Luxemburgo",
+        "hi": "लक्ज़मबर्ग",
+        "it": "Lussemburgo",
+        "ja": "ルクセンブルク",
+        "nl": "Luxemburg",
+        "pt": "Luxemburgo",
+        "ru": "Люксембург",
+        "tr": "Lüksemburg",
+        "zh": "卢森堡"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/luxembourg/luxembourg-latest.osm.pbf"
+    },
+    {
+      "id": "europe/macedonia",
+      "parent": "europe",
+      "name": "Macedonia",
+      "names": {
+        "ar": "مقدونيا الشمالية",
+        "de": "Nordmazedonien",
+        "en": "North Macedonia",
+        "es": "Macedonia del Norte",
+        "fr": "Macédoine du Nord",
+        "hi": "उत्तर मैसिडोनिया",
+        "it": "Macedonia del Nord",
+        "ja": "北マケドニア",
+        "nl": "Noord-Macedonië",
+        "pt": "Macedónia do Norte",
+        "ru": "Северная Македония",
+        "tr": "Kuzey Makedonya",
+        "zh": "北马其顿"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/macedonia/macedonia-latest.osm.pbf"
+    },
+    {
+      "id": "europe/malta",
+      "parent": "europe",
+      "name": "Malta",
+      "names": {
+        "ar": "مالطا",
+        "fr": "Malte",
+        "hi": "माल्टा",
+        "ja": "マルタ",
+        "ru": "Мальта",
+        "zh": "馬耳他"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/malta/malta-latest.osm.pbf"
+    },
+    {
+      "id": "europe/moldova",
+      "parent": "europe",
+      "name": "Moldova",
+      "names": {
+        "ar": "مولدوفا",
+        "de": "Moldau",
+        "es": "Moldavia",
+        "fr": "Moldavie",
+        "hi": "मोल्दोवा",
+        "it": "Moldavia",
+        "ja": "モルドバ",
+        "nl": "Moldavië",
+        "pt": "Moldávia",
+        "ru": "Молдова",
+        "zh": "摩爾多瓦"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/moldova/moldova-latest.osm.pbf"
+    },
+    {
+      "id": "europe/monaco",
+      "parent": "europe",
+      "name": "Monaco",
+      "names": {
+        "ar": "موناكو",
+        "es": "Mónaco",
+        "hi": "मोनाको",
+        "it": "Principato di Monaco",
+        "ja": "モナコ",
+        "pt": "Mónaco",
+        "ru": "Монако",
+        "tr": "Monako",
+        "zh": "摩納哥"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/monaco/monaco-latest.osm.pbf"
+    },
+    {
+      "id": "europe/montenegro",
+      "parent": "europe",
+      "name": "Montenegro",
+      "names": {
+        "ar": "الجبل الأسود",
+        "fr": "Monténégro",
+        "hi": "मोंटेनेग्रो",
+        "ja": "モンテネグロ",
+        "ru": "Черногория",
+        "tr": "Karadağ",
+        "zh": "蒙特內哥羅"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/montenegro/montenegro-latest.osm.pbf"
+    },
+    {
+      "id": "europe/netherlands",
+      "parent": "europe",
+      "name": "Netherlands",
+      "names": {
+        "ar": "مملكة هولندا",
+        "de": "Königreich der Niederlande",
+        "en": "Kingdom of the Netherlands",
+        "es": "Reino de los Países Bajos",
+        "fr": "Royaume des Pays-Bas",
+        "hi": "नीदरलैण्ड",
+        "it": "Regno dei Paesi Bassi",
+        "ja": "オランダ王国",
+        "nl": "Koninkrijk der Nederlanden",
+        "pt": "Reino dos Países Baixos",
+        "ru": "Королевство Нидерландов",
+        "tr": "Hollanda Krallığı",
+        "zh": "荷兰王国"
+      },
+      "kind": "country"
+    },
+    {
+      "id": "europe/netherlands/drenthe",
+      "parent": "europe/netherlands",
+      "name": "Drenthe",
+      "names": {
+        "ar": "دَرِنتَة",
+        "es": "Drente",
+        "hi": "ड्रेंटे",
+        "ja": "ドレンテ州",
+        "pt": "Drente",
+        "ru": "Дренте",
+        "zh": "德伦特省"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/netherlands/drenthe/drenthe-latest.osm.pbf"
+    },
+    {
+      "id": "europe/netherlands/flevoland",
+      "parent": "europe/netherlands",
+      "name": "Flevoland",
+      "names": {
+        "ar": "فليفولند",
+        "es": "Flevolanda",
+        "hi": "फ़्लेवोलैंड",
+        "ja": "フレヴォラント州",
+        "pt": "Flevolândia",
+        "ru": "Флеволанд",
+        "zh": "弗莱福兰省"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/netherlands/flevoland/flevoland-latest.osm.pbf"
+    },
+    {
+      "id": "europe/netherlands/friesland",
+      "parent": "europe/netherlands",
+      "name": "Friesland",
+      "names": {
+        "ar": "فريزلند",
+        "es": "Frisia",
+        "fr": "Frise",
+        "hi": "फ़्रीसलैंड",
+        "it": "Frisia",
+        "ja": "フリースラント州",
+        "pt": "Frísia",
+        "ru": "Фрисландия",
+        "tr": "Frizya",
+        "zh": "弗里斯兰省"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/netherlands/friesland/friesland-latest.osm.pbf"
+    },
+    {
+      "id": "europe/netherlands/gelderland",
+      "parent": "europe/netherlands",
+      "name": "Gelderland",
+      "names": {
+        "ar": "خلدرلند",
+        "es": "Güeldres",
+        "fr": "Gueldre",
+        "hi": "गेल्डरलैंड",
+        "it": "Gheldria",
+        "ja": "ヘルダーラント州",
+        "pt": "Guéldria",
+        "ru": "Гелдерланд",
+        "zh": "海尔德兰省"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/netherlands/gelderland/gelderland-latest.osm.pbf"
+    },
+    {
+      "id": "europe/netherlands/groningen",
+      "parent": "europe/netherlands",
+      "name": "Groningen",
+      "names": {
+        "ar": "مقاطعة خَرُنِنغِن",
+        "es": "Groninga",
+        "fr": "Groningue",
+        "hi": "ग्रोनिंगन",
+        "it": "Groninga",
+        "ja": "フローニンゲン州",
+        "pt": "Groninga",
+        "ru": "Гронинген",
+        "zh": "格罗宁根省"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/netherlands/groningen/groningen-latest.osm.pbf"
+    },
+    {
+      "id": "europe/netherlands/limburg",
+      "parent": "europe/netherlands",
+      "name": "Limburg",
+      "names": {
+        "ar": "لِمبُرخ",
+        "es": "Limburgo",
+        "fr": "Limbourg",
+        "hi": "लिम्बर्ग",
+        "it": "Limburgo",
+        "ja": "リンブルフ州",
+        "pt": "Limburgo",
+        "ru": "Лимбург",
+        "tr": "Limburg, Hollanda",
+        "zh": "林堡省"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/netherlands/limburg/limburg-latest.osm.pbf"
+    },
+    {
+      "id": "europe/netherlands/noord-brabant",
+      "parent": "europe/netherlands",
+      "name": "Noord-Brabant",
+      "names": {
+        "ar": "شمال بربنت",
+        "de": "Nordbrabant",
+        "en": "North Brabant",
+        "es": "Brabante Septentrional",
+        "fr": "Brabant-Septentrional",
+        "hi": "उत्तरी ब्राबांट",
+        "it": "Brabante Settentrionale",
+        "ja": "北ブラバント州",
+        "pt": "Brabante do Norte",
+        "ru": "Северный Брабант",
+        "tr": "Kuzey Brabant",
+        "zh": "北布拉班特省"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/netherlands/noord-brabant/noord-brabant-latest.osm.pbf"
+    },
+    {
+      "id": "europe/netherlands/noord-holland",
+      "parent": "europe/netherlands",
+      "name": "Noord-Holland",
+      "names": {
+        "ar": "شمال هولندا",
+        "de": "Nordholland",
+        "en": "North Holland",
+        "es": "Holanda Septentrional",
+        "fr": "Hollande-Septentrionale",
+        "hi": "उत्तर हॉलैंड",
+        "it": "Olanda Settentrionale",
+        "ja": "北ホラント州",
+        "pt": "Holanda do Norte",
+        "ru": "Северная Голландия",
+        "tr": "Kuzey Hollanda",
+        "zh": "北荷兰省"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/netherlands/noord-holland/noord-holland-latest.osm.pbf"
+    },
+    {
+      "id": "europe/netherlands/overijssel",
+      "parent": "europe/netherlands",
+      "name": "Overijssel",
+      "names": {
+        "ar": "أُفرَيْسِل",
+        "hi": "ओवरेइसल",
+        "ja": "オーファーアイセル州",
+        "pt": "Overissel",
+        "ru": "Оверэйссел",
+        "zh": "上艾瑟尔省"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/netherlands/overijssel/overijssel-latest.osm.pbf"
+    },
+    {
+      "id": "europe/netherlands/utrecht",
+      "parent": "europe/netherlands",
+      "name": "Utrecht",
+      "names": {
+        "ar": "أترخت",
+        "hi": "यूट्रेक्ट",
+        "ja": "ユトレヒト州",
+        "pt": "Utreque",
+        "ru": "Утрехт",
+        "zh": "乌得勒支省"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/netherlands/utrecht/utrecht-latest.osm.pbf"
+    },
+    {
+      "id": "europe/netherlands/zeeland",
+      "parent": "europe/netherlands",
+      "name": "Zeeland",
+      "names": {
+        "ar": "زيلاندا",
+        "es": "Zelanda",
+        "fr": "Zélande",
+        "hi": "ज़ीलैंड",
+        "it": "Zelanda",
+        "ja": "ゼーラント州",
+        "pt": "Zelândia",
+        "ru": "Зеландия",
+        "tr": "Zelanda",
+        "zh": "泽兰省"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/netherlands/zeeland/zeeland-latest.osm.pbf"
+    },
+    {
+      "id": "europe/netherlands/zuid-holland",
+      "parent": "europe/netherlands",
+      "name": "Zuid-Holland",
+      "names": {
+        "ar": "جنوب هولندا",
+        "de": "Südholland",
+        "en": "South Holland",
+        "es": "Holanda Meridional",
+        "fr": "Hollande-Méridionale",
+        "hi": "दक्षिण हॉलैंड",
+        "it": "Olanda Meridionale",
+        "ja": "南ホラント州",
+        "pt": "Holanda do Sul",
+        "ru": "Южная Голландия",
+        "tr": "Güney Hollanda",
+        "zh": "南荷蘭省"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/netherlands/zuid-holland/zuid-holland-latest.osm.pbf"
+    },
+    {
+      "id": "europe/norway",
+      "parent": "europe",
+      "name": "Norway",
+      "names": {
+        "ar": "النرويج",
+        "de": "Norwegen",
+        "es": "Noruega",
+        "fr": "Norvège",
+        "hi": "नॉर्वे",
+        "it": "Norvegia",
+        "ja": "ノルウェー王国",
+        "nl": "Noorwegen",
+        "pt": "Noruega",
+        "ru": "Норвегия",
+        "tr": "Norveç",
+        "zh": "挪威"
+      },
+      "kind": "country"
+    },
+    {
+      "id": "europe/norway/nord-norge",
+      "parent": "europe/norway",
+      "name": "Nord-Norge<br />(Northern Norway)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/norway/nord-norge/nord-norge-latest.osm.pbf"
+    },
+    {
+      "id": "europe/norway/ostlandet",
+      "parent": "europe/norway",
+      "name": "Østlandet<br />(Eastern Norway)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/norway/ostlandet/ostlandet-latest.osm.pbf"
+    },
+    {
+      "id": "europe/norway/sorlandet",
+      "parent": "europe/norway",
+      "name": "Sørlandet<br />(Southern Norway)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/norway/sorlandet/sorlandet-latest.osm.pbf"
+    },
+    {
+      "id": "europe/norway/svalbard-janmayen",
+      "parent": "europe/norway",
+      "name": "Svalbard and Jan Mayen",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/norway/svalbard-janmayen/svalbard-janmayen-latest.osm.pbf"
+    },
+    {
+      "id": "europe/norway/trondelag",
+      "parent": "europe/norway",
+      "name": "Trøndelag<br />(Central Norway)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/norway/trondelag/trondelag-latest.osm.pbf"
+    },
+    {
+      "id": "europe/norway/vestlandet",
+      "parent": "europe/norway",
+      "name": "Vestlandet<br />(Western Norway)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/norway/vestlandet/vestlandet-latest.osm.pbf"
+    },
+    {
+      "id": "europe/poland",
+      "parent": "europe",
+      "name": "Poland",
+      "names": {
+        "ar": "بولندا",
+        "de": "Polen",
+        "es": "Polonia",
+        "fr": "Pologne",
+        "hi": "पोलैंड",
+        "it": "Polonia",
+        "ja": "ポーランド",
+        "nl": "Polen",
+        "pt": "Polónia",
+        "ru": "Польша",
+        "tr": "Polonya",
+        "zh": "波蘭"
+      },
+      "kind": "country"
+    },
+    {
+      "id": "europe/poland/dolnoslaskie",
+      "parent": "europe/poland",
+      "name": "Województwo dolnośląskie<br />(Lower Silesian Voivodeship)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/poland/dolnoslaskie/dolnoslaskie-latest.osm.pbf"
+    },
+    {
+      "id": "europe/poland/kujawsko-pomorskie",
+      "parent": "europe/poland",
+      "name": "Województwo kujawsko-pomorskie<br />(Kuyavian-Pomeranian Voivodeship)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/poland/kujawsko-pomorskie/kujawsko-pomorskie-latest.osm.pbf"
+    },
+    {
+      "id": "europe/poland/lodzkie",
+      "parent": "europe/poland",
+      "name": "Województwo łódzkie<br />(Łódź Voivodeship)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/poland/lodzkie/lodzkie-latest.osm.pbf"
+    },
+    {
+      "id": "europe/poland/lubelskie",
+      "parent": "europe/poland",
+      "name": "Województwo lubelskie<br />(Lublin Voivodeship)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/poland/lubelskie/lubelskie-latest.osm.pbf"
+    },
+    {
+      "id": "europe/poland/lubuskie",
+      "parent": "europe/poland",
+      "name": "Województwo lubuskie<br />(Lubusz Voivodeship)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/poland/lubuskie/lubuskie-latest.osm.pbf"
+    },
+    {
+      "id": "europe/poland/malopolskie",
+      "parent": "europe/poland",
+      "name": "Województwo małopolskie<br />(Lesser Poland Voivodeship)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/poland/malopolskie/malopolskie-latest.osm.pbf"
+    },
+    {
+      "id": "europe/poland/mazowieckie",
+      "parent": "europe/poland",
+      "name": "Województwo mazowieckie<br />(Mazovian Voivodeship)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/poland/mazowieckie/mazowieckie-latest.osm.pbf"
+    },
+    {
+      "id": "europe/poland/opolskie",
+      "parent": "europe/poland",
+      "name": "Województwo opolskie<br />(Opole Voivodeship)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/poland/opolskie/opolskie-latest.osm.pbf"
+    },
+    {
+      "id": "europe/poland/podkarpackie",
+      "parent": "europe/poland",
+      "name": "Województwo podkarpackie<br />(Subcarpathian Voivodeship)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/poland/podkarpackie/podkarpackie-latest.osm.pbf"
+    },
+    {
+      "id": "europe/poland/podlaskie",
+      "parent": "europe/poland",
+      "name": "Województwo podlaskie<br />(Podlaskie Voivodeship)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/poland/podlaskie/podlaskie-latest.osm.pbf"
+    },
+    {
+      "id": "europe/poland/pomorskie",
+      "parent": "europe/poland",
+      "name": "Województwo pomorskie<br />(Pomeranian Voivodeship)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/poland/pomorskie/pomorskie-latest.osm.pbf"
+    },
+    {
+      "id": "europe/poland/slaskie",
+      "parent": "europe/poland",
+      "name": "Województwo śląskie<br />(Silesian Voivodeship)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/poland/slaskie/slaskie-latest.osm.pbf"
+    },
+    {
+      "id": "europe/poland/swietokrzyskie",
+      "parent": "europe/poland",
+      "name": "Województwo świętokrzyskie<br />(Świętokrzyskie Voivodeship)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/poland/swietokrzyskie/swietokrzyskie-latest.osm.pbf"
+    },
+    {
+      "id": "europe/poland/warminsko-mazurskie",
+      "parent": "europe/poland",
+      "name": "Województwo warmińsko-mazurskie<br />(Warmian-Masurian Voivodeship)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/poland/warminsko-mazurskie/warminsko-mazurskie-latest.osm.pbf"
+    },
+    {
+      "id": "europe/poland/wielkopolskie",
+      "parent": "europe/poland",
+      "name": "Województwo wielkopolskie<br />(Greater Poland Voivodeship)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/poland/wielkopolskie/wielkopolskie-latest.osm.pbf"
+    },
+    {
+      "id": "europe/poland/zachodniopomorskie",
+      "parent": "europe/poland",
+      "name": "Województwo zachodniopomorskie<br />(West Pomeranian Voivodeship)",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/poland/zachodniopomorskie/zachodniopomorskie-latest.osm.pbf"
+    },
+    {
+      "id": "europe/portugal",
+      "parent": "europe",
+      "name": "Portugal",
+      "names": {
+        "ar": "البرتغال",
+        "hi": "पुर्तगाल",
+        "it": "Portogallo",
+        "ja": "ポルトガル",
+        "ru": "Португалия",
+        "tr": "Portekiz",
+        "zh": "葡萄牙"
+      },
+      "kind": "country"
+    },
+    {
+      "id": "europe/portugal/azores",
+      "parent": "europe/portugal",
+      "name": "Azores",
+      "names": {
+        "ar": "الأزور",
+        "de": "Azoren",
+        "fr": "Açores",
+        "hi": "एज़ोरेस",
+        "it": "Azzorre",
+        "ja": "アゾレス諸島",
+        "nl": "Azoren",
+        "pt": "Açores",
+        "ru": "Асориш",
+        "tr": "Azorlar",
+        "zh": "亚速尔群岛"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/azores/azores-latest.osm.pbf"
+    },
+    {
+      "id": "europe/romania",
+      "parent": "europe",
+      "name": "Romania",
+      "names": {
+        "ar": "رومانيا",
+        "de": "Rumänien",
+        "es": "Rumania",
+        "fr": "Roumanie",
+        "hi": "रोमानिया",
+        "ja": "ルーマニア",
+        "nl": "Roemenië",
+        "pt": "Roménia",
+        "ru": "Румыния",
+        "tr": "Romanya",
+        "zh": "羅馬尼亞"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/romania/romania-latest.osm.pbf"
+    },
+    {
+      "id": "europe/serbia",
+      "parent": "europe",
+      "name": "Serbia",
+      "names": {
+        "ar": "صربيا",
+        "de": "Serbien",
+        "fr": "Serbie",
+        "hi": "सर्बिया",
+        "ja": "セルビア",
+        "nl": "Servië",
+        "pt": "Sérvia",
+        "ru": "Сербия",
+        "tr": "Sırbistan",
+        "zh": "塞爾維亞"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/serbia/serbia-latest.osm.pbf"
+    },
+    {
+      "id": "europe/slovakia",
+      "parent": "europe",
+      "name": "Slovakia",
+      "names": {
+        "ar": "سلوفاكيا",
+        "de": "Slowakei",
+        "es": "Eslovaquia",
+        "fr": "Slovaquie",
+        "hi": "स्लोवाकिया",
+        "it": "Slovacchia",
+        "ja": "スロバキア",
+        "nl": "Slowakije",
+        "pt": "Eslováquia",
+        "ru": "Словакия",
+        "tr": "Slovakya",
+        "zh": "斯洛伐克"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/slovakia/slovakia-latest.osm.pbf"
+    },
+    {
+      "id": "europe/slovenia",
+      "parent": "europe",
+      "name": "Slovenia",
+      "names": {
+        "ar": "سلوفينيا",
+        "de": "Slowenien",
+        "es": "Eslovenia",
+        "fr": "Slovénie",
+        "hi": "स्लोवेनिया",
+        "ja": "スロベニア",
+        "nl": "Slovenië",
+        "pt": "Eslovénia",
+        "ru": "Словения",
+        "tr": "Slovenya",
+        "zh": "斯洛文尼亞"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/slovenia/slovenia-latest.osm.pbf"
+    },
+    {
+      "id": "europe/spain",
+      "parent": "europe",
+      "name": "Spain",
+      "names": {
+        "ar": "إسبانيا",
+        "de": "Spanien",
+        "es": "España",
+        "fr": "Espagne",
+        "hi": "स्पेन",
+        "it": "Spagna",
+        "ja": "スペイン",
+        "nl": "Spanje",
+        "pt": "Espanha",
+        "ru": "Испания",
+        "tr": "İspanya",
+        "zh": "西班牙"
+      },
+      "kind": "country"
+    },
+    {
+      "id": "europe/spain/andalucia",
+      "parent": "europe/spain",
+      "name": "Andalucía",
+      "names": {
+        "ar": "إقليم الأندلس",
+        "de": "Andalusien",
+        "en": "Andalusia",
+        "fr": "Andalousie",
+        "hi": "अंडालूसिया",
+        "it": "Andalusia",
+        "ja": "アンダルシア州",
+        "nl": "Andalusië",
+        "pt": "Andaluzia",
+        "ru": "Андалусия",
+        "tr": "Endülüs",
+        "zh": "安達盧西亞"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/spain/andalucia/andalucia-latest.osm.pbf"
+    },
+    {
+      "id": "europe/spain/aragon",
+      "parent": "europe/spain",
+      "name": "Aragón",
+      "names": {
+        "ar": "أَرَغـُون",
+        "de": "Aragonien",
+        "en": "Aragon",
+        "fr": "Aragon",
+        "hi": "आरागोन",
+        "it": "Aragona",
+        "ja": "アラゴン州",
+        "pt": "Aragão",
+        "ru": "Арагон",
+        "tr": "Aragon",
+        "zh": "阿拉贡"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/spain/aragon/aragon-latest.osm.pbf"
+    },
+    {
+      "id": "europe/spain/asturias",
+      "parent": "europe/spain",
+      "name": "Asturias",
+      "names": {
+        "ar": "منطقة أشتورية",
+        "de": "Asturien",
+        "fr": "Asturies",
+        "hi": "आस्तुरियास",
+        "it": "Asturie",
+        "ja": "アストゥリアス州",
+        "nl": "Asturië",
+        "pt": "Astúrias",
+        "ru": "Астурия",
+        "tr": "Asturies",
+        "zh": "阿斯图里亚斯自治区"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/spain/asturias/asturias-latest.osm.pbf"
+    },
+    {
+      "id": "europe/spain/cantabria",
+      "parent": "europe/spain",
+      "name": "Cantabria",
+      "names": {
+        "ar": "قنطبرية",
+        "de": "Kantabrien",
+        "fr": "Cantabrie",
+        "hi": "कंटैब्रिया",
+        "ja": "カンタブリア州",
+        "nl": "Cantabrië",
+        "pt": "Cantábria",
+        "ru": "Кантабрия",
+        "tr": "Kantabria",
+        "zh": "坎塔布里亚自治区"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/spain/cantabria/cantabria-latest.osm.pbf"
+    },
+    {
+      "id": "europe/spain/castilla-la-mancha",
+      "parent": "europe/spain",
+      "name": "Castilla-La Mancha",
+      "names": {
+        "ar": "قشتالة-لا مانتشا",
+        "de": "Kastilien-La Mancha",
+        "en": "Castilla–La Mancha",
+        "fr": "Castille-La Manche",
+        "hi": "कास्तिया-ला मांचा",
+        "it": "Castiglia-La Mancia",
+        "ja": "カスティーリャ・ラ・マンチャ州",
+        "nl": "Castilië-La Mancha",
+        "pt": "Castela-Mancha",
+        "ru": "Кастилия-Ла-Манча",
+        "tr": "Kastilya-La Mancha",
+        "zh": "卡斯蒂利亚-拉曼查自治区"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/spain/castilla-la-mancha/castilla-la-mancha-latest.osm.pbf"
+    },
+    {
+      "id": "europe/spain/castilla-y-leon",
+      "parent": "europe/spain",
+      "name": "Castilla y León",
+      "names": {
+        "ar": "قـشتالة وليون",
+        "de": "Kastilien und León",
+        "en": "Castile and León",
+        "fr": "Castille-et-León",
+        "hi": "कैस्टिले और लेओन",
+        "it": "Castiglia e León",
+        "ja": "カスティーリャ・レオン州",
+        "nl": "Castilië en León",
+        "pt": "Castela e Leão",
+        "ru": "Кастилия и Леон",
+        "tr": "Kastilya ve Leon",
+        "zh": "卡斯蒂利亚-莱昂自治区"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/spain/castilla-y-leon/castilla-y-leon-latest.osm.pbf"
+    },
+    {
+      "id": "europe/spain/cataluna",
+      "parent": "europe/spain",
+      "name": "Cataluña",
+      "names": {
+        "ar": "قطلونية",
+        "de": "Katalonien",
+        "en": "Catalonia",
+        "fr": "Catalogne",
+        "hi": "कातालोन्या",
+        "it": "Catalogna",
+        "ja": "カタルーニャ州",
+        "nl": "Catalonië",
+        "pt": "Catalunha",
+        "ru": "Каталония",
+        "tr": "Katalonya",
+        "zh": "加泰罗尼亚自治区"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/spain/cataluna/cataluna-latest.osm.pbf"
+    },
+    {
+      "id": "europe/spain/ceuta",
+      "parent": "europe/spain",
+      "name": "Ceuta",
+      "names": {
+        "ar": "سبتة",
+        "hi": "सेउता",
+        "ja": "セウタ",
+        "ru": "Сеута",
+        "tr": "Sebte",
+        "zh": "休达"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/spain/ceuta/ceuta-latest.osm.pbf"
+    },
+    {
+      "id": "europe/spain/extremadura",
+      "parent": "europe/spain",
+      "name": "Extremadura",
+      "names": {
+        "ar": "إكستريمادورا",
+        "fr": "Estrémadure",
+        "hi": "एक्स्त्रेमादुरा",
+        "it": "Estremadura",
+        "ja": "エストレマドゥーラ州",
+        "pt": "Estremadura",
+        "ru": "Эстремадура",
+        "tr": "Ekstremadura",
+        "zh": "埃斯特雷马杜拉自治区"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/spain/extremadura/extremadura-latest.osm.pbf"
+    },
+    {
+      "id": "europe/spain/galicia",
+      "parent": "europe/spain",
+      "name": "Galicia",
+      "names": {
+        "ar": "منطقة جليقية",
+        "de": "Galicien",
+        "fr": "Galice",
+        "hi": "गलिशिया",
+        "it": "Galizia",
+        "ja": "ガリシア州",
+        "nl": "Galicië",
+        "pt": "Galiza",
+        "ru": "Галисия",
+        "tr": "Galiçya",
+        "zh": "加利西亚自治区"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/spain/galicia/galicia-latest.osm.pbf"
+    },
+    {
+      "id": "europe/spain/islas-baleares",
+      "parent": "europe/spain",
+      "name": "Islas Baleares",
+      "names": {
+        "de": "Balearische Inseln",
+        "en": "Balearic Islands",
+        "fr": "Îles Baléares",
+        "it": "isole Baleari",
+        "ja": "バレアレス諸島",
+        "ru": "Балеарские Острова"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/spain/islas-baleares/islas-baleares-latest.osm.pbf"
+    },
+    {
+      "id": "europe/spain/la-rioja",
+      "parent": "europe/spain",
+      "name": "La Rioja",
+      "names": {
+        "ar": "منطقة رِيُوخة",
+        "hi": "ला रियोख़ा",
+        "ja": "ラ・リオハ州",
+        "ru": "Риоха",
+        "zh": "拉里奥哈自治区"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/spain/la-rioja/la-rioja-latest.osm.pbf"
+    },
+    {
+      "id": "europe/spain/madrid",
+      "parent": "europe/spain",
+      "name": "Madrid",
+      "names": {
+        "ar": "منطقة مدريد",
+        "de": "Autonome Gemeinschaft Madrid",
+        "en": "Community of Madrid",
+        "es": "Comunidad de Madrid",
+        "fr": "communauté de Madrid",
+        "it": "comunità di Madrid",
+        "ja": "マドリード州",
+        "pt": "Comunidade de Madrid",
+        "ru": "Мадрид",
+        "tr": "Madrid Topluluğu",
+        "zh": "马德里自治区"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/spain/madrid/madrid-latest.osm.pbf"
+    },
+    {
+      "id": "europe/spain/melilla",
+      "parent": "europe/spain",
+      "name": "Melilla",
+      "names": {
+        "ar": "مليلية",
+        "hi": "मेलिया",
+        "ja": "メリリャ",
+        "pt": "Melilha",
+        "ru": "Мелилья",
+        "zh": "梅利利亚"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/spain/melilla/melilla-latest.osm.pbf"
+    },
+    {
+      "id": "europe/spain/murcia",
+      "parent": "europe/spain",
+      "name": "Murcia",
+      "names": {
+        "ar": "منطقة مرسية",
+        "de": "Region Murcia",
+        "en": "Region of Murcia",
+        "es": "Región de Murcia",
+        "fr": "région de Murcie",
+        "hi": "मर्सिया",
+        "it": "regione di Murcia",
+        "ja": "ムルシア州",
+        "pt": "Região de Múrcia",
+        "ru": "Мурсия",
+        "zh": "穆尔西亚自治区"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/spain/murcia/murcia-latest.osm.pbf"
+    },
+    {
+      "id": "europe/spain/navarra",
+      "parent": "europe/spain",
+      "name": "Navarra",
+      "names": {
+        "ar": "منطقة نبرة",
+        "en": "Navarre",
+        "fr": "Navarre",
+        "hi": "नाबारा",
+        "ja": "ナバラ州",
+        "ru": "Наварра",
+        "zh": "纳瓦拉自治区"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/spain/navarra/navarra-latest.osm.pbf"
+    },
+    {
+      "id": "europe/spain/pais-vasco",
+      "parent": "europe/spain",
+      "name": "País Vasco",
+      "names": {
+        "ar": "بلاد البشكنش",
+        "de": "Baskenland",
+        "en": "Basque Country",
+        "fr": "Pays basque",
+        "hi": "बास्क प्रदेश",
+        "it": "Paesi Baschi",
+        "ja": "バスク州",
+        "nl": "Baskenland",
+        "pt": "Comunidade Autónoma do País Basco",
+        "ru": "Страна Басков",
+        "tr": "Bask Bölgesi",
+        "zh": "巴斯克地区自治区"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/spain/pais-vasco/pais-vasco-latest.osm.pbf"
+    },
+    {
+      "id": "europe/spain/valencia",
+      "parent": "europe/spain",
+      "name": "Valencia",
+      "names": {
+        "ar": "مقاطعة بلنسية",
+        "de": "Provinz Valencia",
+        "en": "Province of Valencia",
+        "es": "provincia de Valencia",
+        "fr": "province de Valence",
+        "hi": "वैलेंसिया प्रांत",
+        "it": "provincia di Valencia",
+        "ja": "バレンシア県",
+        "pt": "Valência",
+        "ru": "Валенсия",
+        "tr": "Valensiya ili",
+        "zh": "巴伦西亚省"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/spain/valencia/valencia-latest.osm.pbf"
+    },
+    {
+      "id": "europe/sweden",
+      "parent": "europe",
+      "name": "Sweden",
+      "names": {
+        "ar": "السويد",
+        "de": "Schweden",
+        "es": "Suecia",
+        "fr": "Suède",
+        "hi": "स्वीडन",
+        "it": "Svezia",
+        "ja": "スウェーデン",
+        "nl": "Zweden",
+        "pt": "Suécia",
+        "ru": "Швеция",
+        "tr": "İsveç",
+        "zh": "瑞典"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/sweden/sweden-latest.osm.pbf"
+    },
+    {
+      "id": "europe/switzerland",
+      "parent": "europe",
+      "name": "Switzerland",
+      "names": {
+        "ar": "سويسرا",
+        "de": "Schweiz",
+        "es": "Suiza",
+        "fr": "Suisse",
+        "hi": "स्विट्ज़रलैण्ड",
+        "it": "Svizzera",
+        "ja": "スイス",
+        "nl": "Zwitserland",
+        "pt": "Suíça",
+        "ru": "Швейцария",
+        "tr": "İsviçre",
+        "zh": "瑞士"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/switzerland/switzerland-latest.osm.pbf"
+    },
+    {
+      "id": "europe/turkey",
+      "parent": "europe",
+      "name": "Turkey",
+      "names": {
+        "ar": "تركيا",
+        "de": "Türkei",
+        "es": "Turquía",
+        "fr": "Turquie",
+        "hi": "तुर्की",
+        "it": "Turchia",
+        "ja": "トルコ",
+        "nl": "Turkije",
+        "pt": "Turquia",
+        "ru": "Турция",
+        "tr": "Türkiye",
+        "zh": "土耳其"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/turkey/turkey-latest.osm.pbf"
+    },
+    {
+      "id": "europe/ukraine",
+      "parent": "europe",
+      "name": "Ukraine",
+      "names": {
+        "ar": "أوكرانيا",
+        "es": "Ucrania",
+        "hi": "यूक्रेन",
+        "it": "Ucraina",
+        "ja": "ウクライナ",
+        "nl": "Oekraïne",
+        "pt": "Ucrânia",
+        "ru": "Украина",
+        "tr": "Ukrayna",
+        "zh": "烏克蘭"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/ukraine/ukraine-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom",
+      "parent": "europe",
+      "name": "United Kingdom",
+      "names": {
+        "ar": "المملكة المتحدة",
+        "de": "Vereinigtes Königreich",
+        "es": "Reino Unido",
+        "fr": "Royaume-Uni",
+        "hi": "यूनाइटेड किंगडम",
+        "it": "Regno Unito",
+        "ja": "イギリス",
+        "nl": "Verenigd Koninkrijk",
+        "pt": "Reino Unido",
+        "ru": "Великобритания",
+        "tr": "Birleşik Krallık",
+        "zh": "英国"
+      },
+      "kind": "country"
+    },
+    {
+      "id": "europe/united-kingdom/bermuda",
+      "parent": "europe/united-kingdom",
+      "name": "Bermuda",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/bermuda/bermuda-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england",
+      "parent": "europe/united-kingdom",
+      "name": "England",
+      "names": {
+        "ar": "إنجلترا",
+        "es": "Inglaterra",
+        "fr": "Angleterre",
+        "hi": "इंग्लैण्ड",
+        "it": "Inghilterra",
+        "ja": "イングランド",
+        "nl": "Engeland",
+        "pt": "Inglaterra",
+        "ru": "Англия",
+        "tr": "İngiltere",
+        "zh": "英格兰"
+      },
+      "kind": "region"
+    },
+    {
+      "id": "europe/united-kingdom/england/bedfordshire",
+      "parent": "europe/united-kingdom/england",
+      "name": "Bedfordshire",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/bedfordshire/bedfordshire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/berkshire",
+      "parent": "europe/united-kingdom/england",
+      "name": "Berkshire",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/berkshire/berkshire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/bristol",
+      "parent": "europe/united-kingdom/england",
+      "name": "Bristol",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/bristol/bristol-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/buckinghamshire",
+      "parent": "europe/united-kingdom/england",
+      "name": "Buckinghamshire",
+      "names": {
+        "ar": "باكينغهامشير",
+        "ja": "バッキンガムシャー",
+        "ru": "Бакингемшир",
+        "zh": "白金漢郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/buckinghamshire/buckinghamshire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/cambridgeshire",
+      "parent": "europe/united-kingdom/england",
+      "name": "Cambridgeshire",
+      "names": {
+        "ja": "ケンブリッジシャー",
+        "ru": "Кембриджшир",
+        "zh": "劍橋郡 (議會政區)"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/cambridgeshire/cambridgeshire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/cheshire",
+      "parent": "europe/united-kingdom/england",
+      "name": "Cheshire",
+      "names": {
+        "ar": "تشيشير",
+        "hi": "चेशायर",
+        "ja": "チェシャー",
+        "ru": "Чешир",
+        "zh": "柴郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/cheshire/cheshire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/cornwall",
+      "parent": "europe/united-kingdom/england",
+      "name": "Cornwall",
+      "names": {
+        "fr": "Cornouailles",
+        "it": "Consiglio di Cornovaglia",
+        "ja": "コーンウォール",
+        "ru": "Корнуолл"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/cornwall/cornwall-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/cumbria",
+      "parent": "europe/united-kingdom/england",
+      "name": "Cumbria",
+      "names": {
+        "ar": "كمبريا",
+        "hi": "कम्ब्रिया",
+        "ja": "カンブリア",
+        "pt": "Cúmbria",
+        "ru": "Камбрия",
+        "zh": "坎布里亞郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/cumbria/cumbria-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/derbyshire",
+      "parent": "europe/united-kingdom/england",
+      "name": "Derbyshire",
+      "names": {
+        "ar": "ديربيشاير",
+        "ja": "ダービーシャー",
+        "ru": "Дербишир",
+        "zh": "德比郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/derbyshire/derbyshire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/devon",
+      "parent": "europe/united-kingdom/england",
+      "name": "Devon",
+      "names": {
+        "ja": "デヴォン",
+        "ru": "Девон",
+        "zh": "德文郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/devon/devon-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/dorset",
+      "parent": "europe/united-kingdom/england",
+      "name": "Dorset",
+      "names": {
+        "ja": "ドーセット",
+        "nl": "Dorset (district)",
+        "ru": "Дорсет",
+        "zh": "多塞特"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/dorset/dorset-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/durham",
+      "parent": "europe/united-kingdom/england",
+      "name": "Durham",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/durham/durham-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/east-sussex",
+      "parent": "europe/united-kingdom/england",
+      "name": "East Sussex",
+      "names": {
+        "ja": "イースト・サセックス",
+        "ru": "Восточный Суссекс"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/east-sussex/east-sussex-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/east-yorkshire-with-hull",
+      "parent": "europe/united-kingdom/england",
+      "name": "East Yorkshire with Hull",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/east-yorkshire-with-hull/east-yorkshire-with-hull-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/essex",
+      "parent": "europe/united-kingdom/england",
+      "name": "Essex",
+      "names": {
+        "ar": "إسكس",
+        "ja": "エセックス",
+        "ru": "Эссекс"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/essex/essex-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/gloucestershire",
+      "parent": "europe/united-kingdom/england",
+      "name": "Gloucestershire",
+      "names": {
+        "ja": "グロスターシャー",
+        "ru": "Глостершир",
+        "zh": "格洛斯特郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/gloucestershire/gloucestershire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/greater-london",
+      "parent": "europe/united-kingdom/england",
+      "name": "Greater London",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/greater-london/greater-london-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/greater-manchester",
+      "parent": "europe/united-kingdom/england",
+      "name": "Greater Manchester",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/greater-manchester/greater-manchester-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/hampshire",
+      "parent": "europe/united-kingdom/england",
+      "name": "Hampshire",
+      "names": {
+        "ja": "ハンプシャー",
+        "ru": "Гэмпшир"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/hampshire/hampshire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/herefordshire",
+      "parent": "europe/united-kingdom/england",
+      "name": "Herefordshire",
+      "names": {
+        "ar": "هيرفوردشير",
+        "hi": "हरफ़र्डशायर",
+        "ja": "ヘレフォードシャー",
+        "ru": "Херефордшир",
+        "zh": "赫里福德郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/herefordshire/herefordshire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/hertfordshire",
+      "parent": "europe/united-kingdom/england",
+      "name": "Hertfordshire",
+      "names": {
+        "ar": "هارتفوردشير",
+        "hi": "हर्टफ़र्डशायर",
+        "ja": "ハートフォードシャー",
+        "ru": "Хартфордшир",
+        "zh": "赫特福德郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/hertfordshire/hertfordshire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/isle-of-wight",
+      "parent": "europe/united-kingdom/england",
+      "name": "Isle of Wight",
+      "names": {
+        "ar": "وايت",
+        "de": "Insel Wight",
+        "es": "Isla de Wight",
+        "fr": "île de Wight",
+        "hi": "आइल ऑफ़ वाइट",
+        "it": "isola di Wight",
+        "ja": "ワイト島",
+        "nl": "Eiland Wight",
+        "pt": "Ilha de Wight",
+        "ru": "Уайт",
+        "tr": "Wight Adası",
+        "zh": "怀特岛郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/isle-of-wight/isle-of-wight-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/kent",
+      "parent": "europe/united-kingdom/england",
+      "name": "Kent",
+      "names": {
+        "ar": "كنت",
+        "ja": "ケント",
+        "ru": "Кент",
+        "zh": "肯特市"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/kent/kent-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/lancashire",
+      "parent": "europe/united-kingdom/england",
+      "name": "Lancashire",
+      "names": {
+        "ja": "ランカシャー",
+        "ru": "Ланкашир"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/lancashire/lancashire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/leicestershire",
+      "parent": "europe/united-kingdom/england",
+      "name": "Leicestershire",
+      "names": {
+        "ar": "ليسترشير",
+        "ja": "レスターシャー",
+        "ru": "Лестершир"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/leicestershire/leicestershire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/lincolnshire",
+      "parent": "europe/united-kingdom/england",
+      "name": "Lincolnshire",
+      "names": {
+        "ja": "リンカンシャー",
+        "ru": "Линкольншир"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/lincolnshire/lincolnshire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/merseyside",
+      "parent": "europe/united-kingdom/england",
+      "name": "Merseyside",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/merseyside/merseyside-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/norfolk",
+      "parent": "europe/united-kingdom/england",
+      "name": "Norfolk",
+      "names": {
+        "ar": "نورفك",
+        "hi": "नॉरफ़ॉक",
+        "ja": "ノーフォーク",
+        "ru": "Норфолк",
+        "zh": "诺福克郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/norfolk/norfolk-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/north-yorkshire",
+      "parent": "europe/united-kingdom/england",
+      "name": "North Yorkshire",
+      "names": {
+        "de": "North Yorkshire (Unitary Authority)",
+        "es": "Yorkshire del Norte",
+        "fr": "Yorkshire du Nord",
+        "ja": "ノース・ヨークシャー",
+        "ru": "Норт-Йоркшир",
+        "zh": "北约克郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/north-yorkshire/north-yorkshire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/northamptonshire",
+      "parent": "europe/united-kingdom/england",
+      "name": "Northamptonshire",
+      "names": {
+        "ar": "نورثامبتونشير",
+        "hi": "नॉर्थहैम्पटनशायर",
+        "ja": "ノーサンプトンシャー",
+        "ru": "Нортгемптоншир",
+        "zh": "北安普敦郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/northamptonshire/northamptonshire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/northumberland",
+      "parent": "europe/united-kingdom/england",
+      "name": "Northumberland",
+      "names": {
+        "ar": "نورثمبرلاند",
+        "hi": "नॉर्थम्बरलैंड",
+        "ja": "ノーサンバーランド",
+        "ru": "Нортамберленд",
+        "zh": "諾森伯蘭郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/northumberland/northumberland-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/nottinghamshire",
+      "parent": "europe/united-kingdom/england",
+      "name": "Nottinghamshire",
+      "names": {
+        "ja": "ノッティンガムシャー",
+        "ru": "Ноттингемшир",
+        "zh": "諾丁漢郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/nottinghamshire/nottinghamshire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/oxfordshire",
+      "parent": "europe/united-kingdom/england",
+      "name": "Oxfordshire",
+      "names": {
+        "ar": "أكسفوردشير",
+        "hi": "ऑक्सफ़र्डशायर",
+        "ja": "オックスフォードシャー",
+        "ru": "Оксфордшир",
+        "zh": "牛津郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/oxfordshire/oxfordshire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/rutland",
+      "parent": "europe/united-kingdom/england",
+      "name": "Rutland",
+      "names": {
+        "ar": "روتلاند",
+        "hi": "रटलैंड",
+        "ja": "ラトランド",
+        "ru": "Ратленд",
+        "zh": "拉特蘭"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/rutland/rutland-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/shropshire",
+      "parent": "europe/united-kingdom/england",
+      "name": "Shropshire",
+      "names": {
+        "ja": "シュロップシャー",
+        "ru": "Шропшир",
+        "zh": "什罗普郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/shropshire/shropshire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/somerset",
+      "parent": "europe/united-kingdom/england",
+      "name": "Somerset",
+      "names": {
+        "de": "Somerset (Unitary Authority)",
+        "ja": "サマセット",
+        "ru": "Сомерсет"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/somerset/somerset-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/south-yorkshire",
+      "parent": "europe/united-kingdom/england",
+      "name": "South Yorkshire",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/south-yorkshire/south-yorkshire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/staffordshire",
+      "parent": "europe/united-kingdom/england",
+      "name": "Staffordshire",
+      "names": {
+        "ja": "スタッフォードシャー",
+        "ru": "Стаффордшир"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/staffordshire/staffordshire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/suffolk",
+      "parent": "europe/united-kingdom/england",
+      "name": "Suffolk",
+      "names": {
+        "ar": "سوفولك",
+        "hi": "सफ़क",
+        "ja": "サフォーク",
+        "ru": "Суффолк",
+        "zh": "薩福克郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/suffolk/suffolk-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/surrey",
+      "parent": "europe/united-kingdom/england",
+      "name": "Surrey",
+      "names": {
+        "ar": "سري",
+        "hi": "सरी",
+        "ja": "サリー",
+        "ru": "Суррей",
+        "zh": "薩里郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/surrey/surrey-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/tyne-and-wear",
+      "parent": "europe/united-kingdom/england",
+      "name": "Tyne and Wear",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/tyne-and-wear/tyne-and-wear-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/warwickshire",
+      "parent": "europe/united-kingdom/england",
+      "name": "Warwickshire",
+      "names": {
+        "ar": "وركشير",
+        "hi": "वरिकशायर",
+        "ja": "ウォリックシャー",
+        "ru": "Уорикшир",
+        "zh": "沃里克郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/warwickshire/warwickshire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/west-midlands",
+      "parent": "europe/united-kingdom/england",
+      "name": "West Midlands",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/west-midlands/west-midlands-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/west-sussex",
+      "parent": "europe/united-kingdom/england",
+      "name": "West Sussex",
+      "names": {
+        "ar": "غرب ساسكس",
+        "es": "Sussex Occidental",
+        "fr": "Sussex de l'Ouest",
+        "hi": "वेस्ट ससेक्स",
+        "ja": "ウェスト・サセックス",
+        "ru": "Западный Суссекс",
+        "tr": "Batı Sussex",
+        "zh": "西薩塞克斯郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/west-sussex/west-sussex-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/west-yorkshire",
+      "parent": "europe/united-kingdom/england",
+      "name": "West Yorkshire",
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/west-yorkshire/west-yorkshire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/wiltshire",
+      "parent": "europe/united-kingdom/england",
+      "name": "Wiltshire",
+      "names": {
+        "ja": "ウィルトシャー",
+        "ru": "Уилтшир",
+        "zh": "威尔特郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/wiltshire/wiltshire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/england/worcestershire",
+      "parent": "europe/united-kingdom/england",
+      "name": "Worcestershire",
+      "names": {
+        "ar": "ورشستر",
+        "hi": "वॉस्टरशायर",
+        "ja": "ウスターシャー",
+        "ru": "Вустершир",
+        "zh": "伍斯特郡"
+      },
+      "kind": "district",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/england/worcestershire/worcestershire-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/falklands",
+      "parent": "europe/united-kingdom",
+      "name": "Falkland Islands",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/falklands/falklands-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/scotland",
+      "parent": "europe/united-kingdom",
+      "name": "Scotland",
+      "names": {
+        "ar": "إسكتلندا",
+        "de": "Schottland",
+        "es": "Escocia",
+        "fr": "Écosse",
+        "hi": "स्कॉट्लैण्ड",
+        "it": "Scozia",
+        "ja": "スコットランド",
+        "nl": "Schotland",
+        "pt": "Escócia",
+        "ru": "Шотландия",
+        "tr": "İskoçya",
+        "zh": "蘇格蘭"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/scotland/scotland-latest.osm.pbf"
+    },
+    {
+      "id": "europe/united-kingdom/wales",
+      "parent": "europe/united-kingdom",
+      "name": "Wales",
+      "names": {
+        "ar": "ويلز",
+        "es": "Gales",
+        "fr": "pays de Galles",
+        "hi": "वेल्स",
+        "it": "Galles",
+        "ja": "ウェールズ",
+        "pt": "País de Gales",
+        "ru": "Уэльс",
+        "tr": "Galler",
+        "zh": "威爾斯"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/united-kingdom/wales/wales-latest.osm.pbf"
+    }
+  ]
+}

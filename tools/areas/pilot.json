@@ -1,0 +1,41 @@
+{
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "areas": [
+    {
+      "id": "europe",
+      "name": "Europe",
+      "names": {
+        "ar": "أوروبا",
+        "de": "Europa",
+        "es": "Europa",
+        "hi": "यूरोप",
+        "it": "Europa",
+        "ja": "ヨーロッパ",
+        "nl": "Europa",
+        "pt": "Europa",
+        "ru": "Европа",
+        "tr": "Avrupa",
+        "zh": "欧洲"
+      },
+      "kind": "continent"
+    },
+    {
+      "id": "europe/monaco",
+      "parent": "europe",
+      "name": "Monaco",
+      "names": {
+        "ar": "موناكو",
+        "es": "Mónaco",
+        "hi": "मोनाको",
+        "it": "Principato di Monaco",
+        "ja": "モナコ",
+        "pt": "Mónaco",
+        "ru": "Монако",
+        "tr": "Monako",
+        "zh": "摩納哥"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/monaco/monaco-latest.osm.pbf"
+    }
+  ]
+}
