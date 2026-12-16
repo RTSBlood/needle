@@ -1,0 +1,96 @@
+# Builds the offline street data from OpenStreetMap extracts and publishes it as releases of
+# this repository. Run it by hand from the Actions tab; nothing here runs on its own.
+#
+# The data is © OpenStreetMap contributors and published under the ODbL (see tools/README.md).
+name: Offline data
+
+on:
+  workflow_dispatch:
+    inputs:
+      areas:
+        description: Configuration of the areas to publish
+        default: tools/examples/areas.json
+      dataset:
+        description: Name of this version of the data (today's date when empty)
+        required: false
+      prune:
+        description: Delete the releases that the new data no longer uses
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+# Two runs at once would publish two data sets over each other.
+concurrency:
+  group: offline-data
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      AREAS: ${{ inputs.areas }}
+      DATASET_INPUT: ${{ inputs.dataset }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Install the current Rust toolchain
+        run: rustup toolchain install stable --profile minimal --no-self-update && rustup default stable
+
+      - name: Build the data tool
+        run: cargo build --profile tool --locked --package needle-data
+
+      - name: Name the data set
+        run: echo "DATASET=${DATASET_INPUT:-$(date --utc +%Y-%m-%d)}" >> "$GITHUB_ENV"
+
+      # Blocks that did not change since the previous data set are not uploaded again.
+      - name: Fetch the previous list of areas
+        run: gh release download data-index --pattern index.json --dir previous || echo "No data set was published yet."
+
+      # One extract at a time, deleted as soon as its streets are kept: the disk never holds
+      # more than the largest extract.
+      - name: Extract the streets of every area
+        run: |
+          target/tool/needle-data sources "$AREAS" > sources.tsv
+          while IFS=$'\t' read -r area address; do
+            curl --fail --location --silent --show-error --retry 3 --output extract.osm.pbf "$address"
+            target/tool/needle-data extract "$AREAS" "$area" extract.osm.pbf data-work
+            rm extract.osm.pbf
+          done < sources.tsv
+
+      - name: Build the blocks and the list of areas
+        run: |
+          previous=()
+          if [ -f previous/index.json ]; then
+            previous=(--previous previous/index.json)
+          fi
+          target/tool/needle-data build "$AREAS" data-work data-out "$DATASET" "${previous[@]}"
+
+      # The blocks first: the app only learns about them from the list published afterwards.
+      - name: Publish the new blocks
+        run: |
+          while read -r tag; do
+            gh release view "$tag" > /dev/null 2>&1 ||
+              gh release create "$tag" --latest=false --title "Offline data $DATASET" --notes-file tools/release-notes.md
+            gh release upload "$tag" data-out/releases/"$tag"/* --clobber
+          done < data-out/new-releases.txt
+
+      - name: Publish the list of areas
+        run: |
+          gh release view data-index > /dev/null 2>&1 ||
+            gh release create data-index --latest=false --title "Offline data: list of areas" --notes-file tools/release-notes.md
+          gh release upload data-index data-out/index.json --clobber
+
+      - name: Delete the releases that are no longer used
+        if: inputs.prune
+        run: |
+          while read -r tag; do
+            gh release delete "$tag" --yes --cleanup-tag
+          done < data-out/obsolete-releases.txt
