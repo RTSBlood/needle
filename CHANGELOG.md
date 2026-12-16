@@ -1,0 +1,27 @@
+# Changelog
+
+All notable changes to this project are documented in this file. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
+[Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+### Added
+
+- Main screen: a dial with an animated needle, the speed in figures, a second speed, the
+  maximum speed of the session, the travelled distance and the GPS accuracy, in portrait and
+  in landscape.
+- Units: km/h, mph, m/s and knots for speeds; metres and kilometres or feet and miles for
+  distances.
+- Speed limit: a limit typed by hand or the limit of the current street, with a visual alert,
+  a sound and a vibration that can each be turned off.
+- Offline street names and speed limits from OpenStreetMap, downloaded area by area and only
+  when the user asks, with a screen to choose, update and delete areas.
+- A variant of the app without network access.
+- Head-up display mode: the speed alone, mirrored, on a black background.
+- Light, dark and system themes, a pure black background for OLED screens and six accent
+  colours.
+- Thirteen languages, following the language of the device or chosen in the settings.
+- Text that follows the size set for the whole device.
+- A desktop simulator with a scripted drive, to run and capture the app without a phone.
+- `needle-data`, the generator of the offline data, and the workflow that publishes it.
