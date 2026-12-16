@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher icon for Android 7, which has no adaptive icons: the same drawing on a rounded
+     square, cropped to the part that matters. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <path
+        android:fillColor="#1B1E2B"
+        android:pathData="M14,0 h44 a14,14 0 0 1 14,14 v44 a14,14 0 0 1 -14,14 h-44 a14,14 0 0 1 -14,-14 v-44 a14,14 0 0 1 14,-14 z" />
+    <group
+        android:translateX="-18"
+        android:translateY="-18">
+        <!-- The dial: three quarters of a circle, open at the bottom. -->
+        <path
+            android:pathData="M37.03,72.97 A24,24 0 1 1 70.97,72.97"
+            android:strokeColor="#F2F4F8"
+            android:strokeLineCap="round"
+            android:strokeWidth="5" />
+        <!-- The needle. -->
+        <path
+            android:pathData="M54,56 L63.6,40.8"
+            android:strokeColor="#FF3B30"
+            android:strokeLineCap="round"
+            android:strokeWidth="5" />
+        <!-- The hub of the needle. -->
+        <path
+            android:fillColor="#F2F4F8"
+            android:pathData="M49.5,56 a4.5,4.5 0 1 0 9,0 a4.5,4.5 0 1 0 -9,0 z" />
+    </group>
+</vector>
