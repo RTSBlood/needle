@@ -1,0 +1,144 @@
+{
+  "manifest_version": 1,
+  "data_format": 1,
+  "dataset": "2026-12-11",
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "releases": [
+    "data-2026-12-11-000"
+  ],
+  "blocks": [
+    {
+      "id": "6-58-41",
+      "release": 0,
+      "streets": {
+        "size": 78032,
+        "sha256": "3a17d69591069ab89b1b0b2ad51ccb589297afb40852a1c1179a414b51111c66"
+      },
+      "limits": {
+        "size": 1337,
+        "sha256": "86e6bd02493f1558e3ab5e2a8e42d3f8af9bffda568a6476be6b0b4b7bb462f2"
+      }
+    },
+    {
+      "id": "6-59-41",
+      "release": 0,
+      "streets": {
+        "size": 357461,
+        "sha256": "566cc3cde7ac9ac4fefb0238f45d3a44840deba38d4927616f8eed728cf640d4"
+      },
+      "limits": {
+        "size": 6719,
+        "sha256": "f2cab05537d6f5b8ffcf2e9a6b253d2c8d702b6701c7b4de6035a638b84be839"
+      }
+    },
+    {
+      "id": "6-59-42",
+      "release": 0,
+      "streets": {
+        "size": 29815,
+        "sha256": "fecc1b8b078e9d633f0d7632a1042f17012b9ccf16aafdd473bdbc63d9652f55"
+      },
+      "limits": {
+        "size": 954,
+        "sha256": "c26682fc3396706411bdb415549e726635422a418a296f8f7b60124deb69b151"
+      }
+    }
+  ],
+  "areas": [
+    {
+      "id": "europe",
+      "name": "Europe",
+      "names": {
+        "ar": "أوروبا",
+        "de": "Europa",
+        "es": "Europa",
+        "hi": "यूरोप",
+        "it": "Europa",
+        "ja": "ヨーロッパ",
+        "nl": "Europa",
+        "pt": "Europa",
+        "ru": "Европа",
+        "tr": "Avrupa",
+        "zh": "欧洲"
+      },
+      "kind": "continent"
+    },
+    {
+      "id": "europe/france",
+      "parent": "europe",
+      "name": "France",
+      "names": {
+        "ar": "فرنسا",
+        "de": "Frankreich",
+        "es": "Francia",
+        "hi": "फ़्रांस",
+        "it": "Francia",
+        "ja": "フランス",
+        "nl": "Frankrijk",
+        "pt": "França",
+        "ru": "Франция",
+        "tr": "Fransa",
+        "zh": "法国"
+      },
+      "kind": "country"
+    },
+    {
+      "id": "europe/france/corse",
+      "parent": "europe/france",
+      "name": "Corse",
+      "names": {
+        "ar": "كورسيكا",
+        "de": "Korsika",
+        "en": "Corsica",
+        "es": "Córcega",
+        "hi": "कोर्सिका",
+        "it": "Corsica",
+        "ja": "コルシカ",
+        "nl": "Corsica",
+        "pt": "Córsega",
+        "ru": "Корсика",
+        "tr": "Korsika",
+        "zh": "科西嘉"
+      },
+      "kind": "region",
+      "blocks": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "europe/liechtenstein",
+      "parent": "europe",
+      "name": "Liechtenstein",
+      "names": {
+        "ar": "ليختنشتاين",
+        "hi": "लिकटेंस्टाइन",
+        "ja": "リヒテンシュタイン",
+        "ru": "Лихтенштейн",
+        "zh": "列支敦士登"
+      },
+      "kind": "country",
+      "blocks": [
+        2
+      ]
+    },
+    {
+      "id": "europe/monaco",
+      "parent": "europe",
+      "name": "Monaco",
+      "names": {
+        "ar": "موناكو",
+        "es": "Mónaco",
+        "hi": "मोनाको",
+        "ja": "モナコ",
+        "pt": "Mónaco",
+        "ru": "Монако",
+        "zh": "摩纳哥"
+      },
+      "kind": "country",
+      "blocks": [
+        0
+      ]
+    }
+  ]
+}

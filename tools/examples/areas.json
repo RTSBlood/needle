@@ -1,0 +1,93 @@
+{
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "areas": [
+    {
+      "id": "europe",
+      "name": "Europe",
+      "names": {
+        "ar": "أوروبا",
+        "de": "Europa",
+        "es": "Europa",
+        "hi": "यूरोप",
+        "it": "Europa",
+        "ja": "ヨーロッパ",
+        "nl": "Europa",
+        "pt": "Europa",
+        "ru": "Европа",
+        "tr": "Avrupa",
+        "zh": "欧洲"
+      },
+      "kind": "continent"
+    },
+    {
+      "id": "europe/france",
+      "parent": "europe",
+      "name": "France",
+      "names": {
+        "ar": "فرنسا",
+        "de": "Frankreich",
+        "es": "Francia",
+        "hi": "फ़्रांस",
+        "it": "Francia",
+        "ja": "フランス",
+        "nl": "Frankrijk",
+        "pt": "França",
+        "ru": "Франция",
+        "tr": "Fransa",
+        "zh": "法国"
+      },
+      "kind": "country"
+    },
+    {
+      "id": "europe/france/corse",
+      "parent": "europe/france",
+      "name": "Corse",
+      "names": {
+        "ar": "كورسيكا",
+        "de": "Korsika",
+        "en": "Corsica",
+        "es": "Córcega",
+        "hi": "कोर्सिका",
+        "it": "Corsica",
+        "ja": "コルシカ",
+        "nl": "Corsica",
+        "pt": "Córsega",
+        "ru": "Корсика",
+        "tr": "Korsika",
+        "zh": "科西嘉"
+      },
+      "kind": "region",
+      "source": "https://download.geofabrik.de/europe/france/corse/corse-latest.osm.pbf"
+    },
+    {
+      "id": "europe/liechtenstein",
+      "parent": "europe",
+      "name": "Liechtenstein",
+      "names": {
+        "ar": "ليختنشتاين",
+        "hi": "लिकटेंस्टाइन",
+        "ja": "リヒテンシュタイン",
+        "ru": "Лихтенштейн",
+        "zh": "列支敦士登"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/liechtenstein/liechtenstein-latest.osm.pbf"
+    },
+    {
+      "id": "europe/monaco",
+      "parent": "europe",
+      "name": "Monaco",
+      "names": {
+        "ar": "موناكو",
+        "es": "Mónaco",
+        "hi": "मोनाको",
+        "ja": "モナコ",
+        "pt": "Mónaco",
+        "ru": "Монако",
+        "zh": "摩纳哥"
+      },
+      "kind": "country",
+      "source": "https://download.geofabrik.de/europe/monaco/monaco-latest.osm.pbf"
+    }
+  ]
+}
