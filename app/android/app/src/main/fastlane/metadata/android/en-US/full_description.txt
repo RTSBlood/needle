@@ -1,0 +1,11 @@
+Needle is a GPS speedometer that works entirely on your device.
+
+* Your speed on a dial and in figures, in km/h, mph, m/s or knots
+* Maximum speed, travelled distance and GPS accuracy
+* The name of the street you are on and its speed limit, from OpenStreetMap data stored on the device
+* Speed limit alerts by colour, sound and vibration
+* A head-up display mode, light and dark themes, 13 languages
+
+No ads, no trackers, no telemetry, no account. Your position is never stored and never sent anywhere.
+
+The only connection the app can make downloads the offline street data you ask for from the releases of the project on GitHub. Nothing is downloaded unless you ask, and a variant of the app without network access exists for those who prefer it.

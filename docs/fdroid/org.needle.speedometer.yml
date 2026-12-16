@@ -1,0 +1,45 @@
+# Draft of the build recipe for F-Droid. Once the repository is public, submit it to
+# https://gitlab.com/fdroid/fdroiddata as metadata/org.needle.speedometer.yml.
+#
+# F-Droid accepts no ready-made binaries, so this recipe makes the build compile Skia from its
+# sources (needle.skiaFromSource). That path has not been tried for this project yet: run
+# `fdroid build org.needle.speedometer` before submitting. The texts and pictures of the
+# listing are read from the repository (app/android/app/src/main/fastlane/).
+
+Categories:
+  - Navigation
+# The sources are under the MIT license. The app is built with Slint, used here under the GPL,
+# which makes the app as a whole GPL-3.0-only (see THIRD_PARTY_LICENSES.md).
+License: GPL-3.0-only
+SourceCode: https://github.com/RTSBlood/needle
+IssueTracker: https://github.com/RTSBlood/needle/issues
+Changelog: https://github.com/RTSBlood/needle/blob/HEAD/CHANGELOG.md
+
+AutoName: Needle
+
+RepoType: git
+Repo: https://github.com/RTSBlood/needle.git
+
+Builds:
+  - versionName: 0.1.0
+    versionCode: 1
+    commit: v0.1.0
+    subdir: app/android/app
+    sudo:
+      - apt-get update
+      - apt-get install -y clang libclang-dev python3 ninja-build make rustup
+    gradle:
+      - full
+    gradleprops:
+      - needle.skiaFromSource=true
+    prebuild:
+      - sdkmanager "platforms;android-36" "build-tools;36.0.0"
+      - export PATH=$HOME/.cargo/bin:$PATH
+      - rustup toolchain install stable --profile minimal --target aarch64-linux-android
+      - cargo install --locked cargo-ndk@4.1.2
+    ndk: r30
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags ^v[0-9.]+$
+CurrentVersion: 0.1.0
+CurrentVersionCode: 1
