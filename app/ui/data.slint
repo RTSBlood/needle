@@ -1,0 +1,547 @@
+// The offline data screens: what is on the device, and the areas that can be downloaded.
+
+import { Theme } from "theme.slint";
+import { Glyphs } from "icons.slint";
+import { AreaRow, AreaState, Data, DataActivity, DataConfirm, DataProblem, Labels, Prefs, Toggle } from "model.slint";
+import { ConfirmDialog, IconButton, PageHeader, PrimaryButton, Row, Section, TextButton, ToggleRow } from "widgets.slint";
+
+// A paragraph of explanation.
+component Note inherits VerticalLayout {
+    in property <string> text;
+
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+
+    Text {
+        horizontal-alignment: Prefs.rtl ? right : left;
+        wrap: word-wrap;
+        text: root.text;
+        color: Theme.text-secondary;
+        font-size: 13px * Theme.text-scale;
+    }
+}
+
+// An outline at the end of a line, with nothing to tap.
+component Glyph inherits Rectangle {
+    in property <string> icon;
+    in property <color> tint: Theme.text-secondary;
+
+    width: 24px;
+    height: 44px;
+
+    Path {
+        width: 24px;
+        height: 24px;
+        viewbox-width: 24;
+        viewbox-height: 24;
+        stroke: root.tint;
+        stroke-width: 2px;
+        stroke-line-cap: round;
+        stroke-line-join: round;
+        commands: root.icon;
+    }
+}
+
+// One area, with what can be done with it.
+component AreaLine inherits Row {
+    in property <AreaRow> area;
+    // In the list of downloaded areas there is nothing to browse.
+    in property <bool> mine: false;
+    property <bool> idle: Data.activity == DataActivity.idle;
+    property <bool> browsable: !root.mine && root.area.has-children;
+
+    title: root.area.name;
+    subtitle: (root.area.location != "" ? root.area.location + "\n" : "") + Labels.area-detail(root.area);
+    accessible-role: list-item;
+    accessible-label: root.area.name;
+    accessible-description: self.subtitle;
+    accessible-action-default => {
+        root.clicked();
+    }
+    clicked => {
+        if (root.browsable) {
+            Data.open(root.area.id);
+        }
+    }
+
+    if root.area.installed: IconButton {
+        icon: Glyphs.trash;
+        label: @tr("Delete");
+        enabled: root.idle;
+        clicked => {
+            Data.remove(root.area.id);
+        }
+    }
+
+    if !root.area.installed && root.area.state != AreaState.complete && Data.can-download: IconButton {
+        icon: Glyphs.download;
+        label: @tr("Download");
+        tint: Theme.highlight;
+        enabled: root.idle;
+        clicked => {
+            Data.download(root.area.id);
+        }
+    }
+
+    // Already on the device through other areas.
+    if !root.area.installed && root.area.state == AreaState.complete: Glyph {
+        width: 44px;
+        icon: Glyphs.check;
+        tint: Theme.highlight;
+    }
+
+    if root.browsable: Glyph {
+        icon: Prefs.rtl ? Glyphs.backward : Glyphs.forward;
+    }
+}
+
+// The way back up from an area to the one that contains it.
+component TrailLine inherits Rectangle {
+    in property <string> text;
+    callback clicked();
+
+    height: 48px;
+    background: touch.pressed ? Theme.surface : transparent;
+    accessible-role: button;
+    accessible-label: @tr("Back");
+    accessible-description: root.text;
+    accessible-action-default => {
+        root.clicked();
+    }
+
+    touch := TouchArea {
+        clicked => {
+            root.clicked();
+        }
+    }
+
+    Path {
+        x: Prefs.rtl ? root.width - self.width - 16px : 16px;
+        y: 12px;
+        width: 24px;
+        height: 24px;
+        viewbox-width: 24;
+        viewbox-height: 24;
+        stroke: Theme.highlight;
+        stroke-width: 2px;
+        stroke-line-cap: round;
+        stroke-line-join: round;
+        commands: Prefs.rtl ? Glyphs.forward : Glyphs.backward;
+    }
+
+    Text {
+        x: Prefs.rtl ? 16px : 52px;
+        width: root.width - 68px;
+        height: root.height;
+        horizontal-alignment: Prefs.rtl ? right : left;
+        vertical-alignment: center;
+        overflow: elide;
+        text: root.text;
+        color: Theme.highlight;
+        font-size: 15px * Theme.text-scale;
+        font-weight: 600;
+    }
+}
+
+// A field to look for an area by name.
+component SearchField inherits Rectangle {
+    callback edited(string);
+
+    property <bool> searching: Data.searching;
+
+    height: 64px;
+    // Opening one of the results ends the search.
+    changed searching => {
+        if (!root.searching) {
+            input.text = "";
+        }
+    }
+
+    Rectangle {
+        x: 16px;
+        y: 8px;
+        width: root.width - 32px;
+        height: 48px;
+        border-radius: 24px;
+        border-width: 1px;
+        border-color: input.has-focus ? Theme.highlight : Theme.outline;
+        background: Theme.surface;
+
+        input := TextInput {
+            x: 20px;
+            width: parent.width - 40px;
+            height: parent.height;
+            horizontal-alignment: Prefs.rtl ? right : left;
+            vertical-alignment: center;
+            single-line: true;
+            color: Theme.text;
+            font-size: 16px * Theme.text-scale;
+            accessible-label: @tr("Search");
+            edited => {
+                root.edited(self.text);
+            }
+        }
+
+        if input.text == "": Text {
+            x: 20px;
+            width: parent.width - 40px;
+            height: parent.height;
+            horizontal-alignment: Prefs.rtl ? right : left;
+            vertical-alignment: center;
+            text: @tr("Search");
+            color: Theme.muted;
+            font-size: 16px * Theme.text-scale;
+        }
+    }
+}
+
+// What is going on, or what went wrong, at the bottom of the screen.
+component StatusBar inherits Rectangle {
+    property <bool> busy: Data.activity != DataActivity.idle;
+    property <bool> failed: !root.busy && Data.problem != DataProblem.none;
+    property <bool> stoppable: root.busy && Data.activity != DataActivity.stopping;
+
+    height: root.busy || root.failed ? content.preferred-height : 0;
+    visible: root.busy || root.failed;
+    clip: true;
+    background: Theme.surface;
+
+    Rectangle {
+        y: 0;
+        height: 1px;
+        background: Theme.outline;
+    }
+
+    content := VerticalLayout {
+        padding-left: 16px;
+        padding-right: 16px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        spacing: 8px;
+
+        HorizontalLayout {
+            spacing: 12px;
+
+            if Prefs.rtl && root.stoppable: TextButton {
+                horizontal-stretch: 0;
+                text: @tr("Cancel");
+                clicked => {
+                    Data.cancel();
+                }
+            }
+
+            if Prefs.rtl && root.failed: TextButton {
+                horizontal-stretch: 0;
+                text: @tr("OK");
+                clicked => {
+                    Data.clear-problem();
+                }
+            }
+
+            Text {
+                horizontal-stretch: 1;
+                min-height: 48px;
+                horizontal-alignment: Prefs.rtl ? right : left;
+                vertical-alignment: center;
+                wrap: word-wrap;
+                text: root.failed ? Labels.problem(Data.problem)
+                    : Data.activity == DataActivity.list ? @tr("Getting the list of areas…")
+                    : Data.activity == DataActivity.stopping ? @tr("Stopping…")
+                    : @tr("Downloading: {} of {}", Labels.size(Data.done), Labels.size(Data.total));
+                color: Theme.text;
+                font-size: 14px * Theme.text-scale;
+            }
+
+            if !Prefs.rtl && root.stoppable: TextButton {
+                horizontal-stretch: 0;
+                text: @tr("Cancel");
+                clicked => {
+                    Data.cancel();
+                }
+            }
+
+            if !Prefs.rtl && root.failed: TextButton {
+                horizontal-stretch: 0;
+                text: @tr("OK");
+                clicked => {
+                    Data.clear-problem();
+                }
+            }
+        }
+
+        if Data.activity == DataActivity.download: Rectangle {
+            height: 6px;
+            border-radius: 3px;
+            background: Theme.outline;
+            accessible-role: progress-indicator;
+            accessible-value-minimum: 0;
+            accessible-value-maximum: Data.total;
+            accessible-value: Data.done;
+
+            Rectangle {
+                x: Prefs.rtl ? parent.width - self.width : 0;
+                width: parent.width * clamp(Data.total > 0 ? Data.done / Data.total : 0, 0, 1);
+                height: parent.height;
+                border-radius: 3px;
+                background: Theme.highlight;
+            }
+        }
+    }
+}
+
+// The question asked before anything is downloaded or deleted.
+component DataQuestion inherits ConfirmDialog {
+    property <bool> downloads: Data.confirm == DataConfirm.download || Data.confirm == DataConfirm.update;
+
+    title: Data.confirm == DataConfirm.download ? @tr("Download {}?", Data.confirm-name)
+        : Data.confirm == DataConfirm.update ? @tr("Update the offline data?")
+        : Data.confirm == DataConfirm.remove ? @tr("Delete {}?", Data.confirm-name)
+        : Data.confirm == DataConfirm.remove-all ? @tr("Delete all offline data?")
+        : @tr("Turn off speed limits?");
+    message: root.downloads ? @tr("{} will be downloaded.", Labels.size(Data.confirm-size)) : @tr("{} will be freed on this device.", Labels.size(Data.confirm-size));
+    note: root.downloads ? @tr("On a mobile connection, your operator may charge for this data. Prefer Wi-Fi.") : "";
+    confirm-text: Data.confirm == DataConfirm.download ? @tr("Download")
+        : Data.confirm == DataConfirm.update ? @tr("Update")
+        : Data.confirm == DataConfirm.limits-off ? @tr("Turn off")
+        : @tr("Delete");
+    accepted => {
+        Data.accept();
+    }
+    dismissed => {
+        Data.dismiss();
+    }
+}
+
+// The overview: the switches, what is on the device, and the way to the list of areas.
+export component DataPage inherits Rectangle {
+    callback back();
+    callback browse();
+
+    property <bool> idle: Data.activity == DataActivity.idle;
+
+    PageHeader {
+        y: 0;
+        width: root.width;
+        title: @tr("Offline data");
+        back => {
+            root.back();
+        }
+    }
+
+    Flickable {
+        y: 56px;
+        width: root.width;
+        height: root.height - 56px - bar.height;
+        content-width: self.width;
+        content-height: list.preferred-height;
+
+        list := VerticalLayout {
+            width: parent.width;
+            padding-bottom: 24px;
+
+            ToggleRow {
+                title: @tr("Offline street names");
+                subtitle: @tr("Shows the street you are on, from data stored on this device");
+                as-switch: true;
+                enabled: root.idle;
+                checked: Prefs.offline-streets;
+                toggled(on) => {
+                    Prefs.set-toggle(Toggle.offline-streets, on);
+                }
+            }
+
+            ToggleRow {
+                title: @tr("Speed limits");
+                subtitle: @tr("Also downloads the speed limits of the streets");
+                as-switch: true;
+                enabled: root.idle;
+                checked: Data.limits;
+                toggled(on) => {
+                    Data.set-limits(on);
+                }
+            }
+
+            if Data.can-download: Note {
+                text: @tr("Street data comes from OpenStreetMap. It is downloaded from the project's page on GitHub, only when you ask, and then stays on this device. Your position is never sent. As with any website, GitHub sees your IP address during a download.");
+            }
+
+            Section {
+                title: @tr("On this device");
+            }
+
+            if Data.installed.length == 0: Note {
+                text: @tr("Nothing has been downloaded yet.");
+            }
+
+            for area in Data.installed: AreaLine {
+                area: area;
+                mine: true;
+            }
+
+            if Data.update-size >= 0 && Data.can-download: Row {
+                title: @tr("Update available");
+                subtitle: Labels.size(Data.update-size);
+                enabled: root.idle;
+                accessible-role: button;
+                accessible-label: self.title;
+                accessible-action-default => {
+                    Data.update();
+                }
+                clicked => {
+                    Data.update();
+                }
+
+                Glyph {
+                    icon: Glyphs.download;
+                    tint: Theme.highlight;
+                }
+            }
+
+            if Data.used > 0: Row {
+                title: @tr("Delete all");
+                subtitle: @tr("{} used", Labels.size(Data.used));
+                enabled: root.idle;
+                accessible-role: button;
+                accessible-label: self.title;
+                accessible-action-default => {
+                    Data.remove-all();
+                }
+                clicked => {
+                    Data.remove-all();
+                }
+
+                Glyph {
+                    icon: Glyphs.trash;
+                }
+            }
+
+            Section {
+                title: @tr("Download");
+            }
+
+            if Data.can-download: Row {
+                title: @tr("Choose areas");
+                accessible-role: button;
+                accessible-label: self.title;
+                accessible-action-default => {
+                    root.browse();
+                }
+                clicked => {
+                    root.browse();
+                }
+
+                Glyph {
+                    icon: Prefs.rtl ? Glyphs.backward : Glyphs.forward;
+                }
+            }
+
+            if !Data.can-download: Note {
+                text: @tr("This version of the app has no network access, so it cannot download data.");
+            }
+
+            Note {
+                text: @tr("Street data © OpenStreetMap contributors, available under the Open Database License (ODbL).");
+            }
+        }
+    }
+
+    bar := StatusBar {
+        y: root.height - self.height;
+        width: root.width;
+    }
+
+    if Data.confirm != DataConfirm.none: DataQuestion { }
+}
+
+// The list of areas, browsed from continents down to districts, or searched by name.
+export component AreasPage inherits Rectangle {
+    callback back();
+
+    property <bool> idle: Data.activity == DataActivity.idle;
+    property <string> trail: Data.trail;
+
+    // Another list starts at its top.
+    changed trail => {
+        areas.content-y = 0;
+    }
+
+    PageHeader {
+        y: 0;
+        width: root.width;
+        title: @tr("Choose areas");
+        back => {
+            root.back();
+        }
+    }
+
+    areas := Flickable {
+        y: 56px;
+        width: root.width;
+        height: root.height - 56px - bar.height;
+        content-width: self.width;
+        content-height: list.preferred-height;
+
+        list := VerticalLayout {
+            width: parent.width;
+            padding-bottom: 24px;
+
+            if Data.dataset == "": Note {
+                text: @tr("The list of areas has to be downloaded first. It is small.");
+            }
+
+            if Data.dataset == "": HorizontalLayout {
+                alignment: center;
+                padding: 16px;
+
+                PrimaryButton {
+                    text: @tr("Get the list");
+                    clicked => {
+                        Data.refresh();
+                    }
+                }
+            }
+
+            if Data.dataset != "": SearchField {
+                edited(text) => {
+                    Data.search(text);
+                }
+            }
+
+            if Data.dataset != "" && Data.depth > 0 && !Data.searching: TrailLine {
+                text: Data.trail;
+                clicked => {
+                    Data.up();
+                }
+            }
+
+            for area in Data.rows: AreaLine {
+                area: area;
+            }
+
+            if Data.dataset != "" && Data.rows.length == 0: Note {
+                text: @tr("No area found.");
+            }
+
+            if Data.dataset != "": Row {
+                title: @tr("List of {}", Data.dataset);
+                enabled: root.idle;
+
+                TextButton {
+                    text: @tr("Refresh");
+                    clicked => {
+                        Data.refresh();
+                    }
+                }
+            }
+        }
+    }
+
+    bar := StatusBar {
+        y: root.height - self.height;
+        width: root.width;
+    }
+
+    if Data.confirm != DataConfirm.none: DataQuestion { }
+}

@@ -1,0 +1,42 @@
+[package]
+name = "needle-app"
+description = "Needle speedometer: Slint user interface and platform glue"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+build = "build.rs"
+
+# `cdylib` is what Android's NativeActivity loads; `rlib` feeds the desktop simulator.
+[lib]
+name = "needle"
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "needle-sim"
+path = "src/main.rs"
+
+[features]
+default = ["net"]
+# Lets the app download offline data. The `offline` Android flavour is built without it and
+# contains no networking code at all.
+net = ["needle-core/net"]
+
+[dependencies]
+needle-core = { path = "../core" }
+slint = { workspace = true, features = ["std", "compat-1-2"] }
+
+[target.'cfg(target_os = "android")'.dependencies]
+slint = { workspace = true, features = ["backend-android-activity-06"] }
+jni = "0.22.4"
+
+# The desktop simulator renders with Skia, like Android, in a window or straight to a PNG file.
+[target.'cfg(not(target_os = "android"))'.dependencies]
+slint = { workspace = true, features = ["backend-winit", "renderer-skia"] }
+i-slint-backend-testing = { version = "=1.19.1", default-features = false, features = ["renderer-skia"] }
+png = "0.18"
+
+[build-dependencies]
+slint-build = { workspace = true }

@@ -1,0 +1,357 @@
+// The settings screen.
+
+import { Theme } from "theme.slint";
+import { Choice, Data, Labels, Prefs, Toggle, Unit } from "model.slint";
+import { ChoiceDialog, NumberDialog, PageHeader, Row, Section, ToggleRow, ValueRow } from "widgets.slint";
+
+export component SettingsPage inherits Rectangle {
+    // A list or a number field is open on top of the page.
+    in-out property <bool> dialog-open: false;
+    callback back();
+    callback open-about();
+    callback open-data();
+
+    // Which dialog is open: the list for `choice`, or the speed-limit field.
+    property <Choice> choice;
+    property <bool> typing-limit: false;
+
+    property <[string]> speed-units: [@tr("km/h"), @tr("mph"), @tr("m/s"), @tr("knots")];
+    property <[string]> speed-units-or-none: [@tr("km/h"), @tr("mph"), @tr("m/s"), @tr("knots"), @tr("None")];
+    property <[string]> distance-units: [@tr("m / km"), @tr("ft / mi")];
+    property <[string]> accuracy-units: [@tr("m"), @tr("ft")];
+    property <[string]> themes: [@tr("Light"), @tr("Dark"), @tr("System")];
+    property <[string]> accents: [@tr("Anthracite"), @tr("Midnight"), @tr("Forest"), @tr("Plum"), @tr("Mocha"), @tr("Slate")];
+    property <[string]> limit-sources: [@tr("Manual"), @tr("Automatic (street data)")];
+    property <[Unit]> speed-symbols: [Unit.kmh, Unit.mph, Unit.ms, Unit.knots];
+    // The variant without network access has no offline data to offer, unless some is there.
+    property <bool> offline-data: Data.can-download || Data.used > 0;
+
+    pure function options(choice: Choice) -> [string] {
+        choice == Choice.first-speed ? root.speed-units
+            : choice == Choice.second-speed ? root.speed-units-or-none
+            : choice == Choice.distance ? root.distance-units
+            : choice == Choice.accuracy ? root.accuracy-units
+            : choice == Choice.theme ? root.themes
+            : choice == Choice.accent ? root.accents
+            : choice == Choice.dial-max ? Prefs.dial-max-options
+            : choice == Choice.limit-source ? root.limit-sources
+            : Prefs.language-names
+    }
+
+    pure function selected(choice: Choice) -> int {
+        choice == Choice.first-speed ? Prefs.first-speed
+            : choice == Choice.second-speed ? Prefs.second-speed
+            : choice == Choice.distance ? Prefs.distance
+            : choice == Choice.accuracy ? Prefs.accuracy
+            : choice == Choice.theme ? Prefs.theme
+            : choice == Choice.accent ? Prefs.accent
+            : choice == Choice.dial-max ? Prefs.dial-max
+            : choice == Choice.limit-source ? Prefs.limit-source
+            : Prefs.language
+    }
+
+    pure function title(choice: Choice) -> string {
+        choice == Choice.first-speed ? @tr("First speed")
+            : choice == Choice.second-speed ? @tr("Second speed")
+            : choice == Choice.distance ? @tr("Distance")
+            : choice == Choice.accuracy ? @tr("Accuracy")
+            : choice == Choice.theme ? @tr("Theme")
+            : choice == Choice.accent ? @tr("Accent colour")
+            : choice == Choice.dial-max ? @tr("Maximum displayed speed")
+            : choice == Choice.limit-source ? @tr("Limit source")
+            : @tr("Language")
+    }
+
+    // The text of the current value of a list setting.
+    pure function value(choice: Choice) -> string {
+        choice == Choice.language && Prefs.language == 0 ? @tr("System default") : root.options(choice)[root.selected(choice)]
+    }
+
+    function choose(choice: Choice) {
+        root.choice = choice;
+        root.typing-limit = false;
+        root.dialog-open = true;
+    }
+
+    PageHeader {
+        y: 0;
+        width: root.width;
+        title: @tr("Settings");
+        back => {
+            root.back();
+        }
+    }
+
+    Flickable {
+        y: 56px;
+        width: root.width;
+        height: root.height - 56px;
+        content-width: self.width;
+        content-height: list.preferred-height;
+
+        list := VerticalLayout {
+            width: parent.width;
+            padding-bottom: 24px;
+
+            Section {
+                title: @tr("Data");
+            }
+
+            ToggleRow {
+                title: @tr("Show street name");
+                checked: Prefs.show-street;
+                toggled(on) => {
+                    Prefs.set-toggle(Toggle.show-street, on);
+                }
+            }
+
+            ToggleRow {
+                title: @tr("Show maximum speed");
+                checked: Prefs.show-max;
+                toggled(on) => {
+                    Prefs.set-toggle(Toggle.show-max, on);
+                }
+            }
+
+            ToggleRow {
+                title: @tr("Increase speed accuracy");
+                subtitle: @tr("Smooths GPS readings and ignores imprecise fixes");
+                as-switch: true;
+                checked: Prefs.enhance;
+                toggled(on) => {
+                    Prefs.set-toggle(Toggle.enhance, on);
+                }
+            }
+
+            ToggleRow {
+                title: @tr("Record distance");
+                subtitle: @tr("Long-press the distance to reset it");
+                as-switch: true;
+                checked: Prefs.record-distance;
+                toggled(on) => {
+                    Prefs.set-toggle(Toggle.record-distance, on);
+                }
+            }
+
+            Section {
+                title: @tr("Units");
+            }
+
+            ValueRow {
+                title: root.title(Choice.first-speed);
+                value: root.value(Choice.first-speed);
+                clicked => {
+                    root.choose(Choice.first-speed);
+                }
+            }
+
+            ValueRow {
+                title: root.title(Choice.second-speed);
+                value: root.value(Choice.second-speed);
+                clicked => {
+                    root.choose(Choice.second-speed);
+                }
+            }
+
+            ValueRow {
+                title: root.title(Choice.distance);
+                value: root.value(Choice.distance);
+                clicked => {
+                    root.choose(Choice.distance);
+                }
+            }
+
+            ValueRow {
+                title: root.title(Choice.accuracy);
+                value: root.value(Choice.accuracy);
+                clicked => {
+                    root.choose(Choice.accuracy);
+                }
+            }
+
+            Section {
+                title: @tr("Display");
+            }
+
+            ValueRow {
+                title: root.title(Choice.theme);
+                value: root.value(Choice.theme);
+                clicked => {
+                    root.choose(Choice.theme);
+                }
+            }
+
+            ToggleRow {
+                title: @tr("OLED background");
+                subtitle: @tr("Pure black background in the dark theme");
+                as-switch: true;
+                checked: Prefs.oled;
+                toggled(on) => {
+                    Prefs.set-toggle(Toggle.oled, on);
+                }
+            }
+
+            ValueRow {
+                title: root.title(Choice.accent);
+                value: root.value(Choice.accent);
+                clicked => {
+                    root.choose(Choice.accent);
+                }
+            }
+
+            ValueRow {
+                title: root.title(Choice.dial-max);
+                value: root.value(Choice.dial-max);
+                clicked => {
+                    root.choose(Choice.dial-max);
+                }
+            }
+
+            ToggleRow {
+                title: @tr("Intermediate graduations");
+                subtitle: @tr("Shown when there is enough room");
+                checked: Prefs.minor-ticks;
+                toggled(on) => {
+                    Prefs.set-toggle(Toggle.minor-ticks, on);
+                }
+            }
+
+            ToggleRow {
+                title: @tr("Keep screen on");
+                checked: Prefs.keep-screen-on;
+                toggled(on) => {
+                    Prefs.set-toggle(Toggle.keep-screen-on, on);
+                }
+            }
+
+            ToggleRow {
+                title: @tr("HUD mode");
+                subtitle: @tr("Mirrored display to reflect on the windscreen");
+                as-switch: true;
+                checked: Prefs.hud;
+                toggled(on) => {
+                    Prefs.set-toggle(Toggle.hud, on);
+                }
+            }
+
+            Section {
+                title: @tr("Speed limit");
+            }
+
+            ToggleRow {
+                title: @tr("Show speed limit");
+                as-switch: true;
+                checked: Prefs.show-limit;
+                toggled(on) => {
+                    Prefs.set-toggle(Toggle.show-limit, on);
+                }
+            }
+
+            ValueRow {
+                title: @tr("Speed limit");
+                value: Prefs.speed-limit + " " + Labels.unit(root.speed-symbols[Prefs.first-speed]);
+                clicked => {
+                    root.typing-limit = true;
+                    root.dialog-open = true;
+                }
+            }
+
+            ValueRow {
+                title: root.title(Choice.limit-source);
+                subtitle: @tr("The manual value is used when the street has no known limit");
+                value: root.value(Choice.limit-source);
+                clicked => {
+                    root.choose(Choice.limit-source);
+                }
+            }
+
+            ToggleRow {
+                title: @tr("Visual alert");
+                checked: Prefs.alert-visual;
+                toggled(on) => {
+                    Prefs.set-toggle(Toggle.alert-visual, on);
+                }
+            }
+
+            ToggleRow {
+                title: @tr("Sound alert");
+                checked: Prefs.alert-sound;
+                toggled(on) => {
+                    Prefs.set-toggle(Toggle.alert-sound, on);
+                }
+            }
+
+            ToggleRow {
+                title: @tr("Vibration alert");
+                checked: Prefs.alert-vibration;
+                toggled(on) => {
+                    Prefs.set-toggle(Toggle.alert-vibration, on);
+                }
+            }
+
+            if root.offline-data: Section {
+                title: @tr("Offline data");
+            }
+
+            if root.offline-data: ValueRow {
+                title: @tr("Offline street names");
+                subtitle: @tr("Nothing is downloaded unless you ask");
+                value: Prefs.offline-streets ? @tr("On") : @tr("Off");
+                clicked => {
+                    root.open-data();
+                }
+            }
+
+            Section {
+                title: @tr("About");
+            }
+
+            ValueRow {
+                title: root.title(Choice.language);
+                value: root.value(Choice.language);
+                clicked => {
+                    root.choose(Choice.language);
+                }
+            }
+
+            Row {
+                title: @tr("About Needle");
+                accessible-role: button;
+                accessible-label: self.title;
+                clicked => {
+                    root.open-about();
+                }
+            }
+        }
+    }
+
+    if root.dialog-open && !root.typing-limit: ChoiceDialog {
+        title: root.title(root.choice);
+        options: root.options(root.choice);
+        selected: root.selected(root.choice);
+        empty-label: @tr("System default");
+        swatches: root.choice == Choice.accent ? Theme.swatches : [];
+        chosen(index) => {
+            Prefs.set-choice(root.choice, index);
+            root.dialog-open = false;
+        }
+        dismissed => {
+            root.dialog-open = false;
+        }
+    }
+
+    if root.dialog-open && root.typing-limit: NumberDialog {
+        title: @tr("Speed limit");
+        value: Prefs.speed-limit;
+        unit: Labels.unit(root.speed-symbols[Prefs.first-speed]);
+        minimum: 5;
+        maximum: 400;
+        accepted(value) => {
+            Prefs.set-speed-limit(value);
+            root.dialog-open = false;
+        }
+        dismissed => {
+            root.dialog-open = false;
+        }
+    }
+}

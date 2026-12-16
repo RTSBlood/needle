@@ -1,0 +1,190 @@
+// Main window of the Needle speedometer.
+
+import { Theme } from "theme.slint";
+import { AreaRow, AreaState, Choice, Dash, Data, DataActivity, DataConfirm, DataProblem, Prefs, Status, Toggle, Unit } from "model.slint";
+import { Dashboard } from "dashboard.slint";
+import { HudScreen } from "hud.slint";
+import { PermissionScreen } from "permission.slint";
+import { SettingsPage } from "settings.slint";
+import { AboutPage } from "about.slint";
+import { AreasPage, DataPage } from "data.slint";
+
+export { AreaRow, AreaState, Choice, Dash, Data, DataActivity, DataConfirm, DataProblem, Prefs, Status, Theme, Toggle, Unit }
+
+enum Page { dashboard, settings, about, data, areas }
+
+export component AppWindow inherits Window {
+    // Tells Rust when the effective theme switches between light and dark.
+    callback dark-changed(bool);
+    out property <bool> dark: Theme.dark;
+
+    property <Page> page: Page.dashboard;
+    property <bool> dialog-open: false;
+    property <string> toast-text;
+    property <bool> toast-shown;
+    property <bool> needs-permission: Dash.status == Status.permission-missing || Dash.status == Status.precise-required;
+    // The head-up display replaces the main screen.
+    property <bool> hud: Prefs.hud && root.page == Page.dashboard && !root.needs-permission;
+
+    // Opens the settings screen.
+    public function show-settings() {
+        root.page = Page.settings;
+    }
+
+    // Opens the "About" screen.
+    public function show-about() {
+        root.page = Page.about;
+    }
+
+    // Opens the offline data screen, or its list of areas.
+    public function show-data(areas: bool) {
+        Data.search("");
+        root.page = areas ? Page.areas : Page.data;
+    }
+
+    // One step back: close the open dialog, else go up in the list of areas, else leave the
+    // current page.
+    function go-back() {
+        if (root.dialog-open) {
+            root.dialog-open = false;
+        } else if ((root.page == Page.data || root.page == Page.areas) && Data.confirm != DataConfirm.none) {
+            Data.dismiss();
+        } else if (root.page == Page.areas && Data.depth > 0 && !Data.searching) {
+            Data.up();
+        } else if (root.page == Page.areas) {
+            root.page = Page.data;
+        } else if (root.page == Page.about || root.page == Page.data) {
+            root.page = Page.settings;
+        } else {
+            root.page = Page.dashboard;
+        }
+        keys.focus();
+    }
+
+    title: "Needle";
+    background: root.hud ? #000000 : Theme.background;
+    preferred-width: 380px;
+    preferred-height: 760px;
+    forward-focus: keys;
+
+    changed dark => {
+        root.dark-changed(root.dark);
+    }
+
+    // A text field may have taken the keyboard focus; the Back key needs it back.
+    changed dialog-open => {
+        if (!root.dialog-open) {
+            keys.focus();
+        }
+    }
+    changed page => {
+        keys.focus();
+    }
+
+    // The system Back button (Escape on a desktop) leaves dialogs and pages before the app.
+    keys := FocusScope {
+        key-pressed(event) => {
+            if ((event.text == Key.Back || event.text == Key.Escape) && (root.dialog-open || root.page != Page.dashboard)) {
+                root.go-back();
+                return accept;
+            }
+            return reject;
+        }
+
+        // The background fills the whole window; the content stays clear of system bars and cut-outs.
+        Rectangle {
+            x: root.safe-area-insets.left;
+            y: root.safe-area-insets.top;
+            width: root.width - root.safe-area-insets.left - root.safe-area-insets.right;
+            height: root.height - root.safe-area-insets.top - root.safe-area-insets.bottom;
+
+            if root.page == Page.dashboard && root.needs-permission: PermissionScreen { }
+
+            if root.hud: HudScreen {
+                open-settings => {
+                    root.page = Page.settings;
+                }
+            }
+
+            if root.page == Page.dashboard && !root.needs-permission && !Prefs.hud: Dashboard {
+                toast(message) => {
+                    root.toast-text = message;
+                    root.toast-shown = true;
+                }
+                open-settings => {
+                    root.page = Page.settings;
+                }
+            }
+
+            if root.page == Page.settings: SettingsPage {
+                dialog-open <=> root.dialog-open;
+                back => {
+                    root.go-back();
+                }
+                open-about => {
+                    root.page = Page.about;
+                }
+                open-data => {
+                    root.page = Page.data;
+                }
+            }
+
+            if root.page == Page.data: DataPage {
+                back => {
+                    root.go-back();
+                }
+                browse => {
+                    // The list opens without a search.
+                    Data.search("");
+                    root.page = Page.areas;
+                }
+            }
+
+            if root.page == Page.areas: AreasPage {
+                back => {
+                    root.go-back();
+                }
+            }
+
+            if root.page == Page.about: AboutPage {
+                back => {
+                    root.go-back();
+                }
+            }
+        }
+    }
+
+    // A short confirmation message near the bottom of the screen.
+    Rectangle {
+        x: (root.width - self.width) / 2;
+        y: root.height - root.safe-area-insets.bottom - self.height - 88px;
+        width: min(root.width - 48px, message.preferred-width + 40px);
+        height: 44px;
+        border-radius: 22px;
+        background: Theme.surface;
+        border-width: 1px;
+        border-color: Theme.outline;
+        opacity: root.toast-shown ? 1 : 0;
+        animate opacity {
+            duration: 200ms;
+        }
+
+        message := Text {
+            width: parent.width - 24px;
+            horizontal-alignment: center;
+            vertical-alignment: center;
+            overflow: elide;
+            text: root.toast-text;
+            color: Theme.text;
+            font-size: 15px * Theme.text-scale;
+        }
+    }
+
+    Timer {
+        interval: 2s;
+        running: root.toast-shown;
+        triggered => {
+            root.toast-shown = false;
+        }
+    }
+}

@@ -1,0 +1,823 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: needle-app\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ui/about.slint:29
+msgctxt "AboutPage"
+msgid "About"
+msgstr "परिचय"
+
+#: ui/about.slint:56
+msgctxt "AboutPage"
+msgid "Version {}"
+msgstr "संस्करण {}"
+
+#: ui/about.slint:61
+msgctxt "AboutPage"
+msgid "A GPS speedometer that works entirely on your device: no ads, no trackers, no account."
+msgstr "एक GPS स्पीडोमीटर जो पूरी तरह आपके डिवाइस पर चलता है: कोई विज्ञापन नहीं, कोई ट्रैकर नहीं, कोई खाता नहीं।"
+
+#: ui/about.slint:65
+msgctxt "AboutPage"
+msgid "Privacy"
+msgstr "गोपनीयता"
+
+#: ui/about.slint:69
+msgctxt "AboutPage"
+msgid "No data ever leaves your phone."
+msgstr "कोई भी डेटा कभी आपके फ़ोन से बाहर नहीं जाता।"
+
+#: ui/about.slint:73
+msgctxt "AboutPage"
+msgid "License"
+msgstr "लाइसेंस"
+
+#: ui/about.slint:77
+msgctxt "AboutPage"
+msgid "Needle is free software released under the MIT License."
+msgstr "Needle एक मुक्त सॉफ़्टवेयर है जो MIT लाइसेंस के तहत जारी किया गया है।"
+
+#: ui/about.slint:83
+msgctxt "AboutPage"
+msgid "Source code"
+msgstr "स्रोत कोड"
+
+#: ui/about.slint:91
+msgctxt "AboutPage"
+msgid "Street data"
+msgstr "सड़क डेटा"
+
+#: ui/about.slint:95
+msgctxt "AboutPage"
+msgid "Street data © OpenStreetMap contributors, available under the Open Database License (ODbL)."
+msgstr "सड़क डेटा © OpenStreetMap योगदानकर्ता, ओपन डेटाबेस लाइसेंस (ODbL) के तहत उपलब्ध।"
+
+#: ui/about.slint:99
+msgctxt "AboutPage"
+msgid "Third-party software"
+msgstr "तृतीय-पक्ष सॉफ़्टवेयर"
+
+#: ui/about.slint:103
+msgctxt "AboutPage"
+msgid "The interface is built with Slint. The components used and their licenses are listed with the source code."
+msgstr "इंटरफ़ेस Slint से बनाया गया है। उपयोग किए गए घटक और उनके लाइसेंस स्रोत कोड के साथ सूचीबद्ध हैं।"
+
+#: ui/about.slint:111
+msgctxt "AboutPage"
+msgid "Developed with the Claude Fable 5.2 model (max effort, ultracode)."
+msgstr "Claude Fable 5.2 मॉडल (अधिकतम प्रयास, ultracode) से विकसित।"
+
+#: ui/dashboard.slint:37
+msgctxt "MenuButton"
+msgid "Settings"
+msgstr "सेटिंग"
+
+#: ui/dashboard.slint:136
+msgctxt "Dashboard"
+msgid "Maximum speed"
+msgstr "अधिकतम गति"
+
+#: ui/dashboard.slint:143
+msgctxt "Dashboard"
+msgid "Max."
+msgstr "अधिकतम"
+
+#: ui/dashboard.slint:160
+msgctxt "Dashboard"
+msgid "Maximum speed reset"
+msgstr "अधिकतम गति रीसेट की गई"
+
+#: ui/dashboard.slint:177
+msgctxt "Dashboard"
+msgid "Speed limit"
+msgstr "गति सीमा"
+
+#: ui/dashboard.slint:200
+msgctxt "Dashboard"
+msgid "Second speed"
+msgstr "दूसरी गति"
+
+#: ui/dashboard.slint:227
+msgctxt "Dashboard"
+msgid "Distance"
+msgstr "दूरी"
+
+#: ui/dashboard.slint:238
+msgctxt "Dashboard"
+msgid "Distance reset"
+msgstr "दूरी रीसेट की गई"
+
+#: ui/dashboard.slint:244
+msgctxt "Dashboard"
+msgid "GPS accuracy"
+msgstr "GPS सटीकता"
+
+#: ui/dashboard.slint:262
+msgctxt "Dashboard"
+msgid "Street"
+msgstr "सड़क"
+
+#: ui/data.slint:71
+msgctxt "AreaLine"
+msgid "Delete"
+msgstr "हटाएँ"
+
+#: ui/data.slint:80
+msgctxt "AreaLine"
+msgid "Download"
+msgstr "डाउनलोड करें"
+
+#: ui/data.slint:108
+msgctxt "TrailLine"
+msgid "Back"
+msgstr "वापस"
+
+#: ui/data.slint:181 ui/data.slint:193
+msgctxt "SearchField"
+msgid "Search"
+msgstr "खोजें"
+
+#: ui/data.slint:229 ui/data.slint:259
+msgctxt "StatusBar"
+msgid "Cancel"
+msgstr "रद्द करें"
+
+#: ui/data.slint:237 ui/data.slint:267
+msgctxt "StatusBar"
+msgid "OK"
+msgstr "ठीक है"
+
+#: ui/data.slint:250
+msgctxt "StatusBar"
+msgid "Getting the list of areas…"
+msgstr "क्षेत्रों की सूची प्राप्त की जा रही है…"
+
+#: ui/data.slint:251
+msgctxt "StatusBar"
+msgid "Stopping…"
+msgstr "रोका जा रहा है…"
+
+#: ui/data.slint:252
+msgctxt "StatusBar"
+msgid "Downloading: {} of {}"
+msgstr "डाउनलोड हो रहा है: {} / {}"
+
+#: ui/data.slint:298
+msgctxt "DataQuestion"
+msgid "Download {}?"
+msgstr "{} डाउनलोड करें?"
+
+#: ui/data.slint:299
+msgctxt "DataQuestion"
+msgid "Update the offline data?"
+msgstr "ऑफ़लाइन डेटा अपडेट करें?"
+
+#: ui/data.slint:300
+msgctxt "DataQuestion"
+msgid "Delete {}?"
+msgstr "{} हटाएँ?"
+
+#: ui/data.slint:301
+msgctxt "DataQuestion"
+msgid "Delete all offline data?"
+msgstr "सारा ऑफ़लाइन डेटा हटाएँ?"
+
+#: ui/data.slint:302
+msgctxt "DataQuestion"
+msgid "Turn off speed limits?"
+msgstr "गति सीमाएँ बंद करें?"
+
+#: ui/data.slint:303
+msgctxt "DataQuestion"
+msgid "{} will be downloaded."
+msgstr "{} डाउनलोड होंगे।"
+
+#: ui/data.slint:303
+msgctxt "DataQuestion"
+msgid "{} will be freed on this device."
+msgstr "इस डिवाइस पर {} खाली होंगे।"
+
+#: ui/data.slint:304
+msgctxt "DataQuestion"
+msgid "On a mobile connection, your operator may charge for this data. Prefer Wi-Fi."
+msgstr "मोबाइल कनेक्शन पर आपका ऑपरेटर इस डेटा का शुल्क ले सकता है। वाई-फ़ाई बेहतर है।"
+
+#: ui/data.slint:305
+msgctxt "DataQuestion"
+msgid "Download"
+msgstr "डाउनलोड करें"
+
+#: ui/data.slint:306
+msgctxt "DataQuestion"
+msgid "Update"
+msgstr "अपडेट करें"
+
+#: ui/data.slint:307
+msgctxt "DataQuestion"
+msgid "Turn off"
+msgstr "बंद करें"
+
+#: ui/data.slint:308
+msgctxt "DataQuestion"
+msgid "Delete"
+msgstr "हटाएँ"
+
+#: ui/data.slint:327
+msgctxt "DataPage"
+msgid "Offline data"
+msgstr "ऑफ़लाइन डेटा"
+
+#: ui/data.slint:345
+msgctxt "DataPage"
+msgid "Offline street names"
+msgstr "ऑफ़लाइन सड़क नाम"
+
+#: ui/data.slint:346
+msgctxt "DataPage"
+msgid "Shows the street you are on, from data stored on this device"
+msgstr "इस डिवाइस पर रखे डेटा से वह सड़क दिखाता है जिस पर आप हैं"
+
+#: ui/data.slint:356
+msgctxt "DataPage"
+msgid "Speed limits"
+msgstr "गति सीमाएँ"
+
+#: ui/data.slint:357
+msgctxt "DataPage"
+msgid "Also downloads the speed limits of the streets"
+msgstr "सड़कों की गति सीमाएँ भी डाउनलोड करता है"
+
+#: ui/data.slint:367
+msgctxt "DataPage"
+msgid "Street data comes from OpenStreetMap. It is downloaded from the project's page on GitHub, only when you ask, and then stays on this device. Your position is never sent. As with any website, GitHub sees your IP address during a download."
+msgstr "सड़कों का डेटा OpenStreetMap से आता है। यह केवल आपके कहने पर GitHub पर प्रोजेक्ट के पेज से डाउनलोड होता है और फिर इसी डिवाइस पर रहता है। आपकी स्थिति कभी नहीं भेजी जाती। किसी भी वेबसाइट की तरह, डाउनलोड के दौरान GitHub आपका IP पता देखता है।"
+
+#: ui/data.slint:371
+msgctxt "DataPage"
+msgid "On this device"
+msgstr "इस डिवाइस पर"
+
+#: ui/data.slint:375
+msgctxt "DataPage"
+msgid "Nothing has been downloaded yet."
+msgstr "अभी तक कुछ भी डाउनलोड नहीं हुआ है।"
+
+#: ui/data.slint:384
+msgctxt "DataPage"
+msgid "Update available"
+msgstr "अपडेट उपलब्ध है"
+
+#: ui/data.slint:403
+msgctxt "DataPage"
+msgid "Delete all"
+msgstr "सब हटाएँ"
+
+#: ui/data.slint:404
+msgctxt "DataPage"
+msgid "{} used"
+msgstr "{} उपयोग में"
+
+#: ui/data.slint:421
+msgctxt "DataPage"
+msgid "Download"
+msgstr "डाउनलोड करें"
+
+#: ui/data.slint:425
+msgctxt "DataPage"
+msgid "Choose areas"
+msgstr "क्षेत्र चुनें"
+
+#: ui/data.slint:441
+msgctxt "DataPage"
+msgid "This version of the app has no network access, so it cannot download data."
+msgstr "ऐप के इस संस्करण के पास नेटवर्क की पहुँच नहीं है, इसलिए यह डेटा डाउनलोड नहीं कर सकता।"
+
+#: ui/data.slint:445
+msgctxt "DataPage"
+msgid "Street data © OpenStreetMap contributors, available under the Open Database License (ODbL)."
+msgstr "सड़क डेटा © OpenStreetMap योगदानकर्ता, ओपन डेटाबेस लाइसेंस (ODbL) के तहत उपलब्ध।"
+
+#: ui/data.slint:473
+msgctxt "AreasPage"
+msgid "Choose areas"
+msgstr "क्षेत्र चुनें"
+
+#: ui/data.slint:491
+msgctxt "AreasPage"
+msgid "The list of areas has to be downloaded first. It is small."
+msgstr "पहले क्षेत्रों की सूची डाउनलोड करनी होगी। यह छोटी है।"
+
+#: ui/data.slint:499
+msgctxt "AreasPage"
+msgid "Get the list"
+msgstr "सूची प्राप्त करें"
+
+#: ui/data.slint:524
+msgctxt "AreasPage"
+msgid "No area found."
+msgstr "कोई क्षेत्र नहीं मिला।"
+
+#: ui/data.slint:528
+msgctxt "AreasPage"
+msgid "List of {}"
+msgstr "{} की सूची"
+
+#: ui/data.slint:532
+msgctxt "AreasPage"
+msgid "Refresh"
+msgstr "रीफ़्रेश करें"
+
+#: ui/dial.slint:52
+msgctxt "Dial"
+msgid "Speed"
+msgstr "गति"
+
+#: ui/hud.slint:15
+msgctxt "HudScreen"
+msgid "Settings"
+msgstr "सेटिंग"
+
+#: ui/model.slint:74
+msgctxt "Labels"
+msgid "km/h"
+msgstr "किमी/घं"
+
+#: ui/model.slint:75
+msgctxt "Labels"
+msgid "mph"
+msgstr "मील/घं"
+
+#: ui/model.slint:76
+msgctxt "Labels"
+msgid "m/s"
+msgstr "मी/से"
+
+#: ui/model.slint:77
+msgctxt "Labels"
+msgid "kn"
+msgstr "नॉट"
+
+#: ui/model.slint:78
+msgctxt "Labels"
+msgid "m"
+msgstr "मी"
+
+#: ui/model.slint:79
+msgctxt "Labels"
+msgid "km"
+msgstr "किमी"
+
+#: ui/model.slint:80
+msgctxt "Labels"
+msgid "ft"
+msgstr "फ़ुट"
+
+#: ui/model.slint:81
+msgctxt "Labels"
+msgid "mi"
+msgstr "मील"
+
+#: ui/model.slint:86
+msgctxt "Labels"
+msgid "{} GB"
+msgstr "{} GB"
+
+#: ui/model.slint:87 ui/model.slint:88
+msgctxt "Labels"
+msgid "{} MB"
+msgstr "{} MB"
+
+#: ui/model.slint:89
+msgctxt "Labels"
+msgid "{} kB"
+msgstr "{} kB"
+
+#: ui/model.slint:94
+msgctxt "Labels"
+msgid "On this device · {}"
+msgstr "इस डिवाइस पर · {}"
+
+#: ui/model.slint:95
+msgctxt "Labels"
+msgid "Update available · {}"
+msgstr "अपडेट उपलब्ध है · {}"
+
+#: ui/model.slint:96
+msgctxt "Labels"
+msgid "{} · {} still to download"
+msgstr "{} · {} डाउनलोड करना बाकी"
+
+#: ui/model.slint:101
+msgctxt "Labels"
+msgid "No Internet connection."
+msgstr "इंटरनेट कनेक्शन नहीं है।"
+
+#: ui/model.slint:102
+msgctxt "Labels"
+msgid "The connection was lost. Try again: the download resumes where it stopped."
+msgstr "कनेक्शन टूट गया। फिर से कोशिश करें: डाउनलोड वहीं से जारी रहेगा जहाँ रुका था।"
+
+#: ui/model.slint:103
+msgctxt "Labels"
+msgid "The data is not available on the server right now."
+msgstr "डेटा अभी सर्वर पर उपलब्ध नहीं है।"
+
+#: ui/model.slint:104
+msgctxt "Labels"
+msgid "The secure connection could not be established."
+msgstr "सुरक्षित कनेक्शन स्थापित नहीं हो सका।"
+
+#: ui/model.slint:105
+msgctxt "Labels"
+msgid "A file arrived damaged and was discarded. Try again."
+msgstr "एक फ़ाइल ख़राब पहुँची और हटा दी गई। फिर से कोशिश करें।"
+
+#: ui/model.slint:106
+msgctxt "Labels"
+msgid "Not enough free space on this device."
+msgstr "इस डिवाइस में पर्याप्त खाली जगह नहीं है।"
+
+#: ui/model.slint:107
+msgctxt "Labels"
+msgid "The data could not be written to this device."
+msgstr "डेटा इस डिवाइस पर लिखा नहीं जा सका।"
+
+#: ui/model.slint:108
+msgctxt "Labels"
+msgid "The list of areas is not usable."
+msgstr "क्षेत्रों की सूची उपयोग योग्य नहीं है।"
+
+#: ui/model.slint:109
+msgctxt "Labels"
+msgid "This data needs a newer version of the app."
+msgstr "इस डेटा के लिए ऐप का नया संस्करण चाहिए।"
+
+#: ui/model.slint:114
+msgctxt "Labels"
+msgid "Location permission needed"
+msgstr "स्थान अनुमति आवश्यक है"
+
+#: ui/model.slint:115
+msgctxt "Labels"
+msgid "Precise location is required"
+msgstr "सटीक स्थान आवश्यक है"
+
+#: ui/model.slint:116
+msgctxt "Labels"
+msgid "Location is turned off"
+msgstr "स्थान सेवा बंद है"
+
+#: ui/model.slint:117
+msgctxt "Labels"
+msgid "Searching for GPS…"
+msgstr "GPS खोजा जा रहा है…"
+
+#: ui/permission.slint:26
+msgctxt "PermissionScreen"
+msgid "Location access"
+msgstr "स्थान एक्सेस"
+
+#: ui/permission.slint:35
+msgctxt "PermissionScreen"
+msgid "Needle needs precise location to measure speed."
+msgstr "गति मापने के लिए Needle को सटीक स्थान चाहिए।"
+
+#: ui/permission.slint:35
+msgctxt "PermissionScreen"
+msgid "Needle reads your GPS position to show your speed. It stays on this device: nothing is stored or sent."
+msgstr "Needle आपकी गति दिखाने के लिए आपकी GPS स्थिति पढ़ता है। यह इसी डिवाइस पर रहती है: कुछ भी संग्रहीत या भेजा नहीं जाता।"
+
+#: ui/permission.slint:44
+msgctxt "PermissionScreen"
+msgid "Open app settings"
+msgstr "ऐप सेटिंग खोलें"
+
+#: ui/permission.slint:44
+msgctxt "PermissionScreen"
+msgid "Allow location access"
+msgstr "स्थान एक्सेस की अनुमति दें"
+
+#: ui/settings.slint:18 ui/settings.slint:19
+msgctxt "SettingsPage"
+msgid "km/h"
+msgstr "किमी/घं"
+
+#: ui/settings.slint:18 ui/settings.slint:19
+msgctxt "SettingsPage"
+msgid "mph"
+msgstr "मील/घं"
+
+#: ui/settings.slint:18 ui/settings.slint:19
+msgctxt "SettingsPage"
+msgid "m/s"
+msgstr "मी/से"
+
+#: ui/settings.slint:18 ui/settings.slint:19
+msgctxt "SettingsPage"
+msgid "knots"
+msgstr "नॉट"
+
+#: ui/settings.slint:19
+msgctxt "SettingsPage"
+msgid "None"
+msgstr "कोई नहीं"
+
+#: ui/settings.slint:20
+msgctxt "SettingsPage"
+msgid "m / km"
+msgstr "मी / किमी"
+
+#: ui/settings.slint:20
+msgctxt "SettingsPage"
+msgid "ft / mi"
+msgstr "फ़ुट / मील"
+
+#: ui/settings.slint:21
+msgctxt "SettingsPage"
+msgid "m"
+msgstr "मी"
+
+#: ui/settings.slint:21
+msgctxt "SettingsPage"
+msgid "ft"
+msgstr "फ़ुट"
+
+#: ui/settings.slint:22
+msgctxt "SettingsPage"
+msgid "Light"
+msgstr "हल्की"
+
+#: ui/settings.slint:22
+msgctxt "SettingsPage"
+msgid "Dark"
+msgstr "गहरी"
+
+#: ui/settings.slint:22
+msgctxt "SettingsPage"
+msgid "System"
+msgstr "सिस्टम"
+
+#: ui/settings.slint:23
+msgctxt "SettingsPage"
+msgid "Anthracite"
+msgstr "एन्थ्रेसाइट"
+
+#: ui/settings.slint:23
+msgctxt "SettingsPage"
+msgid "Midnight"
+msgstr "मध्यरात्रि"
+
+#: ui/settings.slint:23
+msgctxt "SettingsPage"
+msgid "Forest"
+msgstr "वन"
+
+#: ui/settings.slint:23
+msgctxt "SettingsPage"
+msgid "Plum"
+msgstr "बेर"
+
+#: ui/settings.slint:23
+msgctxt "SettingsPage"
+msgid "Mocha"
+msgstr "मोका"
+
+#: ui/settings.slint:23
+msgctxt "SettingsPage"
+msgid "Slate"
+msgstr "स्लेट"
+
+#: ui/settings.slint:24
+msgctxt "SettingsPage"
+msgid "Manual"
+msgstr "मैनुअल"
+
+#: ui/settings.slint:24
+msgctxt "SettingsPage"
+msgid "Automatic (street data)"
+msgstr "स्वचालित (सड़क डेटा)"
+
+#: ui/settings.slint:54
+msgctxt "SettingsPage"
+msgid "First speed"
+msgstr "पहली गति"
+
+#: ui/settings.slint:55
+msgctxt "SettingsPage"
+msgid "Second speed"
+msgstr "दूसरी गति"
+
+#: ui/settings.slint:56
+msgctxt "SettingsPage"
+msgid "Distance"
+msgstr "दूरी"
+
+#: ui/settings.slint:57
+msgctxt "SettingsPage"
+msgid "Accuracy"
+msgstr "सटीकता"
+
+#: ui/settings.slint:58
+msgctxt "SettingsPage"
+msgid "Theme"
+msgstr "थीम"
+
+#: ui/settings.slint:59
+msgctxt "SettingsPage"
+msgid "Accent colour"
+msgstr "एक्सेंट रंग"
+
+#: ui/settings.slint:60
+msgctxt "SettingsPage"
+msgid "Maximum displayed speed"
+msgstr "प्रदर्शित अधिकतम गति"
+
+#: ui/settings.slint:61
+msgctxt "SettingsPage"
+msgid "Limit source"
+msgstr "सीमा का स्रोत"
+
+#: ui/settings.slint:62
+msgctxt "SettingsPage"
+msgid "Language"
+msgstr "भाषा"
+
+#: ui/settings.slint:67 ui/settings.slint:332
+msgctxt "SettingsPage"
+msgid "System default"
+msgstr "सिस्टम की भाषा"
+
+#: ui/settings.slint:79
+msgctxt "SettingsPage"
+msgid "Settings"
+msgstr "सेटिंग"
+
+#: ui/settings.slint:97
+msgctxt "SettingsPage"
+msgid "Data"
+msgstr "डेटा"
+
+#: ui/settings.slint:101
+msgctxt "SettingsPage"
+msgid "Show street name"
+msgstr "सड़क का नाम दिखाएँ"
+
+#: ui/settings.slint:109
+msgctxt "SettingsPage"
+msgid "Show maximum speed"
+msgstr "अधिकतम गति दिखाएँ"
+
+#: ui/settings.slint:117
+msgctxt "SettingsPage"
+msgid "Increase speed accuracy"
+msgstr "गति की सटीकता बढ़ाएँ"
+
+#: ui/settings.slint:118
+msgctxt "SettingsPage"
+msgid "Smooths GPS readings and ignores imprecise fixes"
+msgstr "GPS रीडिंग को सुचारू करता है और अशुद्ध बिंदुओं को अनदेखा करता है"
+
+#: ui/settings.slint:127
+msgctxt "SettingsPage"
+msgid "Record distance"
+msgstr "दूरी रिकॉर्ड करें"
+
+#: ui/settings.slint:128
+msgctxt "SettingsPage"
+msgid "Long-press the distance to reset it"
+msgstr "रीसेट करने के लिए दूरी को देर तक दबाएँ"
+
+#: ui/settings.slint:137
+msgctxt "SettingsPage"
+msgid "Units"
+msgstr "इकाइयाँ"
+
+#: ui/settings.slint:173
+msgctxt "SettingsPage"
+msgid "Display"
+msgstr "प्रदर्शन"
+
+#: ui/settings.slint:185
+msgctxt "SettingsPage"
+msgid "OLED background"
+msgstr "OLED पृष्ठभूमि"
+
+#: ui/settings.slint:186
+msgctxt "SettingsPage"
+msgid "Pure black background in the dark theme"
+msgstr "गहरी थीम में शुद्ध काली पृष्ठभूमि"
+
+#: ui/settings.slint:211
+msgctxt "SettingsPage"
+msgid "Intermediate graduations"
+msgstr "मध्यवर्ती अंशांकन"
+
+#: ui/settings.slint:212
+msgctxt "SettingsPage"
+msgid "Shown when there is enough room"
+msgstr "पर्याप्त जगह होने पर दिखाए जाते हैं"
+
+#: ui/settings.slint:220
+msgctxt "SettingsPage"
+msgid "Keep screen on"
+msgstr "स्क्रीन चालू रखें"
+
+#: ui/settings.slint:228
+msgctxt "SettingsPage"
+msgid "HUD mode"
+msgstr "HUD मोड"
+
+#: ui/settings.slint:229
+msgctxt "SettingsPage"
+msgid "Mirrored display to reflect on the windscreen"
+msgstr "विंडस्क्रीन पर परावर्तन के लिए उलटा प्रदर्शन"
+
+#: ui/settings.slint:238 ui/settings.slint:251 ui/settings.slint:344
+msgctxt "SettingsPage"
+msgid "Speed limit"
+msgstr "गति सीमा"
+
+#: ui/settings.slint:242
+msgctxt "SettingsPage"
+msgid "Show speed limit"
+msgstr "गति सीमा दिखाएँ"
+
+#: ui/settings.slint:261
+msgctxt "SettingsPage"
+msgid "The manual value is used when the street has no known limit"
+msgstr "सड़क की सीमा अज्ञात होने पर मैनुअल मान उपयोग होता है"
+
+#: ui/settings.slint:269
+msgctxt "SettingsPage"
+msgid "Visual alert"
+msgstr "दृश्य चेतावनी"
+
+#: ui/settings.slint:277
+msgctxt "SettingsPage"
+msgid "Sound alert"
+msgstr "ध्वनि चेतावनी"
+
+#: ui/settings.slint:285
+msgctxt "SettingsPage"
+msgid "Vibration alert"
+msgstr "कंपन चेतावनी"
+
+#: ui/settings.slint:293
+msgctxt "SettingsPage"
+msgid "Offline data"
+msgstr "ऑफ़लाइन डेटा"
+
+#: ui/settings.slint:297
+msgctxt "SettingsPage"
+msgid "Offline street names"
+msgstr "ऑफ़लाइन सड़क नाम"
+
+#: ui/settings.slint:298
+msgctxt "SettingsPage"
+msgid "Nothing is downloaded unless you ask"
+msgstr "आपके कहे बिना कुछ भी डाउनलोड नहीं होता"
+
+#: ui/settings.slint:299
+msgctxt "SettingsPage"
+msgid "On"
+msgstr "चालू"
+
+#: ui/settings.slint:299
+msgctxt "SettingsPage"
+msgid "Off"
+msgstr "बंद"
+
+#: ui/settings.slint:306
+msgctxt "SettingsPage"
+msgid "About"
+msgstr "परिचय"
+
+#: ui/settings.slint:318
+msgctxt "SettingsPage"
+msgid "About Needle"
+msgstr "Needle के बारे में"
+
+#: ui/widgets.slint:83
+msgctxt "PageHeader"
+msgid "Back"
+msgstr "वापस"
+
+#: ui/widgets.slint:503
+msgctxt "NumberDialog"
+msgid "Cancel"
+msgstr "रद्द करें"
+
+#: ui/widgets.slint:510
+msgctxt "NumberDialog"
+msgid "OK"
+msgstr "ठीक है"
+
+#: ui/widgets.slint:636
+msgctxt "ConfirmDialog"
+msgid "Cancel"
+msgstr "रद्द करें"

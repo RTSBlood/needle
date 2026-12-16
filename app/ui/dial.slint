@@ -1,0 +1,233 @@
+// The analog dial: a 270 degree scale, a red needle with a fading trail and the numeric speed.
+//
+// Geometry is computed in a 200x200 box centred on (100, 100). Angles are measured clockwise from
+// the positive x axis, so the scale runs from 135 degrees (lower left) to 405 degrees (lower right).
+
+import { Theme } from "theme.slint";
+
+export component Dial inherits Rectangle {
+    // Needle target: 0 at zero, 1 at the dial maximum.
+    in property <float> value;
+    in property <string> speed-text;
+    in property <string> unit-text;
+    in property <int> dial-max: 220;
+    in property <int> major-step: 20;
+    in property <bool> minor-ticks: true;
+    // False while the speed is unknown.
+    in property <bool> active: true;
+    // Position of the speed limit on the scale (0..1); negative for none.
+    in property <float> limit: -1;
+    // The speed is over the limit: the digits turn red and pulse softly.
+    in property <bool> alert: false;
+    property <bool> dimmed: false;
+
+    // GPS fixes arrive about once per second: gliding for one second makes the needle look continuous.
+    out property <float> shown: clamp(root.value, 0, 1);
+    animate shown {
+        duration: 1s;
+        easing: linear;
+    }
+
+    property <length> side: min(root.width, root.height);
+    property <angle> start: 135deg;
+    property <angle> sweep: 270deg;
+    property <angle> needle-angle: root.start + root.sweep * root.shown;
+    property <angle> trail: min(50deg, root.needle-angle - root.start);
+    property <int> major-count: max(1, ceil(root.dial-max / root.major-step));
+    // The arc length between two numbered graduations decides how many minor ones fit.
+    property <length> major-spacing: root.side * 0.45 * 4.712 / root.major-count;
+    property <int> subdivisions: !root.minor-ticks ? 1 : root.major-spacing >= 44px ? 4 : root.major-spacing >= 22px ? 2 : 1;
+
+    pure function px(units: float) -> length {
+        return root.side * units / 200;
+    }
+    pure function at-x(radius: float, angle: angle) -> float {
+        return 100 + radius * cos(angle);
+    }
+    pure function at-y(radius: float, angle: angle) -> float {
+        return 100 + radius * sin(angle);
+    }
+
+    accessible-role: text;
+    accessible-label: @tr("Speed");
+    accessible-value: root.speed-text + " " + root.unit-text;
+
+    Rectangle {
+        width: root.side;
+        height: root.side;
+
+        // Scale track.
+        Path {
+            viewbox-width: 200;
+            viewbox-height: 200;
+            stroke: Theme.outline;
+            stroke-width: root.px(2.5);
+            stroke-line-cap: round;
+            MoveTo {
+                x: root.at-x(92, root.start);
+                y: root.at-y(92, root.start);
+            }
+            ArcTo {
+                radius-x: 92;
+                radius-y: 92;
+                large-arc: true;
+                sweep: true;
+                x: root.at-x(92, root.start + root.sweep);
+                y: root.at-y(92, root.start + root.sweep);
+            }
+        }
+
+        // Minor graduations.
+        if root.subdivisions > 1: Rectangle {
+            for i in root.major-count * root.subdivisions + 1: Path {
+                property <angle> angle: root.start + root.sweep * i / (root.major-count * root.subdivisions);
+                visible: mod(i, root.subdivisions) != 0;
+                viewbox-width: 200;
+                viewbox-height: 200;
+                stroke: Theme.muted;
+                stroke-width: root.px(1);
+                MoveTo {
+                    x: root.at-x(86, angle);
+                    y: root.at-y(86, angle);
+                }
+                LineTo {
+                    x: root.at-x(91, angle);
+                    y: root.at-y(91, angle);
+                }
+            }
+        }
+
+        // Numbered graduations.
+        for i in root.major-count + 1: Rectangle {
+            property <angle> angle: root.start + root.sweep * i / root.major-count;
+            Path {
+                viewbox-width: 200;
+                viewbox-height: 200;
+                stroke: Theme.text;
+                stroke-width: root.px(1.8);
+                stroke-line-cap: round;
+                MoveTo {
+                    x: root.at-x(81, angle);
+                    y: root.at-y(81, angle);
+                }
+                LineTo {
+                    x: root.at-x(91, angle);
+                    y: root.at-y(91, angle);
+                }
+            }
+            Text {
+                x: root.px(root.at-x(69, angle)) - self.width / 2;
+                y: root.px(root.at-y(69, angle)) - self.height / 2;
+                text: i * root.major-step;
+                color: Theme.text-secondary;
+                font-size: root.px(9.5);
+            }
+        }
+
+        // Speed-limit mark, just outside the scale.
+        if root.limit >= 0: Path {
+            property <angle> angle: root.start + root.sweep * root.limit;
+            viewbox-width: 200;
+            viewbox-height: 200;
+            stroke: Theme.needle;
+            stroke-width: root.px(3);
+            stroke-line-cap: round;
+            MoveTo {
+                x: root.at-x(95, angle);
+                y: root.at-y(95, angle);
+            }
+            LineTo {
+                x: root.at-x(99, angle);
+                y: root.at-y(99, angle);
+            }
+        }
+
+        // The needle and its trail only exist while the speed is known.
+        if root.active: Rectangle {
+            // Fading trail behind the needle: translucent ring sectors that all end at the needle and
+            // get longer one by one, so their overlap is densest next to it.
+            for k in 12: Path {
+                property <angle> from: root.needle-angle - root.trail * (k + 1) / 12;
+                property <angle> to: root.needle-angle;
+                viewbox-width: 200;
+                viewbox-height: 200;
+                fill: Theme.needle.with-alpha(0.04);
+                MoveTo {
+                    x: root.at-x(54, from);
+                    y: root.at-y(54, from);
+                }
+                LineTo {
+                    x: root.at-x(92, from);
+                    y: root.at-y(92, from);
+                }
+                ArcTo {
+                    radius-x: 92;
+                    radius-y: 92;
+                    sweep: true;
+                    x: root.at-x(92, to);
+                    y: root.at-y(92, to);
+                }
+                LineTo {
+                    x: root.at-x(54, to);
+                    y: root.at-y(54, to);
+                }
+                ArcTo {
+                    radius-x: 54;
+                    radius-y: 54;
+                    sweep: false;
+                    x: root.at-x(54, from);
+                    y: root.at-y(54, from);
+                }
+                Close { }
+            }
+
+            // Needle: stays in the outer ring so it never covers the digits.
+            Path {
+                viewbox-width: 200;
+                viewbox-height: 200;
+                stroke: Theme.needle;
+                stroke-width: root.px(3.2);
+                stroke-line-cap: round;
+                MoveTo {
+                    x: root.at-x(54, root.needle-angle);
+                    y: root.at-y(54, root.needle-angle);
+                }
+                LineTo {
+                    x: root.at-x(93, root.needle-angle);
+                    y: root.at-y(93, root.needle-angle);
+                }
+            }
+        }
+
+        // No layout here on purpose: the font sizes depend on the dial size, and a layout would
+        // feed the text size back into it.
+        speed := Text {
+            y: root.px(97) - self.height / 2;
+            text: root.speed-text;
+            color: root.alert ? Theme.needle : Theme.text;
+            opacity: root.alert && root.dimmed ? 0.4 : 1;
+            animate opacity {
+                duration: 550ms;
+                easing: ease-in-out;
+            }
+            font-size: root.px(44);
+            font-weight: 600;
+        }
+
+        Text {
+            y: root.px(128) - self.height / 2;
+            text: root.unit-text;
+            color: Theme.text-secondary;
+            font-size: root.px(11.5);
+        }
+    }
+
+    // Drives the soft pulse of the digits while over the limit.
+    Timer {
+        interval: 600ms;
+        running: root.alert;
+        triggered => {
+            root.dimmed = !root.dimmed;
+        }
+    }
+}

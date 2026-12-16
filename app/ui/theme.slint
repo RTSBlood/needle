@@ -1,0 +1,39 @@
+// Colours of the user interface, derived from the theme, accent and OLED settings.
+
+import { Palette } from "std-widgets.slint";
+
+export global Theme {
+    // 0 = light, 1 = dark, 2 = follow the device.
+    in property <int> mode: 1;
+    // Index of the accent colour family.
+    in property <int> accent: 0;
+    // Pure black background in the dark theme.
+    in property <bool> oled: false;
+    // How much larger or smaller than usual the user wants text, as set for the whole device.
+    in property <float> text-scale: 1;
+    // The main screen has little room to spare: its texts grow less.
+    out property <float> gauge-scale: min(text-scale, 1.3);
+
+    out property <bool> dark: mode == 1 || (mode == 2 && Palette.color-scheme == ColorScheme.dark);
+
+    // One entry per accent: Anthracite, Midnight, Forest, Plum, Mocha, Slate.
+    property <[color]> dark-background: [#1B1E2B, #0F1B2D, #14231C, #241A2E, #2A1F1A, #1E2124];
+    property <[color]> dark-surface: [#262A3A, #182840, #1E3329, #33253F, #3A2C25, #2B2F33];
+    property <[color]> dark-raised: [#2E3346, #20334F, #274135, #3F2F4D, #47372F, #363B40];
+    property <[color]> dark-highlight: [#8C9BFF, #5AA9FF, #58C894, #C792F5, #E3A877, #A5B1BD];
+    property <[color]> light-background: [#F3F4F8, #F1F5FA, #F1F6F3, #F6F2F9, #F8F4F1, #F3F4F5];
+    property <[color]> light-highlight: [#4250C8, #1F6FD0, #1E7D53, #8A3FC7, #9A5519, #55606B];
+
+    out property <color> background: !dark ? light-background[accent] : oled ? #000000 : dark-background[accent];
+    out property <color> surface: !dark ? #FFFFFF : oled ? #101216 : dark-surface[accent];
+    out property <color> raised: !dark ? #FFFFFF : oled ? #1A1D23 : dark-raised[accent];
+    out property <color> outline: dark ? #3A4056 : #D5D9E3;
+    out property <color> text: dark ? #F2F4F8 : #1B1E2B;
+    out property <color> text-secondary: dark ? #A7AEC2 : #566078;
+    out property <color> muted: dark ? #7C849B : #8A92A6;
+    out property <color> needle: dark ? #FF3B30 : #D92D20;
+    out property <color> highlight: dark ? dark-highlight[accent] : light-highlight[accent];
+    out property <color> on-highlight: dark ? #14161F : #FFFFFF;
+    // One colour per accent, for the accent menu.
+    out property <[color]> swatches: dark ? dark-highlight : light-highlight;
+}

@@ -1,0 +1,823 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: needle-app\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: ui/about.slint:29
+msgctxt "AboutPage"
+msgid "About"
+msgstr "このアプリについて"
+
+#: ui/about.slint:56
+msgctxt "AboutPage"
+msgid "Version {}"
+msgstr "バージョン {}"
+
+#: ui/about.slint:61
+msgctxt "AboutPage"
+msgid "A GPS speedometer that works entirely on your device: no ads, no trackers, no account."
+msgstr "すべて端末内で動作する GPS スピードメーター。広告なし、トラッカーなし、アカウント不要。"
+
+#: ui/about.slint:65
+msgctxt "AboutPage"
+msgid "Privacy"
+msgstr "プライバシー"
+
+#: ui/about.slint:69
+msgctxt "AboutPage"
+msgid "No data ever leaves your phone."
+msgstr "データが端末の外に出ることは一切ありません。"
+
+#: ui/about.slint:73
+msgctxt "AboutPage"
+msgid "License"
+msgstr "ライセンス"
+
+#: ui/about.slint:77
+msgctxt "AboutPage"
+msgid "Needle is free software released under the MIT License."
+msgstr "Needle は MIT ライセンスで公開されている自由ソフトウェアです。"
+
+#: ui/about.slint:83
+msgctxt "AboutPage"
+msgid "Source code"
+msgstr "ソースコード"
+
+#: ui/about.slint:91
+msgctxt "AboutPage"
+msgid "Street data"
+msgstr "道路データ"
+
+#: ui/about.slint:95
+msgctxt "AboutPage"
+msgid "Street data © OpenStreetMap contributors, available under the Open Database License (ODbL)."
+msgstr "道路データ © OpenStreetMap の貢献者。Open Database License (ODbL) の下で利用できます。"
+
+#: ui/about.slint:99
+msgctxt "AboutPage"
+msgid "Third-party software"
+msgstr "サードパーティソフトウェア"
+
+#: ui/about.slint:103
+msgctxt "AboutPage"
+msgid "The interface is built with Slint. The components used and their licenses are listed with the source code."
+msgstr "インターフェースは Slint で作られています。使用しているコンポーネントとそのライセンスはソースコードに記載されています。"
+
+#: ui/about.slint:111
+msgctxt "AboutPage"
+msgid "Developed with the Claude Fable 5.2 model (max effort, ultracode)."
+msgstr "Claude Fable 5.2 モデル（最大エフォート、ultracode）で開発されました。"
+
+#: ui/dashboard.slint:37
+msgctxt "MenuButton"
+msgid "Settings"
+msgstr "設定"
+
+#: ui/dashboard.slint:136
+msgctxt "Dashboard"
+msgid "Maximum speed"
+msgstr "最高速度"
+
+#: ui/dashboard.slint:143
+msgctxt "Dashboard"
+msgid "Max."
+msgstr "最高"
+
+#: ui/dashboard.slint:160
+msgctxt "Dashboard"
+msgid "Maximum speed reset"
+msgstr "最高速度をリセットしました"
+
+#: ui/dashboard.slint:177
+msgctxt "Dashboard"
+msgid "Speed limit"
+msgstr "制限速度"
+
+#: ui/dashboard.slint:200
+msgctxt "Dashboard"
+msgid "Second speed"
+msgstr "第 2 速度"
+
+#: ui/dashboard.slint:227
+msgctxt "Dashboard"
+msgid "Distance"
+msgstr "距離"
+
+#: ui/dashboard.slint:238
+msgctxt "Dashboard"
+msgid "Distance reset"
+msgstr "距離をリセットしました"
+
+#: ui/dashboard.slint:244
+msgctxt "Dashboard"
+msgid "GPS accuracy"
+msgstr "GPS 精度"
+
+#: ui/dashboard.slint:262
+msgctxt "Dashboard"
+msgid "Street"
+msgstr "道路"
+
+#: ui/data.slint:71
+msgctxt "AreaLine"
+msgid "Delete"
+msgstr "削除"
+
+#: ui/data.slint:80
+msgctxt "AreaLine"
+msgid "Download"
+msgstr "ダウンロード"
+
+#: ui/data.slint:108
+msgctxt "TrailLine"
+msgid "Back"
+msgstr "戻る"
+
+#: ui/data.slint:181 ui/data.slint:193
+msgctxt "SearchField"
+msgid "Search"
+msgstr "検索"
+
+#: ui/data.slint:229 ui/data.slint:259
+msgctxt "StatusBar"
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: ui/data.slint:237 ui/data.slint:267
+msgctxt "StatusBar"
+msgid "OK"
+msgstr "OK"
+
+#: ui/data.slint:250
+msgctxt "StatusBar"
+msgid "Getting the list of areas…"
+msgstr "エリアのリストを取得しています…"
+
+#: ui/data.slint:251
+msgctxt "StatusBar"
+msgid "Stopping…"
+msgstr "停止しています…"
+
+#: ui/data.slint:252
+msgctxt "StatusBar"
+msgid "Downloading: {} of {}"
+msgstr "ダウンロード中：{} / {}"
+
+#: ui/data.slint:298
+msgctxt "DataQuestion"
+msgid "Download {}?"
+msgstr "{}をダウンロードしますか？"
+
+#: ui/data.slint:299
+msgctxt "DataQuestion"
+msgid "Update the offline data?"
+msgstr "オフラインデータを更新しますか？"
+
+#: ui/data.slint:300
+msgctxt "DataQuestion"
+msgid "Delete {}?"
+msgstr "{}を削除しますか？"
+
+#: ui/data.slint:301
+msgctxt "DataQuestion"
+msgid "Delete all offline data?"
+msgstr "すべてのオフラインデータを削除しますか？"
+
+#: ui/data.slint:302
+msgctxt "DataQuestion"
+msgid "Turn off speed limits?"
+msgstr "制限速度をオフにしますか？"
+
+#: ui/data.slint:303
+msgctxt "DataQuestion"
+msgid "{} will be downloaded."
+msgstr "{} をダウンロードします。"
+
+#: ui/data.slint:303
+msgctxt "DataQuestion"
+msgid "{} will be freed on this device."
+msgstr "このデバイスで {} が解放されます。"
+
+#: ui/data.slint:304
+msgctxt "DataQuestion"
+msgid "On a mobile connection, your operator may charge for this data. Prefer Wi-Fi."
+msgstr "モバイル回線では、通信料金が発生する場合があります。Wi-Fi のご利用をおすすめします。"
+
+#: ui/data.slint:305
+msgctxt "DataQuestion"
+msgid "Download"
+msgstr "ダウンロード"
+
+#: ui/data.slint:306
+msgctxt "DataQuestion"
+msgid "Update"
+msgstr "更新"
+
+#: ui/data.slint:307
+msgctxt "DataQuestion"
+msgid "Turn off"
+msgstr "オフにする"
+
+#: ui/data.slint:308
+msgctxt "DataQuestion"
+msgid "Delete"
+msgstr "削除"
+
+#: ui/data.slint:327
+msgctxt "DataPage"
+msgid "Offline data"
+msgstr "オフラインデータ"
+
+#: ui/data.slint:345
+msgctxt "DataPage"
+msgid "Offline street names"
+msgstr "オフラインの道路名"
+
+#: ui/data.slint:346
+msgctxt "DataPage"
+msgid "Shows the street you are on, from data stored on this device"
+msgstr "このデバイスに保存されたデータから、現在いる道路を表示します"
+
+#: ui/data.slint:356
+msgctxt "DataPage"
+msgid "Speed limits"
+msgstr "制限速度"
+
+#: ui/data.slint:357
+msgctxt "DataPage"
+msgid "Also downloads the speed limits of the streets"
+msgstr "道路の制限速度もダウンロードします"
+
+#: ui/data.slint:367
+msgctxt "DataPage"
+msgid "Street data comes from OpenStreetMap. It is downloaded from the project's page on GitHub, only when you ask, and then stays on this device. Your position is never sent. As with any website, GitHub sees your IP address during a download."
+msgstr "道路データは OpenStreetMap のものです。ご自身で操作したときだけ、GitHub 上のプロジェクトのページからダウンロードされ、その後はこのデバイスに保存されます。位置情報が送信されることはありません。他のウェブサイトと同様に、ダウンロード中は GitHub に IP アドレスが伝わります。"
+
+#: ui/data.slint:371
+msgctxt "DataPage"
+msgid "On this device"
+msgstr "このデバイス上"
+
+#: ui/data.slint:375
+msgctxt "DataPage"
+msgid "Nothing has been downloaded yet."
+msgstr "まだ何もダウンロードされていません。"
+
+#: ui/data.slint:384
+msgctxt "DataPage"
+msgid "Update available"
+msgstr "更新があります"
+
+#: ui/data.slint:403
+msgctxt "DataPage"
+msgid "Delete all"
+msgstr "すべて削除"
+
+#: ui/data.slint:404
+msgctxt "DataPage"
+msgid "{} used"
+msgstr "{} 使用中"
+
+#: ui/data.slint:421
+msgctxt "DataPage"
+msgid "Download"
+msgstr "ダウンロード"
+
+#: ui/data.slint:425
+msgctxt "DataPage"
+msgid "Choose areas"
+msgstr "エリアを選択"
+
+#: ui/data.slint:441
+msgctxt "DataPage"
+msgid "This version of the app has no network access, so it cannot download data."
+msgstr "このバージョンのアプリにはネットワークへのアクセス権がないため、データをダウンロードできません。"
+
+#: ui/data.slint:445
+msgctxt "DataPage"
+msgid "Street data © OpenStreetMap contributors, available under the Open Database License (ODbL)."
+msgstr "道路データ © OpenStreetMap の貢献者。Open Database License (ODbL) の下で利用できます。"
+
+#: ui/data.slint:473
+msgctxt "AreasPage"
+msgid "Choose areas"
+msgstr "エリアを選択"
+
+#: ui/data.slint:491
+msgctxt "AreasPage"
+msgid "The list of areas has to be downloaded first. It is small."
+msgstr "まずエリアのリストをダウンロードする必要があります。サイズは小さいです。"
+
+#: ui/data.slint:499
+msgctxt "AreasPage"
+msgid "Get the list"
+msgstr "リストを取得"
+
+#: ui/data.slint:524
+msgctxt "AreasPage"
+msgid "No area found."
+msgstr "エリアが見つかりません。"
+
+#: ui/data.slint:528
+msgctxt "AreasPage"
+msgid "List of {}"
+msgstr "{}時点のリスト"
+
+#: ui/data.slint:532
+msgctxt "AreasPage"
+msgid "Refresh"
+msgstr "更新"
+
+#: ui/dial.slint:52
+msgctxt "Dial"
+msgid "Speed"
+msgstr "速度"
+
+#: ui/hud.slint:15
+msgctxt "HudScreen"
+msgid "Settings"
+msgstr "設定"
+
+#: ui/model.slint:74
+msgctxt "Labels"
+msgid "km/h"
+msgstr "km/h"
+
+#: ui/model.slint:75
+msgctxt "Labels"
+msgid "mph"
+msgstr "mph"
+
+#: ui/model.slint:76
+msgctxt "Labels"
+msgid "m/s"
+msgstr "m/s"
+
+#: ui/model.slint:77
+msgctxt "Labels"
+msgid "kn"
+msgstr "kn"
+
+#: ui/model.slint:78
+msgctxt "Labels"
+msgid "m"
+msgstr "m"
+
+#: ui/model.slint:79
+msgctxt "Labels"
+msgid "km"
+msgstr "km"
+
+#: ui/model.slint:80
+msgctxt "Labels"
+msgid "ft"
+msgstr "ft"
+
+#: ui/model.slint:81
+msgctxt "Labels"
+msgid "mi"
+msgstr "mi"
+
+#: ui/model.slint:86
+msgctxt "Labels"
+msgid "{} GB"
+msgstr "{} GB"
+
+#: ui/model.slint:87 ui/model.slint:88
+msgctxt "Labels"
+msgid "{} MB"
+msgstr "{} MB"
+
+#: ui/model.slint:89
+msgctxt "Labels"
+msgid "{} kB"
+msgstr "{} kB"
+
+#: ui/model.slint:94
+msgctxt "Labels"
+msgid "On this device · {}"
+msgstr "このデバイス上 · {}"
+
+#: ui/model.slint:95
+msgctxt "Labels"
+msgid "Update available · {}"
+msgstr "更新があります · {}"
+
+#: ui/model.slint:96
+msgctxt "Labels"
+msgid "{} · {} still to download"
+msgstr "{} · 残り {} をダウンロード"
+
+#: ui/model.slint:101
+msgctxt "Labels"
+msgid "No Internet connection."
+msgstr "インターネットに接続されていません。"
+
+#: ui/model.slint:102
+msgctxt "Labels"
+msgid "The connection was lost. Try again: the download resumes where it stopped."
+msgstr "接続が切れました。もう一度お試しください。ダウンロードは中断したところから再開されます。"
+
+#: ui/model.slint:103
+msgctxt "Labels"
+msgid "The data is not available on the server right now."
+msgstr "現在、サーバー上でデータを利用できません。"
+
+#: ui/model.slint:104
+msgctxt "Labels"
+msgid "The secure connection could not be established."
+msgstr "安全な接続を確立できませんでした。"
+
+#: ui/model.slint:105
+msgctxt "Labels"
+msgid "A file arrived damaged and was discarded. Try again."
+msgstr "ファイルが破損していたため破棄しました。もう一度お試しください。"
+
+#: ui/model.slint:106
+msgctxt "Labels"
+msgid "Not enough free space on this device."
+msgstr "このデバイスの空き容量が不足しています。"
+
+#: ui/model.slint:107
+msgctxt "Labels"
+msgid "The data could not be written to this device."
+msgstr "このデバイスにデータを書き込めませんでした。"
+
+#: ui/model.slint:108
+msgctxt "Labels"
+msgid "The list of areas is not usable."
+msgstr "エリアのリストを使用できません。"
+
+#: ui/model.slint:109
+msgctxt "Labels"
+msgid "This data needs a newer version of the app."
+msgstr "このデータを使うには、アプリの新しいバージョンが必要です。"
+
+#: ui/model.slint:114
+msgctxt "Labels"
+msgid "Location permission needed"
+msgstr "位置情報の権限が必要です"
+
+#: ui/model.slint:115
+msgctxt "Labels"
+msgid "Precise location is required"
+msgstr "正確な位置情報が必要です"
+
+#: ui/model.slint:116
+msgctxt "Labels"
+msgid "Location is turned off"
+msgstr "位置情報がオフです"
+
+#: ui/model.slint:117
+msgctxt "Labels"
+msgid "Searching for GPS…"
+msgstr "GPS を検索中…"
+
+#: ui/permission.slint:26
+msgctxt "PermissionScreen"
+msgid "Location access"
+msgstr "位置情報へのアクセス"
+
+#: ui/permission.slint:35
+msgctxt "PermissionScreen"
+msgid "Needle needs precise location to measure speed."
+msgstr "Needle が速度を測定するには正確な位置情報が必要です。"
+
+#: ui/permission.slint:35
+msgctxt "PermissionScreen"
+msgid "Needle reads your GPS position to show your speed. It stays on this device: nothing is stored or sent."
+msgstr "Needle は速度を表示するために GPS の位置を読み取ります。位置はこの端末内にとどまり、保存も送信もされません。"
+
+#: ui/permission.slint:44
+msgctxt "PermissionScreen"
+msgid "Open app settings"
+msgstr "アプリの設定を開く"
+
+#: ui/permission.slint:44
+msgctxt "PermissionScreen"
+msgid "Allow location access"
+msgstr "位置情報へのアクセスを許可"
+
+#: ui/settings.slint:18 ui/settings.slint:19
+msgctxt "SettingsPage"
+msgid "km/h"
+msgstr "km/h"
+
+#: ui/settings.slint:18 ui/settings.slint:19
+msgctxt "SettingsPage"
+msgid "mph"
+msgstr "mph"
+
+#: ui/settings.slint:18 ui/settings.slint:19
+msgctxt "SettingsPage"
+msgid "m/s"
+msgstr "m/s"
+
+#: ui/settings.slint:18 ui/settings.slint:19
+msgctxt "SettingsPage"
+msgid "knots"
+msgstr "ノット"
+
+#: ui/settings.slint:19
+msgctxt "SettingsPage"
+msgid "None"
+msgstr "なし"
+
+#: ui/settings.slint:20
+msgctxt "SettingsPage"
+msgid "m / km"
+msgstr "m / km"
+
+#: ui/settings.slint:20
+msgctxt "SettingsPage"
+msgid "ft / mi"
+msgstr "ft / mi"
+
+#: ui/settings.slint:21
+msgctxt "SettingsPage"
+msgid "m"
+msgstr "m"
+
+#: ui/settings.slint:21
+msgctxt "SettingsPage"
+msgid "ft"
+msgstr "ft"
+
+#: ui/settings.slint:22
+msgctxt "SettingsPage"
+msgid "Light"
+msgstr "ライト"
+
+#: ui/settings.slint:22
+msgctxt "SettingsPage"
+msgid "Dark"
+msgstr "ダーク"
+
+#: ui/settings.slint:22
+msgctxt "SettingsPage"
+msgid "System"
+msgstr "システム"
+
+#: ui/settings.slint:23
+msgctxt "SettingsPage"
+msgid "Anthracite"
+msgstr "アンスラサイト"
+
+#: ui/settings.slint:23
+msgctxt "SettingsPage"
+msgid "Midnight"
+msgstr "ミッドナイト"
+
+#: ui/settings.slint:23
+msgctxt "SettingsPage"
+msgid "Forest"
+msgstr "フォレスト"
+
+#: ui/settings.slint:23
+msgctxt "SettingsPage"
+msgid "Plum"
+msgstr "プラム"
+
+#: ui/settings.slint:23
+msgctxt "SettingsPage"
+msgid "Mocha"
+msgstr "モカ"
+
+#: ui/settings.slint:23
+msgctxt "SettingsPage"
+msgid "Slate"
+msgstr "スレート"
+
+#: ui/settings.slint:24
+msgctxt "SettingsPage"
+msgid "Manual"
+msgstr "手動"
+
+#: ui/settings.slint:24
+msgctxt "SettingsPage"
+msgid "Automatic (street data)"
+msgstr "自動（道路データ）"
+
+#: ui/settings.slint:54
+msgctxt "SettingsPage"
+msgid "First speed"
+msgstr "第 1 速度"
+
+#: ui/settings.slint:55
+msgctxt "SettingsPage"
+msgid "Second speed"
+msgstr "第 2 速度"
+
+#: ui/settings.slint:56
+msgctxt "SettingsPage"
+msgid "Distance"
+msgstr "距離"
+
+#: ui/settings.slint:57
+msgctxt "SettingsPage"
+msgid "Accuracy"
+msgstr "精度"
+
+#: ui/settings.slint:58
+msgctxt "SettingsPage"
+msgid "Theme"
+msgstr "テーマ"
+
+#: ui/settings.slint:59
+msgctxt "SettingsPage"
+msgid "Accent colour"
+msgstr "アクセントカラー"
+
+#: ui/settings.slint:60
+msgctxt "SettingsPage"
+msgid "Maximum displayed speed"
+msgstr "表示する最高速度"
+
+#: ui/settings.slint:61
+msgctxt "SettingsPage"
+msgid "Limit source"
+msgstr "制限速度の取得元"
+
+#: ui/settings.slint:62
+msgctxt "SettingsPage"
+msgid "Language"
+msgstr "言語"
+
+#: ui/settings.slint:67 ui/settings.slint:332
+msgctxt "SettingsPage"
+msgid "System default"
+msgstr "システムの言語"
+
+#: ui/settings.slint:79
+msgctxt "SettingsPage"
+msgid "Settings"
+msgstr "設定"
+
+#: ui/settings.slint:97
+msgctxt "SettingsPage"
+msgid "Data"
+msgstr "データ"
+
+#: ui/settings.slint:101
+msgctxt "SettingsPage"
+msgid "Show street name"
+msgstr "道路名を表示"
+
+#: ui/settings.slint:109
+msgctxt "SettingsPage"
+msgid "Show maximum speed"
+msgstr "最高速度を表示"
+
+#: ui/settings.slint:117
+msgctxt "SettingsPage"
+msgid "Increase speed accuracy"
+msgstr "速度の精度を上げる"
+
+#: ui/settings.slint:118
+msgctxt "SettingsPage"
+msgid "Smooths GPS readings and ignores imprecise fixes"
+msgstr "GPS の測定値を平滑化し、精度の低い測位を無視します"
+
+#: ui/settings.slint:127
+msgctxt "SettingsPage"
+msgid "Record distance"
+msgstr "距離を記録"
+
+#: ui/settings.slint:128
+msgctxt "SettingsPage"
+msgid "Long-press the distance to reset it"
+msgstr "距離を長押しするとリセットします"
+
+#: ui/settings.slint:137
+msgctxt "SettingsPage"
+msgid "Units"
+msgstr "単位"
+
+#: ui/settings.slint:173
+msgctxt "SettingsPage"
+msgid "Display"
+msgstr "表示"
+
+#: ui/settings.slint:185
+msgctxt "SettingsPage"
+msgid "OLED background"
+msgstr "OLED 背景"
+
+#: ui/settings.slint:186
+msgctxt "SettingsPage"
+msgid "Pure black background in the dark theme"
+msgstr "ダークテーマで純黒の背景を使用"
+
+#: ui/settings.slint:211
+msgctxt "SettingsPage"
+msgid "Intermediate graduations"
+msgstr "中間目盛り"
+
+#: ui/settings.slint:212
+msgctxt "SettingsPage"
+msgid "Shown when there is enough room"
+msgstr "十分なスペースがある場合に表示"
+
+#: ui/settings.slint:220
+msgctxt "SettingsPage"
+msgid "Keep screen on"
+msgstr "画面をオンのままにする"
+
+#: ui/settings.slint:228
+msgctxt "SettingsPage"
+msgid "HUD mode"
+msgstr "HUDモード"
+
+#: ui/settings.slint:229
+msgctxt "SettingsPage"
+msgid "Mirrored display to reflect on the windscreen"
+msgstr "フロントガラスに映すための左右反転表示"
+
+#: ui/settings.slint:238 ui/settings.slint:251 ui/settings.slint:344
+msgctxt "SettingsPage"
+msgid "Speed limit"
+msgstr "制限速度"
+
+#: ui/settings.slint:242
+msgctxt "SettingsPage"
+msgid "Show speed limit"
+msgstr "制限速度を表示"
+
+#: ui/settings.slint:261
+msgctxt "SettingsPage"
+msgid "The manual value is used when the street has no known limit"
+msgstr "道路の制限速度が不明な場合は手動の値を使用します"
+
+#: ui/settings.slint:269
+msgctxt "SettingsPage"
+msgid "Visual alert"
+msgstr "視覚アラート"
+
+#: ui/settings.slint:277
+msgctxt "SettingsPage"
+msgid "Sound alert"
+msgstr "サウンドアラート"
+
+#: ui/settings.slint:285
+msgctxt "SettingsPage"
+msgid "Vibration alert"
+msgstr "バイブレーションアラート"
+
+#: ui/settings.slint:293
+msgctxt "SettingsPage"
+msgid "Offline data"
+msgstr "オフラインデータ"
+
+#: ui/settings.slint:297
+msgctxt "SettingsPage"
+msgid "Offline street names"
+msgstr "オフラインの道路名"
+
+#: ui/settings.slint:298
+msgctxt "SettingsPage"
+msgid "Nothing is downloaded unless you ask"
+msgstr "ご自身で操作しない限り、何もダウンロードされません"
+
+#: ui/settings.slint:299
+msgctxt "SettingsPage"
+msgid "On"
+msgstr "オン"
+
+#: ui/settings.slint:299
+msgctxt "SettingsPage"
+msgid "Off"
+msgstr "オフ"
+
+#: ui/settings.slint:306
+msgctxt "SettingsPage"
+msgid "About"
+msgstr "このアプリについて"
+
+#: ui/settings.slint:318
+msgctxt "SettingsPage"
+msgid "About Needle"
+msgstr "Needle について"
+
+#: ui/widgets.slint:83
+msgctxt "PageHeader"
+msgid "Back"
+msgstr "戻る"
+
+#: ui/widgets.slint:503
+msgctxt "NumberDialog"
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: ui/widgets.slint:510
+msgctxt "NumberDialog"
+msgid "OK"
+msgstr "OK"
+
+#: ui/widgets.slint:636
+msgctxt "ConfirmDialog"
+msgid "Cancel"
+msgstr "キャンセル"

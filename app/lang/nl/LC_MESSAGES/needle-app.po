@@ -1,0 +1,823 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: needle-app\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ui/about.slint:29
+msgctxt "AboutPage"
+msgid "About"
+msgstr "Over"
+
+#: ui/about.slint:56
+msgctxt "AboutPage"
+msgid "Version {}"
+msgstr "Versie {}"
+
+#: ui/about.slint:61
+msgctxt "AboutPage"
+msgid "A GPS speedometer that works entirely on your device: no ads, no trackers, no account."
+msgstr "Een gps-snelheidsmeter die volledig op je apparaat werkt: geen advertenties, geen trackers, geen account."
+
+#: ui/about.slint:65
+msgctxt "AboutPage"
+msgid "Privacy"
+msgstr "Privacy"
+
+#: ui/about.slint:69
+msgctxt "AboutPage"
+msgid "No data ever leaves your phone."
+msgstr "Er verlaten nooit gegevens je telefoon."
+
+#: ui/about.slint:73
+msgctxt "AboutPage"
+msgid "License"
+msgstr "Licentie"
+
+#: ui/about.slint:77
+msgctxt "AboutPage"
+msgid "Needle is free software released under the MIT License."
+msgstr "Needle is vrije software, uitgebracht onder de MIT-licentie."
+
+#: ui/about.slint:83
+msgctxt "AboutPage"
+msgid "Source code"
+msgstr "Broncode"
+
+#: ui/about.slint:91
+msgctxt "AboutPage"
+msgid "Street data"
+msgstr "Straatgegevens"
+
+#: ui/about.slint:95
+msgctxt "AboutPage"
+msgid "Street data © OpenStreetMap contributors, available under the Open Database License (ODbL)."
+msgstr "Straatgegevens © OpenStreetMap-bijdragers, beschikbaar onder de Open Database License (ODbL)."
+
+#: ui/about.slint:99
+msgctxt "AboutPage"
+msgid "Third-party software"
+msgstr "Software van derden"
+
+#: ui/about.slint:103
+msgctxt "AboutPage"
+msgid "The interface is built with Slint. The components used and their licenses are listed with the source code."
+msgstr "De interface is gebouwd met Slint. De gebruikte componenten en hun licenties staan bij de broncode vermeld."
+
+#: ui/about.slint:111
+msgctxt "AboutPage"
+msgid "Developed with the Claude Fable 5.2 model (max effort, ultracode)."
+msgstr "Ontwikkeld met het model Claude Fable 5.2 (maximale inspanning, ultracode)."
+
+#: ui/dashboard.slint:37
+msgctxt "MenuButton"
+msgid "Settings"
+msgstr "Instellingen"
+
+#: ui/dashboard.slint:136
+msgctxt "Dashboard"
+msgid "Maximum speed"
+msgstr "Maximumsnelheid"
+
+#: ui/dashboard.slint:143
+msgctxt "Dashboard"
+msgid "Max."
+msgstr "Max."
+
+#: ui/dashboard.slint:160
+msgctxt "Dashboard"
+msgid "Maximum speed reset"
+msgstr "Maximumsnelheid gereset"
+
+#: ui/dashboard.slint:177
+msgctxt "Dashboard"
+msgid "Speed limit"
+msgstr "Snelheidslimiet"
+
+#: ui/dashboard.slint:200
+msgctxt "Dashboard"
+msgid "Second speed"
+msgstr "Tweede snelheid"
+
+#: ui/dashboard.slint:227
+msgctxt "Dashboard"
+msgid "Distance"
+msgstr "Afstand"
+
+#: ui/dashboard.slint:238
+msgctxt "Dashboard"
+msgid "Distance reset"
+msgstr "Afstand gereset"
+
+#: ui/dashboard.slint:244
+msgctxt "Dashboard"
+msgid "GPS accuracy"
+msgstr "Gps-nauwkeurigheid"
+
+#: ui/dashboard.slint:262
+msgctxt "Dashboard"
+msgid "Street"
+msgstr "Straat"
+
+#: ui/data.slint:71
+msgctxt "AreaLine"
+msgid "Delete"
+msgstr "Verwijderen"
+
+#: ui/data.slint:80
+msgctxt "AreaLine"
+msgid "Download"
+msgstr "Downloaden"
+
+#: ui/data.slint:108
+msgctxt "TrailLine"
+msgid "Back"
+msgstr "Terug"
+
+#: ui/data.slint:181 ui/data.slint:193
+msgctxt "SearchField"
+msgid "Search"
+msgstr "Zoeken"
+
+#: ui/data.slint:229 ui/data.slint:259
+msgctxt "StatusBar"
+msgid "Cancel"
+msgstr "Annuleren"
+
+#: ui/data.slint:237 ui/data.slint:267
+msgctxt "StatusBar"
+msgid "OK"
+msgstr "OK"
+
+#: ui/data.slint:250
+msgctxt "StatusBar"
+msgid "Getting the list of areas…"
+msgstr "Lijst met gebieden ophalen…"
+
+#: ui/data.slint:251
+msgctxt "StatusBar"
+msgid "Stopping…"
+msgstr "Stoppen…"
+
+#: ui/data.slint:252
+msgctxt "StatusBar"
+msgid "Downloading: {} of {}"
+msgstr "Downloaden: {} van {}"
+
+#: ui/data.slint:298
+msgctxt "DataQuestion"
+msgid "Download {}?"
+msgstr "{} downloaden?"
+
+#: ui/data.slint:299
+msgctxt "DataQuestion"
+msgid "Update the offline data?"
+msgstr "Offline gegevens bijwerken?"
+
+#: ui/data.slint:300
+msgctxt "DataQuestion"
+msgid "Delete {}?"
+msgstr "{} verwijderen?"
+
+#: ui/data.slint:301
+msgctxt "DataQuestion"
+msgid "Delete all offline data?"
+msgstr "Alle offline gegevens verwijderen?"
+
+#: ui/data.slint:302
+msgctxt "DataQuestion"
+msgid "Turn off speed limits?"
+msgstr "Snelheidslimieten uitschakelen?"
+
+#: ui/data.slint:303
+msgctxt "DataQuestion"
+msgid "{} will be downloaded."
+msgstr "Er wordt {} gedownload."
+
+#: ui/data.slint:303
+msgctxt "DataQuestion"
+msgid "{} will be freed on this device."
+msgstr "Er komt {} vrij op dit apparaat."
+
+#: ui/data.slint:304
+msgctxt "DataQuestion"
+msgid "On a mobile connection, your operator may charge for this data. Prefer Wi-Fi."
+msgstr "Bij een mobiele verbinding kan je provider kosten rekenen voor deze data. Gebruik bij voorkeur wifi."
+
+#: ui/data.slint:305
+msgctxt "DataQuestion"
+msgid "Download"
+msgstr "Downloaden"
+
+#: ui/data.slint:306
+msgctxt "DataQuestion"
+msgid "Update"
+msgstr "Bijwerken"
+
+#: ui/data.slint:307
+msgctxt "DataQuestion"
+msgid "Turn off"
+msgstr "Uitschakelen"
+
+#: ui/data.slint:308
+msgctxt "DataQuestion"
+msgid "Delete"
+msgstr "Verwijderen"
+
+#: ui/data.slint:327
+msgctxt "DataPage"
+msgid "Offline data"
+msgstr "Offline gegevens"
+
+#: ui/data.slint:345
+msgctxt "DataPage"
+msgid "Offline street names"
+msgstr "Offline straatnamen"
+
+#: ui/data.slint:346
+msgctxt "DataPage"
+msgid "Shows the street you are on, from data stored on this device"
+msgstr "Toont de straat waar je bent, uit gegevens die op dit apparaat zijn opgeslagen"
+
+#: ui/data.slint:356
+msgctxt "DataPage"
+msgid "Speed limits"
+msgstr "Snelheidslimieten"
+
+#: ui/data.slint:357
+msgctxt "DataPage"
+msgid "Also downloads the speed limits of the streets"
+msgstr "Downloadt ook de snelheidslimieten van de straten"
+
+#: ui/data.slint:367
+msgctxt "DataPage"
+msgid "Street data comes from OpenStreetMap. It is downloaded from the project's page on GitHub, only when you ask, and then stays on this device. Your position is never sent. As with any website, GitHub sees your IP address during a download."
+msgstr "De straatgegevens komen van OpenStreetMap. Ze worden alleen op jouw verzoek gedownload van de projectpagina op GitHub en blijven daarna op dit apparaat. Je positie wordt nooit verzonden. Net als elke website ziet GitHub je IP-adres tijdens een download."
+
+#: ui/data.slint:371
+msgctxt "DataPage"
+msgid "On this device"
+msgstr "Op dit apparaat"
+
+#: ui/data.slint:375
+msgctxt "DataPage"
+msgid "Nothing has been downloaded yet."
+msgstr "Er is nog niets gedownload."
+
+#: ui/data.slint:384
+msgctxt "DataPage"
+msgid "Update available"
+msgstr "Update beschikbaar"
+
+#: ui/data.slint:403
+msgctxt "DataPage"
+msgid "Delete all"
+msgstr "Alles verwijderen"
+
+#: ui/data.slint:404
+msgctxt "DataPage"
+msgid "{} used"
+msgstr "{} in gebruik"
+
+#: ui/data.slint:421
+msgctxt "DataPage"
+msgid "Download"
+msgstr "Downloaden"
+
+#: ui/data.slint:425
+msgctxt "DataPage"
+msgid "Choose areas"
+msgstr "Gebieden kiezen"
+
+#: ui/data.slint:441
+msgctxt "DataPage"
+msgid "This version of the app has no network access, so it cannot download data."
+msgstr "Deze versie van de app heeft geen netwerktoegang en kan dus geen gegevens downloaden."
+
+#: ui/data.slint:445
+msgctxt "DataPage"
+msgid "Street data © OpenStreetMap contributors, available under the Open Database License (ODbL)."
+msgstr "Straatgegevens © OpenStreetMap-bijdragers, beschikbaar onder de Open Database License (ODbL)."
+
+#: ui/data.slint:473
+msgctxt "AreasPage"
+msgid "Choose areas"
+msgstr "Gebieden kiezen"
+
+#: ui/data.slint:491
+msgctxt "AreasPage"
+msgid "The list of areas has to be downloaded first. It is small."
+msgstr "Eerst moet de lijst met gebieden worden gedownload. Die is klein."
+
+#: ui/data.slint:499
+msgctxt "AreasPage"
+msgid "Get the list"
+msgstr "Lijst ophalen"
+
+#: ui/data.slint:524
+msgctxt "AreasPage"
+msgid "No area found."
+msgstr "Geen gebied gevonden."
+
+#: ui/data.slint:528
+msgctxt "AreasPage"
+msgid "List of {}"
+msgstr "Lijst van {}"
+
+#: ui/data.slint:532
+msgctxt "AreasPage"
+msgid "Refresh"
+msgstr "Vernieuwen"
+
+#: ui/dial.slint:52
+msgctxt "Dial"
+msgid "Speed"
+msgstr "Snelheid"
+
+#: ui/hud.slint:15
+msgctxt "HudScreen"
+msgid "Settings"
+msgstr "Instellingen"
+
+#: ui/model.slint:74
+msgctxt "Labels"
+msgid "km/h"
+msgstr "km/u"
+
+#: ui/model.slint:75
+msgctxt "Labels"
+msgid "mph"
+msgstr "mph"
+
+#: ui/model.slint:76
+msgctxt "Labels"
+msgid "m/s"
+msgstr "m/s"
+
+#: ui/model.slint:77
+msgctxt "Labels"
+msgid "kn"
+msgstr "kn"
+
+#: ui/model.slint:78
+msgctxt "Labels"
+msgid "m"
+msgstr "m"
+
+#: ui/model.slint:79
+msgctxt "Labels"
+msgid "km"
+msgstr "km"
+
+#: ui/model.slint:80
+msgctxt "Labels"
+msgid "ft"
+msgstr "ft"
+
+#: ui/model.slint:81
+msgctxt "Labels"
+msgid "mi"
+msgstr "mi"
+
+#: ui/model.slint:86
+msgctxt "Labels"
+msgid "{} GB"
+msgstr "{} GB"
+
+#: ui/model.slint:87 ui/model.slint:88
+msgctxt "Labels"
+msgid "{} MB"
+msgstr "{} MB"
+
+#: ui/model.slint:89
+msgctxt "Labels"
+msgid "{} kB"
+msgstr "{} kB"
+
+#: ui/model.slint:94
+msgctxt "Labels"
+msgid "On this device · {}"
+msgstr "Op dit apparaat · {}"
+
+#: ui/model.slint:95
+msgctxt "Labels"
+msgid "Update available · {}"
+msgstr "Update beschikbaar · {}"
+
+#: ui/model.slint:96
+msgctxt "Labels"
+msgid "{} · {} still to download"
+msgstr "{} · nog {} te downloaden"
+
+#: ui/model.slint:101
+msgctxt "Labels"
+msgid "No Internet connection."
+msgstr "Geen internetverbinding."
+
+#: ui/model.slint:102
+msgctxt "Labels"
+msgid "The connection was lost. Try again: the download resumes where it stopped."
+msgstr "De verbinding is verbroken. Probeer het opnieuw: de download gaat verder waar hij was gebleven."
+
+#: ui/model.slint:103
+msgctxt "Labels"
+msgid "The data is not available on the server right now."
+msgstr "De gegevens zijn nu niet beschikbaar op de server."
+
+#: ui/model.slint:104
+msgctxt "Labels"
+msgid "The secure connection could not be established."
+msgstr "De beveiligde verbinding kon niet tot stand worden gebracht."
+
+#: ui/model.slint:105
+msgctxt "Labels"
+msgid "A file arrived damaged and was discarded. Try again."
+msgstr "Een bestand kwam beschadigd aan en is verwijderd. Probeer het opnieuw."
+
+#: ui/model.slint:106
+msgctxt "Labels"
+msgid "Not enough free space on this device."
+msgstr "Niet genoeg vrije ruimte op dit apparaat."
+
+#: ui/model.slint:107
+msgctxt "Labels"
+msgid "The data could not be written to this device."
+msgstr "De gegevens konden niet op dit apparaat worden opgeslagen."
+
+#: ui/model.slint:108
+msgctxt "Labels"
+msgid "The list of areas is not usable."
+msgstr "De lijst met gebieden is niet bruikbaar."
+
+#: ui/model.slint:109
+msgctxt "Labels"
+msgid "This data needs a newer version of the app."
+msgstr "Deze gegevens vereisen een nieuwere versie van de app."
+
+#: ui/model.slint:114
+msgctxt "Labels"
+msgid "Location permission needed"
+msgstr "Locatietoestemming vereist"
+
+#: ui/model.slint:115
+msgctxt "Labels"
+msgid "Precise location is required"
+msgstr "Exacte locatie vereist"
+
+#: ui/model.slint:116
+msgctxt "Labels"
+msgid "Location is turned off"
+msgstr "Locatie staat uit"
+
+#: ui/model.slint:117
+msgctxt "Labels"
+msgid "Searching for GPS…"
+msgstr "Gps zoeken…"
+
+#: ui/permission.slint:26
+msgctxt "PermissionScreen"
+msgid "Location access"
+msgstr "Locatietoegang"
+
+#: ui/permission.slint:35
+msgctxt "PermissionScreen"
+msgid "Needle needs precise location to measure speed."
+msgstr "Needle heeft de exacte locatie nodig om de snelheid te meten."
+
+#: ui/permission.slint:35
+msgctxt "PermissionScreen"
+msgid "Needle reads your GPS position to show your speed. It stays on this device: nothing is stored or sent."
+msgstr "Needle leest je gps-positie om je snelheid te tonen. Die blijft op dit apparaat: er wordt niets opgeslagen of verzonden."
+
+#: ui/permission.slint:44
+msgctxt "PermissionScreen"
+msgid "Open app settings"
+msgstr "App-instellingen openen"
+
+#: ui/permission.slint:44
+msgctxt "PermissionScreen"
+msgid "Allow location access"
+msgstr "Locatietoegang toestaan"
+
+#: ui/settings.slint:18 ui/settings.slint:19
+msgctxt "SettingsPage"
+msgid "km/h"
+msgstr "km/u"
+
+#: ui/settings.slint:18 ui/settings.slint:19
+msgctxt "SettingsPage"
+msgid "mph"
+msgstr "mph"
+
+#: ui/settings.slint:18 ui/settings.slint:19
+msgctxt "SettingsPage"
+msgid "m/s"
+msgstr "m/s"
+
+#: ui/settings.slint:18 ui/settings.slint:19
+msgctxt "SettingsPage"
+msgid "knots"
+msgstr "knopen"
+
+#: ui/settings.slint:19
+msgctxt "SettingsPage"
+msgid "None"
+msgstr "Geen"
+
+#: ui/settings.slint:20
+msgctxt "SettingsPage"
+msgid "m / km"
+msgstr "m / km"
+
+#: ui/settings.slint:20
+msgctxt "SettingsPage"
+msgid "ft / mi"
+msgstr "ft / mi"
+
+#: ui/settings.slint:21
+msgctxt "SettingsPage"
+msgid "m"
+msgstr "m"
+
+#: ui/settings.slint:21
+msgctxt "SettingsPage"
+msgid "ft"
+msgstr "ft"
+
+#: ui/settings.slint:22
+msgctxt "SettingsPage"
+msgid "Light"
+msgstr "Licht"
+
+#: ui/settings.slint:22
+msgctxt "SettingsPage"
+msgid "Dark"
+msgstr "Donker"
+
+#: ui/settings.slint:22
+msgctxt "SettingsPage"
+msgid "System"
+msgstr "Systeem"
+
+#: ui/settings.slint:23
+msgctxt "SettingsPage"
+msgid "Anthracite"
+msgstr "Antraciet"
+
+#: ui/settings.slint:23
+msgctxt "SettingsPage"
+msgid "Midnight"
+msgstr "Middernacht"
+
+#: ui/settings.slint:23
+msgctxt "SettingsPage"
+msgid "Forest"
+msgstr "Bos"
+
+#: ui/settings.slint:23
+msgctxt "SettingsPage"
+msgid "Plum"
+msgstr "Pruim"
+
+#: ui/settings.slint:23
+msgctxt "SettingsPage"
+msgid "Mocha"
+msgstr "Mokka"
+
+#: ui/settings.slint:23
+msgctxt "SettingsPage"
+msgid "Slate"
+msgstr "Leisteen"
+
+#: ui/settings.slint:24
+msgctxt "SettingsPage"
+msgid "Manual"
+msgstr "Handmatig"
+
+#: ui/settings.slint:24
+msgctxt "SettingsPage"
+msgid "Automatic (street data)"
+msgstr "Automatisch (straatgegevens)"
+
+#: ui/settings.slint:54
+msgctxt "SettingsPage"
+msgid "First speed"
+msgstr "Eerste snelheid"
+
+#: ui/settings.slint:55
+msgctxt "SettingsPage"
+msgid "Second speed"
+msgstr "Tweede snelheid"
+
+#: ui/settings.slint:56
+msgctxt "SettingsPage"
+msgid "Distance"
+msgstr "Afstand"
+
+#: ui/settings.slint:57
+msgctxt "SettingsPage"
+msgid "Accuracy"
+msgstr "Nauwkeurigheid"
+
+#: ui/settings.slint:58
+msgctxt "SettingsPage"
+msgid "Theme"
+msgstr "Thema"
+
+#: ui/settings.slint:59
+msgctxt "SettingsPage"
+msgid "Accent colour"
+msgstr "Accentkleur"
+
+#: ui/settings.slint:60
+msgctxt "SettingsPage"
+msgid "Maximum displayed speed"
+msgstr "Weergegeven maximumsnelheid"
+
+#: ui/settings.slint:61
+msgctxt "SettingsPage"
+msgid "Limit source"
+msgstr "Bron van de limiet"
+
+#: ui/settings.slint:62
+msgctxt "SettingsPage"
+msgid "Language"
+msgstr "Taal"
+
+#: ui/settings.slint:67 ui/settings.slint:332
+msgctxt "SettingsPage"
+msgid "System default"
+msgstr "Systeemtaal"
+
+#: ui/settings.slint:79
+msgctxt "SettingsPage"
+msgid "Settings"
+msgstr "Instellingen"
+
+#: ui/settings.slint:97
+msgctxt "SettingsPage"
+msgid "Data"
+msgstr "Gegevens"
+
+#: ui/settings.slint:101
+msgctxt "SettingsPage"
+msgid "Show street name"
+msgstr "Straatnaam tonen"
+
+#: ui/settings.slint:109
+msgctxt "SettingsPage"
+msgid "Show maximum speed"
+msgstr "Maximumsnelheid tonen"
+
+#: ui/settings.slint:117
+msgctxt "SettingsPage"
+msgid "Increase speed accuracy"
+msgstr "Snelheidsnauwkeurigheid verhogen"
+
+#: ui/settings.slint:118
+msgctxt "SettingsPage"
+msgid "Smooths GPS readings and ignores imprecise fixes"
+msgstr "Maakt gps-metingen vloeiender en negeert onnauwkeurige punten"
+
+#: ui/settings.slint:127
+msgctxt "SettingsPage"
+msgid "Record distance"
+msgstr "Afstand bijhouden"
+
+#: ui/settings.slint:128
+msgctxt "SettingsPage"
+msgid "Long-press the distance to reset it"
+msgstr "Houd de afstand ingedrukt om die te resetten"
+
+#: ui/settings.slint:137
+msgctxt "SettingsPage"
+msgid "Units"
+msgstr "Eenheden"
+
+#: ui/settings.slint:173
+msgctxt "SettingsPage"
+msgid "Display"
+msgstr "Weergave"
+
+#: ui/settings.slint:185
+msgctxt "SettingsPage"
+msgid "OLED background"
+msgstr "OLED-achtergrond"
+
+#: ui/settings.slint:186
+msgctxt "SettingsPage"
+msgid "Pure black background in the dark theme"
+msgstr "Zuiver zwarte achtergrond in het donkere thema"
+
+#: ui/settings.slint:211
+msgctxt "SettingsPage"
+msgid "Intermediate graduations"
+msgstr "Tussenstreepjes"
+
+#: ui/settings.slint:212
+msgctxt "SettingsPage"
+msgid "Shown when there is enough room"
+msgstr "Getoond wanneer er genoeg ruimte is"
+
+#: ui/settings.slint:220
+msgctxt "SettingsPage"
+msgid "Keep screen on"
+msgstr "Scherm aan houden"
+
+#: ui/settings.slint:228
+msgctxt "SettingsPage"
+msgid "HUD mode"
+msgstr "HUD-modus"
+
+#: ui/settings.slint:229
+msgctxt "SettingsPage"
+msgid "Mirrored display to reflect on the windscreen"
+msgstr "Gespiegelde weergave om in de voorruit te weerkaatsen"
+
+#: ui/settings.slint:238 ui/settings.slint:251 ui/settings.slint:344
+msgctxt "SettingsPage"
+msgid "Speed limit"
+msgstr "Snelheidslimiet"
+
+#: ui/settings.slint:242
+msgctxt "SettingsPage"
+msgid "Show speed limit"
+msgstr "Snelheidslimiet tonen"
+
+#: ui/settings.slint:261
+msgctxt "SettingsPage"
+msgid "The manual value is used when the street has no known limit"
+msgstr "De handmatige waarde geldt als de limiet van de straat onbekend is"
+
+#: ui/settings.slint:269
+msgctxt "SettingsPage"
+msgid "Visual alert"
+msgstr "Visuele waarschuwing"
+
+#: ui/settings.slint:277
+msgctxt "SettingsPage"
+msgid "Sound alert"
+msgstr "Geluidswaarschuwing"
+
+#: ui/settings.slint:285
+msgctxt "SettingsPage"
+msgid "Vibration alert"
+msgstr "Trilwaarschuwing"
+
+#: ui/settings.slint:293
+msgctxt "SettingsPage"
+msgid "Offline data"
+msgstr "Offline gegevens"
+
+#: ui/settings.slint:297
+msgctxt "SettingsPage"
+msgid "Offline street names"
+msgstr "Offline straatnamen"
+
+#: ui/settings.slint:298
+msgctxt "SettingsPage"
+msgid "Nothing is downloaded unless you ask"
+msgstr "Er wordt niets gedownload tenzij je erom vraagt"
+
+#: ui/settings.slint:299
+msgctxt "SettingsPage"
+msgid "On"
+msgstr "Aan"
+
+#: ui/settings.slint:299
+msgctxt "SettingsPage"
+msgid "Off"
+msgstr "Uit"
+
+#: ui/settings.slint:306
+msgctxt "SettingsPage"
+msgid "About"
+msgstr "Over"
+
+#: ui/settings.slint:318
+msgctxt "SettingsPage"
+msgid "About Needle"
+msgstr "Over Needle"
+
+#: ui/widgets.slint:83
+msgctxt "PageHeader"
+msgid "Back"
+msgstr "Terug"
+
+#: ui/widgets.slint:503
+msgctxt "NumberDialog"
+msgid "Cancel"
+msgstr "Annuleren"
+
+#: ui/widgets.slint:510
+msgctxt "NumberDialog"
+msgid "OK"
+msgstr "OK"
+
+#: ui/widgets.slint:636
+msgctxt "ConfirmDialog"
+msgid "Cancel"
+msgstr "Annuleren"

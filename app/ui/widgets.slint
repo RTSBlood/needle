@@ -1,0 +1,651 @@
+// Reusable controls.
+
+import { Theme } from "theme.slint";
+import { Prefs } from "model.slint";
+
+// The main action of a screen.
+export component PrimaryButton inherits Rectangle {
+    in property <string> text;
+    callback clicked();
+
+    min-height: 48px;
+    min-width: label.preferred-width + 48px;
+    border-radius: self.height / 2;
+    background: touch.pressed ? Theme.highlight.darker(20%) : Theme.highlight;
+    accessible-role: button;
+    accessible-label: root.text;
+    accessible-action-default => {
+        root.clicked();
+    }
+
+    label := Text {
+        horizontal-alignment: center;
+        vertical-alignment: center;
+        text: root.text;
+        color: Theme.on-highlight;
+        font-size: 17px * Theme.text-scale;
+        font-weight: 600;
+    }
+
+    touch := TouchArea {
+        clicked => {
+            root.clicked();
+        }
+    }
+}
+
+// A secondary, text-only action.
+export component TextButton inherits Rectangle {
+    in property <string> text;
+    callback clicked();
+
+    min-height: 48px;
+    min-width: max(64px, label.preferred-width + 32px);
+    border-radius: 24px;
+    background: touch.pressed ? Theme.surface : transparent;
+    accessible-role: button;
+    accessible-label: root.text;
+    accessible-action-default => {
+        root.clicked();
+    }
+
+    label := Text {
+        horizontal-alignment: center;
+        vertical-alignment: center;
+        text: root.text;
+        color: Theme.highlight;
+        font-size: 16px * Theme.text-scale;
+        font-weight: 600;
+    }
+
+    touch := TouchArea {
+        clicked => {
+            root.clicked();
+        }
+    }
+}
+
+// A screen title with a back arrow.
+export component PageHeader inherits Rectangle {
+    in property <string> title;
+    callback back();
+
+    height: 56px;
+
+    Rectangle {
+        x: Prefs.rtl ? root.width - self.width - 4px : 4px;
+        y: 4px;
+        width: 48px;
+        height: 48px;
+        border-radius: 24px;
+        background: touch.pressed ? Theme.surface : transparent;
+        accessible-role: button;
+        accessible-label: @tr("Back");
+        accessible-action-default => {
+            root.back();
+        }
+
+        // The arrow points to where the previous screen is: left, or right in right-to-left languages.
+        if !Prefs.rtl: Path {
+            width: 24px;
+            height: 24px;
+            viewbox-width: 24;
+            viewbox-height: 24;
+            stroke: Theme.text;
+            stroke-width: 2px;
+            stroke-line-cap: round;
+            stroke-line-join: round;
+            commands: "M 20 12 H 4 M 11 5 L 4 12 L 11 19";
+        }
+
+        if Prefs.rtl: Path {
+            width: 24px;
+            height: 24px;
+            viewbox-width: 24;
+            viewbox-height: 24;
+            stroke: Theme.text;
+            stroke-width: 2px;
+            stroke-line-cap: round;
+            stroke-line-join: round;
+            commands: "M 4 12 H 20 M 13 5 L 20 12 L 13 19";
+        }
+
+        touch := TouchArea {
+            clicked => {
+                root.back();
+            }
+        }
+    }
+
+    Text {
+        x: Prefs.rtl ? 16px : 60px;
+        width: root.width - 76px;
+        horizontal-alignment: Prefs.rtl ? right : left;
+        vertical-alignment: center;
+        overflow: elide;
+        text: root.title;
+        color: Theme.text;
+        // The bar has a fixed height.
+        font-size: 20px * min(Theme.text-scale, 1.5);
+        font-weight: 600;
+    }
+}
+
+// The title of a group of settings.
+export component Section inherits Rectangle {
+    in property <string> title;
+    height: 26px + 22px * Theme.text-scale;
+
+    Text {
+        x: 16px;
+        y: 22px;
+        width: root.width - 32px;
+        horizontal-alignment: Prefs.rtl ? right : left;
+        text: root.title;
+        color: Theme.highlight;
+        font-size: 14px * Theme.text-scale;
+        font-weight: 600;
+    }
+}
+
+// One line of a settings list: a title, an optional explanation, and a control at the end.
+export component Row inherits Rectangle {
+    in property <string> title;
+    in property <string> subtitle;
+    in property <bool> enabled: true;
+    callback clicked();
+
+    min-height: 56px;
+    background: touch.pressed ? Theme.surface : transparent;
+    opacity: root.enabled ? 1 : 0.4;
+
+    touch := TouchArea {
+        enabled: root.enabled;
+        clicked => {
+            root.clicked();
+        }
+    }
+
+    HorizontalLayout {
+        padding-left: 16px;
+        padding-right: 16px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        spacing: 16px;
+
+        if Prefs.rtl: Rectangle {
+            width: end.preferred-width;
+        }
+
+        VerticalLayout {
+            alignment: center;
+            spacing: 2px;
+
+            Text {
+                horizontal-alignment: Prefs.rtl ? right : left;
+                wrap: word-wrap;
+                text: root.title;
+                color: Theme.text;
+                font-size: 16px * Theme.text-scale;
+            }
+
+            if root.subtitle != "": Text {
+                horizontal-alignment: Prefs.rtl ? right : left;
+                wrap: word-wrap;
+                text: root.subtitle;
+                color: Theme.text-secondary;
+                font-size: 13px * Theme.text-scale;
+            }
+        }
+
+        if !Prefs.rtl: Rectangle {
+            width: end.preferred-width;
+        }
+    }
+
+    // The control sits at the end of the line: on the right, or on the left in right-to-left languages.
+    end := HorizontalLayout {
+        x: Prefs.rtl ? 16px : root.width - self.width - 16px;
+        y: (root.height - self.height) / 2;
+        width: self.preferred-width;
+        height: self.preferred-height;
+        @children
+    }
+}
+
+// A setting that is on or off, drawn as a check box or as a switch.
+export component ToggleRow inherits Row {
+    in property <bool> checked;
+    in property <bool> as-switch: false;
+    callback toggled(bool);
+
+    accessible-role: checkbox;
+    accessible-label: root.title;
+    accessible-checkable: true;
+    accessible-checked: root.checked;
+    accessible-action-default => {
+        root.toggled(!root.checked);
+    }
+    clicked => {
+        root.toggled(!root.checked);
+    }
+
+    if root.as-switch: Rectangle {
+        width: 48px;
+        height: 28px;
+        border-radius: 14px;
+        background: root.checked ? Theme.highlight : Theme.outline;
+
+        Rectangle {
+            // The thumb rests at the start of the line when off: left, or right in right-to-left languages.
+            x: root.checked != Prefs.rtl ? 22px : 2px;
+            y: 2px;
+            width: 24px;
+            height: 24px;
+            border-radius: 12px;
+            background: root.checked ? Theme.on-highlight : Theme.text-secondary;
+            animate x {
+                duration: 120ms;
+            }
+        }
+    }
+
+    if !root.as-switch: Rectangle {
+        width: 24px;
+        height: 24px;
+        border-radius: 6px;
+        border-width: 2px;
+        border-color: root.checked ? Theme.highlight : Theme.text-secondary;
+        background: root.checked ? Theme.highlight : transparent;
+
+        if root.checked: Path {
+            viewbox-width: 24;
+            viewbox-height: 24;
+            stroke: Theme.on-highlight;
+            stroke-width: 2.5px;
+            stroke-line-cap: round;
+            stroke-line-join: round;
+            commands: "M 6 12.5 L 10.5 17 L 18 8";
+        }
+    }
+}
+
+// A setting whose current value is shown; tapping it opens a way to change it.
+export component ValueRow inherits Row {
+    in property <string> value;
+
+    accessible-role: button;
+    accessible-label: root.title;
+    accessible-value: root.value;
+    accessible-action-default => {
+        root.clicked();
+    }
+
+    Text {
+        vertical-alignment: center;
+        text: root.value;
+        color: Theme.highlight;
+        font-size: 16px * Theme.text-scale;
+    }
+}
+
+// A modal list to pick one option from.
+export component ChoiceDialog inherits Rectangle {
+    in property <string> title;
+    in property <[string]> options;
+    in property <int> selected;
+    // Shown instead of an empty option.
+    in property <string> empty-label;
+    // Optional colour sample for each option.
+    in property <[color]> swatches;
+    callback chosen(int);
+    callback dismissed();
+
+    // The heights follow the size of the text.
+    property <length> line: 28px + 24px * Theme.text-scale;
+    property <length> heading: 40px + 24px * Theme.text-scale;
+    property <length> list-height: min(root.options.length * root.line, root.height - root.heading - 116px);
+
+    background: #000000A0;
+
+    TouchArea {
+        clicked => {
+            root.dismissed();
+        }
+    }
+
+    Rectangle {
+        width: min(root.width - 48px, 380px);
+        height: root.list-height + root.heading + 16px;
+        border-radius: 20px;
+        border-width: 1px;
+        border-color: Theme.outline;
+        background: Theme.raised;
+
+        // Taps inside the card must not dismiss the dialog.
+        TouchArea { }
+
+        Text {
+            x: 24px;
+            y: 20px;
+            width: parent.width - 48px;
+            horizontal-alignment: Prefs.rtl ? right : left;
+            overflow: elide;
+            text: root.title;
+            color: Theme.text;
+            font-size: 19px * Theme.text-scale;
+            font-weight: 600;
+        }
+
+        Flickable {
+            y: root.heading;
+            width: parent.width;
+            height: root.list-height;
+            content-height: root.options.length * root.line;
+
+            for option[index] in root.options: Rectangle {
+                y: index * root.line;
+                width: parent.width;
+                height: root.line;
+                background: touch.pressed ? Theme.surface : transparent;
+                accessible-role: list-item;
+                accessible-label: label.text;
+                accessible-item-selected: index == root.selected;
+                accessible-action-default => {
+                    root.chosen(index);
+                }
+
+                Rectangle {
+                    x: Prefs.rtl ? parent.width - self.width - 24px : 24px;
+                    width: 20px;
+                    height: 20px;
+                    border-radius: 10px;
+                    border-width: 2px;
+                    border-color: index == root.selected ? Theme.highlight : Theme.text-secondary;
+
+                    if index == root.selected: Rectangle {
+                        width: 10px;
+                        height: 10px;
+                        border-radius: 5px;
+                        background: Theme.highlight;
+                    }
+                }
+
+                label := Text {
+                    x: 60px;
+                    width: parent.width - 120px;
+                    horizontal-alignment: Prefs.rtl ? right : left;
+                    vertical-alignment: center;
+                    overflow: elide;
+                    text: option == "" ? root.empty-label : option;
+                    color: Theme.text;
+                    font-size: 16px * Theme.text-scale;
+                }
+
+                if index < root.swatches.length: Rectangle {
+                    x: Prefs.rtl ? 24px : parent.width - self.width - 24px;
+                    width: 22px;
+                    height: 22px;
+                    border-radius: 11px;
+                    background: root.swatches[index];
+                }
+
+                touch := TouchArea {
+                    clicked => {
+                        root.chosen(index);
+                    }
+                }
+            }
+        }
+    }
+}
+
+// A modal field to type a whole number.
+export component NumberDialog inherits Rectangle {
+    in property <string> title;
+    in property <int> value;
+    in property <string> unit;
+    in property <int> minimum;
+    in property <int> maximum;
+    callback accepted(int);
+    callback dismissed();
+
+    // The heights follow the size of the text.
+    property <length> heading: 40px + 24px * Theme.text-scale;
+    property <length> field: 32px + 24px * Theme.text-scale;
+
+    function submit() {
+        root.accepted(clamp(round(input.text.to-float()), root.minimum, root.maximum));
+    }
+
+    background: #000000A0;
+    // Typing replaces the current value.
+    init => {
+        input.focus();
+        input.select-all();
+    }
+
+    TouchArea {
+        clicked => {
+            root.dismissed();
+        }
+    }
+
+    // In the upper part of the screen, clear of the on-screen keyboard.
+    Rectangle {
+        y: max(24px, (root.height - self.height) / 4);
+        width: min(root.width - 48px, 380px);
+        height: root.heading + root.field + 80px;
+        border-radius: 20px;
+        border-width: 1px;
+        border-color: Theme.outline;
+        background: Theme.raised;
+
+        TouchArea { }
+
+        Text {
+            x: 24px;
+            y: 20px;
+            width: parent.width - 48px;
+            horizontal-alignment: Prefs.rtl ? right : left;
+            overflow: elide;
+            text: root.title;
+            color: Theme.text;
+            font-size: 19px * Theme.text-scale;
+            font-weight: 600;
+        }
+
+        Rectangle {
+            x: 24px;
+            y: root.heading;
+            width: parent.width - 48px;
+            height: root.field;
+            border-radius: 12px;
+            border-width: 1px;
+            border-color: Theme.highlight;
+            background: Theme.surface;
+
+            input := TextInput {
+                x: 16px;
+                width: parent.width - 48px - unit-label.width;
+                height: parent.height;
+                vertical-alignment: center;
+                single-line: true;
+                input-type: number;
+                text: root.value;
+                color: Theme.text;
+                font-size: 22px * Theme.text-scale;
+                accessible-label: root.title;
+                accepted => {
+                    root.submit();
+                }
+            }
+
+            unit-label := Text {
+                x: parent.width - self.width - 16px;
+                height: parent.height;
+                vertical-alignment: center;
+                text: root.unit;
+                color: Theme.text-secondary;
+                font-size: 16px * Theme.text-scale;
+            }
+        }
+
+        HorizontalLayout {
+            x: 16px;
+            y: root.heading + root.field + 16px;
+            width: parent.width - 32px;
+            height: 48px;
+            alignment: end;
+            spacing: 8px;
+
+            TextButton {
+                text: @tr("Cancel");
+                clicked => {
+                    root.dismissed();
+                }
+            }
+
+            TextButton {
+                text: @tr("OK");
+                clicked => {
+                    root.submit();
+                }
+            }
+        }
+    }
+}
+
+// A round button showing an outline drawn on a 24x24 grid.
+export component IconButton inherits Rectangle {
+    in property <string> icon;
+    in property <string> label;
+    in property <bool> enabled: true;
+    in property <color> tint: Theme.text;
+    callback clicked();
+
+    // No smaller than a comfortable touch target.
+    width: 48px;
+    height: 48px;
+    border-radius: 24px;
+    background: touch.pressed ? Theme.outline : transparent;
+    opacity: root.enabled ? 1 : 0.4;
+    accessible-role: button;
+    accessible-label: root.label;
+    accessible-enabled: root.enabled;
+    accessible-action-default => {
+        if (root.enabled) {
+            root.clicked();
+        }
+    }
+
+    Path {
+        width: 24px;
+        height: 24px;
+        viewbox-width: 24;
+        viewbox-height: 24;
+        stroke: root.tint;
+        stroke-width: 2px;
+        stroke-line-cap: round;
+        stroke-line-join: round;
+        commands: root.icon;
+    }
+
+    touch := TouchArea {
+        enabled: root.enabled;
+        clicked => {
+            root.clicked();
+        }
+    }
+}
+
+// A modal question with a way out and a button that confirms.
+export component ConfirmDialog inherits Rectangle {
+    in property <string> title;
+    in property <string> message;
+    // An optional second paragraph.
+    in property <string> note;
+    in property <string> confirm-text;
+    callback accepted();
+    callback dismissed();
+
+    background: #000000A0;
+
+    TouchArea {
+        clicked => {
+            root.dismissed();
+        }
+    }
+
+    Rectangle {
+        width: min(root.width - 48px, 380px);
+        height: content.preferred-height;
+        border-radius: 20px;
+        border-width: 1px;
+        border-color: Theme.outline;
+        background: Theme.raised;
+
+        TouchArea { }
+
+        content := VerticalLayout {
+            padding-left: 24px;
+            padding-right: 24px;
+            padding-top: 20px;
+            padding-bottom: 12px;
+            spacing: 12px;
+
+            Text {
+                horizontal-alignment: Prefs.rtl ? right : left;
+                wrap: word-wrap;
+                text: root.title;
+                color: Theme.text;
+                font-size: 19px * Theme.text-scale;
+                font-weight: 600;
+            }
+
+            Text {
+                horizontal-alignment: Prefs.rtl ? right : left;
+                wrap: word-wrap;
+                text: root.message;
+                color: Theme.text;
+                font-size: 15px * Theme.text-scale;
+            }
+
+            if root.note != "": Text {
+                horizontal-alignment: Prefs.rtl ? right : left;
+                wrap: word-wrap;
+                text: root.note;
+                color: Theme.text-secondary;
+                font-size: 13px * Theme.text-scale;
+            }
+
+            // The confirming button ends the line: on the right, or on the left in right-to-left
+            // languages.
+            HorizontalLayout {
+                alignment: Prefs.rtl ? start : end;
+                spacing: 8px;
+
+                if Prefs.rtl: TextButton {
+                    text: root.confirm-text;
+                    clicked => {
+                        root.accepted();
+                    }
+                }
+
+                TextButton {
+                    text: @tr("Cancel");
+                    clicked => {
+                        root.dismissed();
+                    }
+                }
+
+                if !Prefs.rtl: TextButton {
+                    text: root.confirm-text;
+                    clicked => {
+                        root.accepted();
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,40 @@
+// Icons drawn as vector paths on a 24x24 grid.
+
+component Icon inherits Path {
+    in property <color> color;
+    in property <bool> filled: false;
+    width: 24px;
+    height: 24px;
+    viewbox-width: 24;
+    viewbox-height: 24;
+    stroke: root.filled ? transparent : root.color;
+    stroke-width: 2px;
+    stroke-line-cap: round;
+    stroke-line-join: round;
+    fill: root.filled ? root.color : transparent;
+}
+
+// A ruler: travelled distance.
+export component RulerIcon inherits Icon {
+    commands: "M 2 8 H 22 V 16 H 2 Z M 6 8 V 12 M 10 8 V 11 M 14 8 V 12 M 18 8 V 11";
+}
+
+// A target: GPS accuracy.
+export component TargetIcon inherits Icon {
+    commands: "M 6 12 A 6 6 0 1 0 18 12 A 6 6 0 1 0 6 12 Z M 12 1 V 5 M 12 19 V 23 M 1 12 H 5 M 19 12 H 23";
+}
+
+// A navigation arrow: current street.
+export component ArrowIcon inherits Icon {
+    filled: true;
+    commands: "M 12 2 L 19 21 L 12 17 L 5 21 Z";
+}
+
+// Outlines for buttons, on the same 24x24 grid.
+export global Glyphs {
+    out property <string> download: "M 12 4 V 15 M 7 11 L 12 16 L 17 11 M 5 20 H 19";
+    out property <string> trash: "M 5 7 H 19 M 10 7 V 4 H 14 V 7 M 7 7 L 8 20 H 16 L 17 7 M 10 11 V 16 M 14 11 V 16";
+    out property <string> check: "M 5 12.5 L 10 17.5 L 19 7.5";
+    out property <string> forward: "M 9 5 L 16 12 L 9 19";
+    out property <string> backward: "M 15 5 L 8 12 L 15 19";
+}

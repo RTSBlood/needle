@@ -1,0 +1,240 @@
+// Data exchanged between Rust and the user interface.
+
+export enum Unit { kmh, mph, ms, knots, meters, kilometers, feet, miles }
+
+export enum Status { permission-missing, precise-required, provider-disabled, searching, fix }
+
+// How much of a downloadable area is on the device.
+export enum AreaState { absent, partial, complete, outdated }
+
+// One area of the offline data: a continent, a country, a region or a district.
+export struct AreaRow {
+    id: string,
+    name: string,
+    // The areas it belongs to; given with search results.
+    location: string,
+    state: AreaState,
+    // Megabytes in total, and megabytes still to download.
+    size: float,
+    missing: float,
+    // The user downloaded this very area, so it can be deleted.
+    installed: bool,
+    // It contains smaller areas to browse.
+    has-children: bool,
+}
+
+// What the offline data screens are busy with.
+export enum DataActivity { idle, list, download, stopping }
+
+// What the confirmation dialog asks.
+export enum DataConfirm { none, download, update, remove, remove-all, limits-off }
+
+// Why the last operation failed.
+export enum DataProblem { none, offline, connection-lost, unavailable, secure, damaged, no-space, storage, list-invalid, list-too-new }
+
+// Everything the main screen shows. Written by Rust.
+export global Dash {
+    in property <Status> status: Status.searching;
+    // The location permission can only be granted from the system settings.
+    in property <bool> permission-via-settings: false;
+    in property <string> speed-text: "—";
+    in property <Unit> speed-unit: Unit.kmh;
+    // Needle position: 0 at zero, 1 at the dial maximum.
+    in property <float> needle: 0;
+    in property <int> dial-max: 220;
+    in property <int> major-step: 20;
+    in property <bool> minor-ticks: true;
+    in property <bool> show-max: true;
+    in property <string> max-text: "0";
+    in property <bool> show-secondary: true;
+    in property <string> secondary-text: "—";
+    in property <Unit> secondary-unit: Unit.ms;
+    in property <bool> has-distance: false;
+    in property <string> distance-text: "—";
+    in property <Unit> distance-unit: Unit.meters;
+    in property <string> accuracy-text: "—";
+    in property <Unit> accuracy-unit: Unit.meters;
+    in property <bool> show-street: true;
+    in property <string> street: "—";
+    in property <bool> show-limit: false;
+    in property <string> limit-text: "130";
+    // Position of the limit on the dial, like `needle`; negative when it is off the dial.
+    in property <float> limit-needle: -1;
+    // The speed is over the limit: the main screen turns red.
+    in property <bool> over-limit: false;
+
+    callback reset-max();
+    callback reset-distance();
+    callback request-permission();
+}
+
+// Translated texts for values that Rust passes as enumerations.
+export global Labels {
+    public pure function unit(value: Unit) -> string {
+        value == Unit.kmh ? @tr("km/h")
+            : value == Unit.mph ? @tr("mph")
+            : value == Unit.ms ? @tr("m/s")
+            : value == Unit.knots ? @tr("kn")
+            : value == Unit.meters ? @tr("m")
+            : value == Unit.kilometers ? @tr("km")
+            : value == Unit.feet ? @tr("ft")
+            : @tr("mi")
+    }
+
+    // A size given in megabytes.
+    public pure function size(megabytes: float) -> string {
+        megabytes >= 1000 ? @tr("{} GB", round(megabytes / 100) / 10)
+            : megabytes >= 10 ? @tr("{} MB", round(megabytes))
+            : megabytes >= 1 ? @tr("{} MB", round(megabytes * 10) / 10)
+            : @tr("{} kB", megabytes > 0 ? max(1, round(megabytes * 1000)) : 0)
+    }
+
+    // The second line of an area: its size and how much of it is on the device.
+    public pure function area-detail(area: AreaRow) -> string {
+        area.state == AreaState.complete ? @tr("On this device · {}", size(area.size))
+            : area.state == AreaState.outdated ? @tr("Update available · {}", size(area.missing))
+            : area.state == AreaState.partial ? @tr("{} · {} still to download", size(area.size), size(area.missing))
+            : size(area.size)
+    }
+
+    public pure function problem(value: DataProblem) -> string {
+        value == DataProblem.offline ? @tr("No Internet connection.")
+            : value == DataProblem.connection-lost ? @tr("The connection was lost. Try again: the download resumes where it stopped.")
+            : value == DataProblem.unavailable ? @tr("The data is not available on the server right now.")
+            : value == DataProblem.secure ? @tr("The secure connection could not be established.")
+            : value == DataProblem.damaged ? @tr("A file arrived damaged and was discarded. Try again.")
+            : value == DataProblem.no-space ? @tr("Not enough free space on this device.")
+            : value == DataProblem.storage ? @tr("The data could not be written to this device.")
+            : value == DataProblem.list-invalid ? @tr("The list of areas is not usable.")
+            : value == DataProblem.list-too-new ? @tr("This data needs a newer version of the app.")
+            : ""
+    }
+
+    public pure function status-hint(value: Status) -> string {
+        value == Status.permission-missing ? @tr("Location permission needed")
+            : value == Status.precise-required ? @tr("Precise location is required")
+            : value == Status.provider-disabled ? @tr("Location is turned off")
+            : value == Status.searching ? @tr("Searching for GPS…")
+            : ""
+    }
+}
+
+// Settings that are either on or off.
+export enum Toggle {
+    show-street,
+    show-max,
+    enhance,
+    record-distance,
+    oled,
+    minor-ticks,
+    keep-screen-on,
+    hud,
+    show-limit,
+    alert-visual,
+    alert-sound,
+    alert-vibration,
+    offline-streets,
+}
+
+// Settings chosen from a list; the value is the position in the list.
+export enum Choice {
+    first-speed,
+    second-speed,
+    distance,
+    accuracy,
+    theme,
+    accent,
+    dial-max,
+    limit-source,
+    language,
+}
+
+// The user's settings, mirrored for the settings screen. Written by Rust.
+export global Prefs {
+    in property <bool> show-street: true;
+    in property <bool> show-max: true;
+    in property <bool> enhance: true;
+    in property <bool> record-distance: false;
+    in property <bool> oled: false;
+    in property <bool> minor-ticks: true;
+    in property <bool> keep-screen-on: true;
+    in property <bool> hud: false;
+    in property <bool> show-limit: false;
+    in property <bool> alert-visual: true;
+    in property <bool> alert-sound: false;
+    in property <bool> alert-vibration: false;
+    in property <bool> offline-streets: false;
+
+    // Positions in the lists shown by the settings screen.
+    in property <int> first-speed: 0;
+    // The position after the last unit means "none".
+    in property <int> second-speed: 2;
+    in property <int> distance: 0;
+    in property <int> accuracy: 0;
+    in property <int> theme: 1;
+    in property <int> accent: 0;
+    in property <int> dial-max: 2;
+    in property <[string]> dial-max-options: ["120", "180", "220", "260", "300"];
+    in property <int> limit-source: 0;
+    // 0 follows the device; the other positions index `language-names`.
+    in property <int> language: 0;
+    // Native language names. The first entry is empty: it stands for "System default".
+    in property <[string]> language-names: [""];
+
+    in property <int> speed-limit: 130;
+    // The current language is written from right to left.
+    in property <bool> rtl: false;
+    in property <string> version;
+
+    callback set-toggle(Toggle, bool);
+    callback set-choice(Choice, int);
+    callback set-speed-limit(int);
+    callback open-repository();
+}
+
+// The offline data screens. Written by Rust.
+export global Data {
+    // This build can download; the offline variant cannot.
+    in property <bool> can-download: false;
+    // The speed-limit module is on.
+    in property <bool> limits: false;
+    // Date of the list of areas; empty while there is none.
+    in property <string> dataset;
+    // The open area and those above it; `depth` is 0 at the top of the list.
+    in property <string> trail;
+    in property <int> depth: 0;
+    // The areas to show: the content of the open area, or the search results.
+    in property <[AreaRow]> rows;
+    in property <bool> searching: false;
+    // The areas the user downloaded.
+    in property <[AreaRow]> installed;
+    // Megabytes used on the device.
+    in property <float> used: 0;
+    // Megabytes an update would download; negative when everything is current.
+    in property <float> update-size: -1;
+
+    in property <DataActivity> activity: DataActivity.idle;
+    // Megabytes received and expected by the running download.
+    in property <float> done: 0;
+    in property <float> total: 0;
+    in property <DataProblem> problem: DataProblem.none;
+
+    // The question waiting for an answer, with the area and the megabytes it is about.
+    in property <DataConfirm> confirm: DataConfirm.none;
+    in property <string> confirm-name;
+    in property <float> confirm-size: 0;
+
+    callback refresh();
+    callback open(string);
+    callback up();
+    callback search(string);
+    callback download(string);
+    callback remove(string);
+    callback remove-all();
+    callback update();
+    callback set-limits(bool);
+    callback accept();
+    callback dismiss();
+    callback cancel();
+    callback clear-problem();
+}

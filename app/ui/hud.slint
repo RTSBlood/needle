@@ -1,0 +1,51 @@
+// The head-up display: the speed alone on black, flipped left to right so that it reads the
+// right way round in its reflection on the windscreen.
+
+import { Theme } from "theme.slint";
+import { Dash, Labels } from "model.slint";
+
+export component HudScreen inherits Rectangle {
+    callback open-settings();
+
+    // As large as three digits allow.
+    property <length> digits: min(root.height * 0.55, root.width * 0.46);
+
+    background: #000000;
+    accessible-role: button;
+    accessible-label: @tr("Settings");
+    accessible-description: Dash.speed-text + " " + Labels.unit(Dash.speed-unit);
+    accessible-action-default => {
+        root.open-settings();
+    }
+
+    Rectangle {
+        transform-scale-x: -100%;
+
+        VerticalLayout {
+            alignment: center;
+
+            Text {
+                horizontal-alignment: center;
+                text: Dash.speed-text;
+                // Red over the limit, like the main screen.
+                color: Dash.over-limit ? Theme.needle : #FFFFFF;
+                font-size: root.digits;
+                font-weight: 700;
+            }
+
+            Text {
+                horizontal-alignment: center;
+                text: Labels.unit(Dash.speed-unit);
+                color: #B4B9C8;
+                font-size: root.digits * 0.2;
+            }
+        }
+    }
+
+    // A tap anywhere leads to the settings, where the mode is turned off.
+    TouchArea {
+        clicked => {
+            root.open-settings();
+        }
+    }
+}

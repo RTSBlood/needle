@@ -1,0 +1,51 @@
+// Explains why the app needs the location permission, before the system asks for it.
+
+import { Theme } from "theme.slint";
+import { Dash, Status } from "model.slint";
+import { TargetIcon } from "icons.slint";
+import { PrimaryButton } from "widgets.slint";
+
+export component PermissionScreen inherits Rectangle {
+    VerticalLayout {
+        alignment: center;
+        padding: 32px;
+        spacing: 20px;
+
+        HorizontalLayout {
+            alignment: center;
+            TargetIcon {
+                width: 72px;
+                height: 72px;
+                color: Theme.text-secondary;
+            }
+        }
+
+        Text {
+            horizontal-alignment: center;
+            wrap: word-wrap;
+            text: @tr("Location access");
+            color: Theme.text;
+            font-size: 26px * Theme.text-scale;
+            font-weight: 600;
+        }
+
+        Text {
+            horizontal-alignment: center;
+            wrap: word-wrap;
+            text: Dash.status == Status.precise-required ? @tr("Needle needs precise location to measure speed.") : @tr("Needle reads your GPS position to show your speed. It stays on this device: nothing is stored or sent.");
+            color: Theme.text-secondary;
+            font-size: 17px * Theme.text-scale;
+        }
+
+        HorizontalLayout {
+            alignment: center;
+            padding-top: 12px;
+            PrimaryButton {
+                text: Dash.permission-via-settings ? @tr("Open app settings") : @tr("Allow location access");
+                clicked => {
+                    Dash.request-permission();
+                }
+            }
+        }
+    }
+}

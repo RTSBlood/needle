@@ -1,0 +1,294 @@
+// The main screen: dial, maximum speed, second speed, distance, accuracy and street name.
+
+import { Theme } from "theme.slint";
+import { Dash, Labels, Prefs, Status } from "model.slint";
+import { Dial } from "dial.slint";
+import { ArrowIcon, RulerIcon, TargetIcon } from "icons.slint";
+
+// Reports a press held for a moment.
+component LongPress inherits TouchArea {
+    callback long-pressed();
+    property <bool> armed: true;
+
+    changed pressed => {
+        if (!self.pressed) {
+            self.armed = true;
+        }
+    }
+
+    Timer {
+        interval: 600ms;
+        running: root.pressed && root.armed;
+        triggered => {
+            root.armed = false;
+            root.long-pressed();
+        }
+    }
+}
+
+// The three-dot button that opens the settings.
+component MenuButton inherits Rectangle {
+    callback clicked();
+    width: 48px;
+    height: 48px;
+    border-radius: 24px;
+    background: touch.pressed ? Theme.surface : transparent;
+    accessible-role: button;
+    accessible-label: @tr("Settings");
+    accessible-action-default => {
+        root.clicked();
+    }
+
+    VerticalLayout {
+        alignment: center;
+        spacing: 4px;
+        for _ in 3: HorizontalLayout {
+            alignment: center;
+            Rectangle {
+                width: 4.5px;
+                height: 4.5px;
+                border-radius: 2.25px;
+                background: Theme.text;
+            }
+        }
+    }
+
+    touch := TouchArea {
+        clicked => {
+            root.clicked();
+        }
+    }
+}
+
+// An icon followed by a value and its unit.
+component Tile inherits Rectangle {
+    in property <string> value;
+    in property <string> unit;
+    in property <string> label;
+    min-height: 48px;
+    horizontal-stretch: 1;
+    accessible-role: text;
+    accessible-label: root.label;
+    accessible-value: root.value + " " + root.unit;
+
+    HorizontalLayout {
+        alignment: center;
+        spacing: 8px;
+        VerticalLayout {
+            alignment: center;
+            @children
+        }
+
+        Text {
+            vertical-alignment: center;
+            text: root.value;
+            color: Theme.text;
+            font-size: 22px * Theme.gauge-scale;
+        }
+
+        if root.unit != "": Text {
+            vertical-alignment: center;
+            text: root.unit;
+            color: Theme.text-secondary;
+            font-size: 16px * Theme.gauge-scale;
+        }
+    }
+}
+
+export component Dashboard inherits Rectangle {
+    // Asks the window to show a short confirmation message.
+    callback toast(string);
+    callback open-settings();
+
+    property <bool> landscape: root.width > root.height;
+    property <length> dial-side: root.landscape ? min(root.height - 16px, root.width * 0.52) : min(root.width - 32px, (root.height - 56px) * 0.62);
+    property <length> dial-x: root.landscape ? 16px : (root.width - root.dial-side) / 2;
+    property <length> dial-y: root.landscape ? (root.height - root.dial-side) / 2 : 56px;
+    property <length> panel-x: root.landscape ? root.dial-x + root.dial-side + 16px : 0px;
+    property <length> panel-y: root.landscape ? 56px : root.dial-y + root.dial-side;
+
+    Dial {
+        x: root.dial-x;
+        y: root.dial-y;
+        width: root.dial-side;
+        height: root.dial-side;
+        value: Dash.needle;
+        speed-text: Dash.speed-text;
+        unit-text: Labels.unit(Dash.speed-unit);
+        dial-max: Dash.dial-max;
+        major-step: Dash.major-step;
+        minor-ticks: Dash.minor-ticks;
+        active: Dash.status == Status.fix;
+        limit: Dash.show-limit ? Dash.limit-needle : -1;
+        alert: Dash.over-limit;
+    }
+
+    // Maximum speed of the session, at the lower right of the dial. A long press resets it.
+    if Dash.show-max: Rectangle {
+        x: root.dial-x + root.dial-side - self.width;
+        y: root.dial-y + root.dial-side - self.height;
+        // Taller with larger text, but no wider: the second speed sits right beside it.
+        width: max(72px, root.dial-side * 0.26);
+        height: max(48px, root.dial-side * 0.15) * Theme.gauge-scale;
+        border-radius: self.height / 2;
+        background: Theme.surface;
+        accessible-role: text;
+        accessible-label: @tr("Maximum speed");
+        accessible-value: Dash.max-text + " " + Labels.unit(Dash.speed-unit);
+
+        VerticalLayout {
+            alignment: center;
+            Text {
+                horizontal-alignment: center;
+                text: @tr("Max.");
+                color: Theme.text-secondary;
+                font-size: 12px * Theme.gauge-scale;
+            }
+
+            Text {
+                horizontal-alignment: center;
+                text: Dash.max-text;
+                color: Theme.text;
+                font-size: 18px * Theme.gauge-scale;
+                font-weight: 600;
+            }
+        }
+
+        LongPress {
+            long-pressed => {
+                Dash.reset-max();
+                root.toast(@tr("Maximum speed reset"));
+            }
+        }
+    }
+
+    // The speed limit as a road sign, at the lower left of the dial. Its colours are those of the
+    // sign and do not follow the theme.
+    if Dash.show-limit: Rectangle {
+        x: root.dial-x;
+        y: root.dial-y + root.dial-side - self.height;
+        width: max(56px, root.dial-side * 0.17);
+        height: self.width;
+        border-radius: self.width / 2;
+        border-width: self.width * 0.11;
+        border-color: #D92D20;
+        background: #FFFFFF;
+        accessible-role: text;
+        accessible-label: @tr("Speed limit");
+        accessible-value: Dash.limit-text + " " + Labels.unit(Dash.speed-unit);
+
+        Text {
+            horizontal-alignment: center;
+            vertical-alignment: center;
+            text: Dash.limit-text;
+            color: #1B1E2B;
+            font-size: parent.width * 0.36;
+            font-weight: 700;
+        }
+    }
+
+    // The second speed, in the open part of the dial.
+    if Dash.show-secondary: Text {
+        x: root.dial-x + root.dial-side * 0.27;
+        y: root.dial-y + root.dial-side * 0.925 - self.height / 2;
+        width: root.dial-side * 0.46;
+        horizontal-alignment: center;
+        text: Dash.secondary-text + " " + Labels.unit(Dash.secondary-unit);
+        color: Theme.text-secondary;
+        font-size: max(18px, root.dial-side * 0.066) * Theme.gauge-scale;
+        accessible-role: text;
+        accessible-label: @tr("Second speed");
+    }
+
+    VerticalLayout {
+        x: root.panel-x;
+        y: root.panel-y;
+        width: root.width - root.panel-x;
+        height: root.height - root.panel-y;
+        padding: 16px;
+        spacing: 12px;
+
+        // In landscape the group is centred vertically; in portrait the street sits at the bottom.
+        Rectangle {
+            vertical-stretch: root.landscape ? 1 : 0;
+        }
+
+        // What the app is waiting for while there is no fix.
+        if Dash.status != Status.fix: Text {
+            horizontal-alignment: center;
+            wrap: word-wrap;
+            text: Labels.status-hint(Dash.status);
+            color: Theme.text-secondary;
+            font-size: 18px * Theme.gauge-scale;
+        }
+
+        HorizontalLayout {
+            Tile {
+                label: @tr("Distance");
+                value: Dash.distance-text;
+                unit: Dash.has-distance ? Labels.unit(Dash.distance-unit) : "";
+                RulerIcon {
+                    color: Theme.text-secondary;
+                }
+
+                LongPress {
+                    enabled: Dash.has-distance;
+                    long-pressed => {
+                        Dash.reset-distance();
+                        root.toast(@tr("Distance reset"));
+                    }
+                }
+            }
+
+            Tile {
+                label: @tr("GPS accuracy");
+                value: Dash.accuracy-text;
+                unit: Labels.unit(Dash.accuracy-unit);
+                TargetIcon {
+                    color: Theme.text-secondary;
+                }
+            }
+        }
+
+        Rectangle {
+            vertical-stretch: root.landscape ? 0 : 1;
+        }
+
+        if Dash.show-street: HorizontalLayout {
+            alignment: center;
+            spacing: 10px;
+            min-height: 48px;
+            accessible-role: text;
+            accessible-label: @tr("Street");
+            accessible-value: Dash.street;
+
+            VerticalLayout {
+                alignment: center;
+                ArrowIcon {
+                    color: Theme.text-secondary;
+                }
+            }
+
+            Text {
+                max-width: root.width - root.panel-x - 76px;
+                vertical-alignment: center;
+                overflow: elide;
+                text: Dash.street;
+                color: Theme.text;
+                font-size: 21px * Theme.gauge-scale;
+            }
+        }
+
+        Rectangle {
+            vertical-stretch: root.landscape ? 1 : 0;
+        }
+    }
+
+    MenuButton {
+        x: Prefs.rtl ? 4px : root.width - self.width - 4px;
+        y: 4px;
+        clicked => {
+            root.open-settings();
+        }
+    }
+}

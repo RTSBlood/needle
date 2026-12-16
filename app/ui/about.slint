@@ -1,0 +1,127 @@
+// The "About" screen: version, licence, privacy policy and attributions.
+
+import { AboutSlint, Palette } from "std-widgets.slint";
+import { Theme } from "theme.slint";
+import { Prefs } from "model.slint";
+import { PageHeader, TextButton } from "widgets.slint";
+
+component Heading inherits Text {
+    horizontal-alignment: Prefs.rtl ? right : left;
+    wrap: word-wrap;
+    color: Theme.highlight;
+    font-size: 14px * Theme.text-scale;
+    font-weight: 600;
+}
+
+component Paragraph inherits Text {
+    horizontal-alignment: Prefs.rtl ? right : left;
+    wrap: word-wrap;
+    color: Theme.text;
+    font-size: 16px * Theme.text-scale;
+}
+
+export component AboutPage inherits Rectangle {
+    callback back();
+
+    PageHeader {
+        y: 0;
+        width: root.width;
+        title: @tr("About");
+        back => {
+            root.back();
+        }
+    }
+
+    Flickable {
+        y: 56px;
+        width: root.width;
+        height: root.height - 56px;
+        content-width: self.width;
+        content-height: content.preferred-height;
+
+        content := VerticalLayout {
+            width: parent.width;
+            padding: 24px;
+            spacing: 10px;
+
+            Text {
+                horizontal-alignment: Prefs.rtl ? right : left;
+                text: "Needle";
+                color: Theme.text;
+                font-size: 30px * Theme.text-scale;
+                font-weight: 600;
+            }
+
+            Paragraph {
+                text: @tr("Version {}", Prefs.version);
+                color: Theme.text-secondary;
+            }
+
+            Paragraph {
+                text: @tr("A GPS speedometer that works entirely on your device: no ads, no trackers, no account.");
+            }
+
+            Heading {
+                text: @tr("Privacy");
+            }
+
+            Paragraph {
+                text: @tr("No data ever leaves your phone.");
+            }
+
+            Heading {
+                text: @tr("License");
+            }
+
+            Paragraph {
+                text: @tr("Needle is free software released under the MIT License.");
+            }
+
+            HorizontalLayout {
+                alignment: Prefs.rtl ? end : start;
+                TextButton {
+                    text: @tr("Source code");
+                    clicked => {
+                        Prefs.open-repository();
+                    }
+                }
+            }
+
+            Heading {
+                text: @tr("Street data");
+            }
+
+            Paragraph {
+                text: @tr("Street data © OpenStreetMap contributors, available under the Open Database License (ODbL).");
+            }
+
+            Heading {
+                text: @tr("Third-party software");
+            }
+
+            Paragraph {
+                text: @tr("The interface is built with Slint. The components used and their licenses are listed with the source code.");
+            }
+
+            // The badge is drawn with the colours of the device's own theme, whatever the theme of
+            // the app: it gets a background of that theme to stay readable.
+            Rectangle {
+                border-radius: 16px;
+                background: Palette.background;
+
+                VerticalLayout {
+                    padding: 12px;
+
+                    AboutSlint {
+                        preferred-height: 120px;
+                    }
+                }
+            }
+
+            Paragraph {
+                text: @tr("Developed with the Claude Fable 5.2 model (max effort, ultracode).");
+                color: Theme.text-secondary;
+            }
+        }
+    }
+}
