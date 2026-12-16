@@ -1,0 +1,30 @@
+[package]
+name = "needle-core"
+description = "Platform-independent logic of the Needle speedometer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[features]
+# The HTTPS transport that downloads offline data. Without it, nothing in this crate can open a
+# network connection.
+net = ["dep:rustls", "dep:ureq"]
+
+[dependencies]
+memmap2 = { workspace = true }
+rustls = { workspace = true, optional = true }
+ruzstd = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sha2 = { workspace = true }
+ureq = { workspace = true, optional = true }
+
+[[example]]
+name = "fetch"
+required-features = ["net"]
+
+[lints.rust]
+unsafe_code = "deny"
+missing_docs = "warn"

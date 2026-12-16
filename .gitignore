@@ -1,0 +1,39 @@
+# Rust
+/target/
+**/*.rs.bk
+
+# Android / Gradle
+build/
+.gradle/
+.cxx/
+local.properties
+jniLibs/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Signing material and secrets
+*.keystore
+*.jks
+keystore.properties
+.env
+.env.*
+
+# Generated data and downloaded extracts
+*.osm.pbf
+*.streets
+*.limits
+/data-out/
+/data-work/
+
+# Editors, operating systems, temporary files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.swp
+*~
+*.tmp
+*.log
