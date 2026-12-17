@@ -155,6 +155,11 @@ started by hand from the Actions tab, it downloads the extracts of a configurati
 time, builds the data set against the list published last, creates the releases and replaces
 `index.json`. It never runs on its own.
 
+The list it publishes holds only the areas of the configuration it is given, so it asks for one
+each time. The published data comes from [`areas/world.json`](areas/world.json). Read one extract
+at a time, the whole world takes longer than the six hours a workflow may run: it was built on a
+computer with the same commands, downloading several extracts at once, and the result was uploaded.
+
 A data set name is used once: a second run on the same day needs a name of its own, such as
 `2026-12-01.2`.
 

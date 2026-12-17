@@ -8,8 +8,8 @@ on:
   workflow_dispatch:
     inputs:
       areas:
-        description: Configuration of the areas to publish
-        default: tools/examples/areas.json
+        description: Configuration of the areas to publish; it replaces the whole published list (tools/areas/world.json for the world)
+        required: true
       dataset:
         description: Name of this version of the data (today's date when empty)
         required: false
