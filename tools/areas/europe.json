@@ -4314,7 +4314,7 @@
         "zh": "烏克蘭"
       },
       "kind": "country",
-      "source": "https://download.openstreetmap.fr/extracts/europe/ukraine.osm.pbf"
+      "source": "https://download.geofabrik.de/europe/ukraine/ukraine-latest.osm.pbf"
     },
     {
       "id": "europe/united-kingdom",
