@@ -186,6 +186,7 @@ pub struct Manifest {
     pub blocks: Vec<BlockEntry>,
     /// Every area, parents before or after their children.
     pub areas: Vec<AreaEntry>,
+    parents: Vec<Option<usize>>,
     children: Vec<Vec<usize>>,
     roots: Vec<usize>,
 }
@@ -236,6 +237,7 @@ impl Manifest {
                 return Err(ManifestError::Invalid("block index"));
             }
         }
+        let mut parents = vec![None; content.areas.len()];
         let mut children = vec![Vec::new(); content.areas.len()];
         let mut roots = Vec::new();
         for (position, area) in content.areas.iter().enumerate() {
@@ -245,6 +247,7 @@ impl Manifest {
                     let parent = positions
                         .get(parent.as_str())
                         .ok_or(ManifestError::Invalid("unknown parent area"))?;
+                    parents[position] = Some(*parent);
                     children[*parent].push(position);
                 }
             }
@@ -266,6 +269,7 @@ impl Manifest {
             releases: content.releases,
             blocks: content.blocks,
             areas: content.areas,
+            parents,
             children,
             roots,
         })
@@ -284,6 +288,26 @@ impl Manifest {
     /// The areas directly inside an area.
     pub fn children(&self, area: usize) -> &[usize] {
         self.children.get(area).map_or(&[], Vec::as_slice)
+    }
+
+    /// The areas that contain an area, from the nearest to the outermost.
+    pub fn ancestors(&self, area: usize) -> impl Iterator<Item = usize> + '_ {
+        let parent = |area: usize| self.parents.get(area).copied().flatten();
+        // The areas were checked for loops when the manifest was read: the way up ends.
+        std::iter::successors(parent(area), move |above| parent(*above))
+    }
+
+    /// An area and every area inside it.
+    pub fn subtree(&self, area: usize) -> Vec<usize> {
+        let mut areas = Vec::new();
+        let mut pending = vec![area];
+        while let Some(area) = pending.pop() {
+            if area < self.areas.len() {
+                areas.push(area);
+                pending.extend(self.children(area));
+            }
+        }
+        areas
     }
 
     /// The blocks of an area: its own and those of all its sub-areas, sorted, each once.

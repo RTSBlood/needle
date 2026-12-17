@@ -85,7 +85,7 @@ component AreaLine inherits Row {
         }
     }
 
-    // Already on the device through other areas.
+    // On the device only because other areas need all its blocks: there is nothing to delete.
     if !root.area.installed && root.area.state == AreaState.complete: Glyph {
         width: 44px;
         icon: Glyphs.check;

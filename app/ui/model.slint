@@ -17,7 +17,7 @@ export struct AreaRow {
     // Megabytes in total, and megabytes still to download.
     size: float,
     missing: float,
-    // The user downloaded this very area, so it can be deleted.
+    // Downloaded on its own, within a larger area or part by part: it can be deleted.
     installed: bool,
     // It contains smaller areas to browse.
     has-children: bool,
@@ -206,7 +206,7 @@ export global Data {
     // The areas to show: the content of the open area, or the search results.
     in property <[AreaRow]> rows;
     in property <bool> searching: false;
-    // The areas the user downloaded.
+    // The areas on the device; an area inside a larger one of them is not repeated.
     in property <[AreaRow]> installed;
     // Megabytes used on the device.
     in property <float> used: 0;

@@ -159,6 +159,56 @@ fn areas_are_listed_downloaded_shared_and_deleted() {
     assert_eq!(data.get_problem(), DataProblem::None);
     assert_eq!(data.get_installed().row_count(), 1);
 
+    // A larger area brings the smaller ones: the county downloaded before is part of it now.
+    let mine = |data: &Data<'_>| -> Vec<String> {
+        let rows = data.get_installed();
+        rows.iter().map(|row| row.name.into()).collect()
+    };
+    data.invoke_download("demo".into());
+    data.invoke_accept();
+    wait(&data);
+    assert_eq!(files(&blocks).len(), 3);
+    assert_eq!(mine(&data), ["Demoland"]);
+    let countries: Vec<_> = data.get_rows().iter().collect();
+    assert_eq!(countries.len(), 2);
+    assert!(countries.iter().all(|row| row.installed));
+    data.invoke_open("demo/coast".into());
+    assert!(data.get_rows().iter().all(|row| row.installed));
+    data.invoke_up();
+
+    // One of its countries is deleted on its own: only the block nothing else needs goes, and
+    // the other country stays on the device, listed in place of the whole.
+    data.invoke_remove("demo/hills".into());
+    assert_eq!(data.get_confirm(), DataConfirm::Remove);
+    assert_eq!(data.get_confirm_name(), "Hillmark");
+    assert!(data.get_confirm_size() > 0.0 && data.get_confirm_size() < data.get_used());
+    data.invoke_accept();
+    assert_eq!(data.get_problem(), DataProblem::None);
+    assert_eq!(files(&blocks).len(), 2);
+    assert_eq!(mine(&data), ["Coastland"]);
+    let countries: Vec<_> = data.get_rows().iter().collect();
+    assert_eq!(
+        (countries[0].name.as_str(), countries[0].installed),
+        ("Coastland", true)
+    );
+    assert_eq!(countries[0].state, AreaState::Complete);
+    assert_eq!(
+        (countries[1].name.as_str(), countries[1].installed),
+        ("Hillmark", false)
+    );
+    assert_eq!(countries[1].state, AreaState::Partial);
+    // What is not on the device cannot be deleted.
+    data.invoke_remove("demo/hills".into());
+    assert_eq!(data.get_confirm(), DataConfirm::None);
+
+    // The same one level down. The county that stays needs every block of the one that goes:
+    // nothing is freed, and it is listed in place of its country.
+    data.invoke_remove("demo/coast/harbour".into());
+    assert_eq!(data.get_confirm_size(), 0.0);
+    data.invoke_accept();
+    assert_eq!(files(&blocks).len(), 2);
+    assert_eq!(mine(&data), ["Quarry County"]);
+
     data.invoke_remove_all();
     assert_eq!(data.get_confirm(), DataConfirm::RemoveAll);
     data.invoke_accept();

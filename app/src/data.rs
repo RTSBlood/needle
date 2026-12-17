@@ -15,7 +15,8 @@ use std::time::{Duration, Instant};
 use needle_core::packages::{
     AreaStatus, DataError, InstallPlan, Installed, Job, Manifest, ManifestError, NetError,
     Progress, Store, Transport, UpdatePlan, area_bytes, area_status, fetch_manifest, install,
-    install_plan, missing_bytes, removal_plan, remove, remove_limits, update, update_plan,
+    install_plan, missing_bytes, removable, removal_plan, remove, remove_limits, update,
+    update_plan, within_installed,
 };
 use slint::{ComponentHandle, ModelRc, SharedString, VecModel, Weak};
 
@@ -314,10 +315,11 @@ impl DataManager {
         self.sync();
     }
 
-    /// Asks whether to delete a downloaded area.
+    /// Asks whether to delete an area that is on the device, downloaded on its own or as part
+    /// of a larger one.
     pub fn ask_remove(&self, id: &str) {
         let mut state = self.state.borrow_mut();
-        if state.installed.areas.contains_key(id) {
+        if state.can_remove(id) {
             state.question = Some(Question::Remove(id.to_owned()));
         }
         drop(state);
@@ -391,12 +393,14 @@ impl DataManager {
             Some(Question::Update(plan)) => self.start(DataActivity::Download, move |worker| {
                 worker.transfer(|job| update(job, &plan, &dataset))
             }),
-            Some(Question::Remove(id)) => self.change_files(|store| remove(store, &id)),
-            Some(Question::RemoveAll) => self.change_files(|store| {
+            Some(Question::Remove(id)) => {
+                self.change_files(|store, manifest| remove(store, manifest, &id))
+            }
+            Some(Question::RemoveAll) => self.change_files(|store, _| {
                 store.delete_all()?;
                 Ok(Installed::default())
             }),
-            Some(Question::LimitsOff) => match self.change_files(remove_limits) {
+            Some(Question::LimitsOff) => match self.change_files(|store, _| remove_limits(store)) {
                 Accepted::FilesChanged => Accepted::LimitsOff,
                 failed => failed,
             },
@@ -512,16 +516,18 @@ impl DataManager {
         Accepted::Started
     }
 
-    /// Deletes files right away and records the result.
+    /// Deletes files right away and records the result. The action is given the list of areas,
+    /// when there is one.
     fn change_files(
         &self,
-        action: impl FnOnce(&Store) -> Result<Installed, DataError>,
+        action: impl FnOnce(&Store, Option<&Manifest>) -> Result<Installed, DataError>,
     ) -> Accepted {
         let mut state = self.state.borrow_mut();
         let (Some(store), None) = (&self.store, &state.running) else {
             return Accepted::Nothing;
         };
-        let accepted = match action(store) {
+        let outcome = action(store, state.manifest.as_ref());
+        let accepted = match outcome {
             Ok(installed) => {
                 state.installed = installed;
                 Accepted::FilesChanged
@@ -607,7 +613,7 @@ impl DataManager {
             Some(Question::Remove(id)) => {
                 let stored = state.installed.areas.get(id);
                 let name = stored.map_or("", |area| area.name.as_str());
-                let freed = removal_plan(&state.installed, id).freed_bytes;
+                let freed = removal_plan(manifest, &state.installed, id).freed_bytes;
                 (DataConfirm::Remove, state.area_name(id, name), freed)
             }
             Some(Question::RemoveAll) => (
@@ -649,20 +655,24 @@ impl State {
         rows
     }
 
-    /// The areas the user downloaded, including those that left the list of areas.
+    /// The areas on the device, including those that left the list of areas. An area inside a
+    /// larger one of them is not repeated.
     fn installed_rows(&self) -> Vec<AreaRow> {
         let manifest = self.manifest.as_ref();
         let areas = self.installed.areas.iter();
         let mut rows: Vec<AreaRow> = areas
-            .map(|(id, stored)| {
+            .filter_map(|(id, stored)| {
                 let listed =
                     manifest.and_then(|manifest| Some((manifest, manifest.area_index(id)?)));
                 match listed {
-                    Some((manifest, area)) => AreaRow {
+                    Some((manifest, area)) if within_installed(manifest, &self.installed, area) => {
+                        None
+                    }
+                    Some((manifest, area)) => Some(AreaRow {
                         has_children: false,
                         ..self.row(manifest, area, true)
-                    },
-                    None => AreaRow {
+                    }),
+                    None => Some(AreaRow {
                         id: id.into(),
                         name: stored.name.as_str().into(),
                         location: SharedString::default(),
@@ -671,7 +681,7 @@ impl State {
                         missing: 0.0,
                         installed: true,
                         has_children: false,
-                    },
+                    }),
                 }
             })
             .collect();
@@ -700,7 +710,7 @@ impl State {
             state,
             size: megabytes(area_bytes(manifest, area, limits)),
             missing: megabytes(missing_bytes(manifest, &self.installed, area, limits)),
-            installed: self.installed.areas.contains_key(&entry.id),
+            installed: removable(manifest, &self.installed, area),
             has_children: !manifest.children(area).is_empty(),
         }
     }
@@ -712,6 +722,19 @@ impl State {
             .map(|area| manifest.display_name(*area, &self.language))
             .collect();
         names.join(if self.rtl { " ‹ " } else { " › " }).into()
+    }
+
+    /// Whether an area can be deleted. The list of areas tells; an area that left it can be
+    /// deleted when it was downloaded on its own.
+    fn can_remove(&self, id: &str) -> bool {
+        let listed = self
+            .manifest
+            .as_ref()
+            .and_then(|manifest| Some((manifest, manifest.area_index(id)?)));
+        match listed {
+            Some((manifest, area)) => removable(manifest, &self.installed, area),
+            None => self.installed.areas.contains_key(id),
+        }
     }
 
     /// The name of an area in the user's language, or `fallback` when the list lacks it.
@@ -726,18 +749,7 @@ impl State {
 
 /// The areas that contain `area`, outermost first.
 fn ancestors(manifest: &Manifest, area: usize) -> Vec<usize> {
-    let mut chain = Vec::new();
-    let mut current = area;
-    // The list was checked for loops when it was read; the bound is a second safety.
-    while let Some(parent) = manifest.areas[current]
-        .parent
-        .as_deref()
-        .and_then(|id| manifest.area_index(id))
-        .filter(|_| chain.len() < manifest.areas.len())
-    {
-        chain.push(parent);
-        current = parent;
-    }
+    let mut chain: Vec<usize> = manifest.ancestors(area).collect();
     chain.reverse();
     chain
 }

@@ -27,6 +27,7 @@ pub use manifest::{
 };
 pub use plan::{
     AreaStatus, Download, InstallPlan, Installed, InstalledArea, RemovalPlan, UpdatePlan,
-    area_bytes, area_status, install_plan, limits_plan, missing_bytes, removal_plan, update_plan,
+    area_bytes, area_status, install_plan, limits_plan, missing_bytes, removable, removal_plan,
+    update_plan, within_installed,
 };
 pub use store::Store;

@@ -3,6 +3,10 @@
 //! Areas overlap: a district's blocks are also blocks of its region and of its country. A block
 //! already on the device is therefore never downloaded twice, and a block is only deleted when
 //! no installed area lists it any more.
+//!
+//! Areas also nest: installing a country brings its regions, and each of them can be removed on
+//! its own afterwards. The country then stops being installed as a whole: its other regions are
+//! recorded in its place, so they stay on the device and can be removed one by one in turn.
 
 use std::collections::{BTreeMap, BTreeSet};
 
@@ -21,7 +25,8 @@ pub struct Installed {
     pub files: BTreeMap<String, FileEntry>,
 }
 
-/// One area the user installed.
+/// One installed area: the user installed it, or it is what is left of a larger area the user
+/// installed and then removed a part of.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct InstalledArea {
     /// Display name at the time of installation.
@@ -62,9 +67,11 @@ pub struct InstallPlan {
     pub reused_bytes: u64,
 }
 
-/// What removing an area deletes.
+/// What removing an area takes.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct RemovalPlan {
+    /// The installed areas once it is removed.
+    pub areas: BTreeMap<String, InstalledArea>,
     /// Files no other installed area needs.
     pub delete_files: Vec<String>,
     /// Blocks kept because another installed area still lists them.
@@ -177,24 +184,170 @@ pub fn install_plan(
     plan
 }
 
-/// Plans the removal of an installed area: a block listed by another installed area stays.
-pub fn removal_plan(installed: &Installed, area_id: &str) -> RemovalPlan {
-    let still_needed: BTreeSet<&String> = installed
-        .areas
+/// Ids of all the blocks of an area.
+fn block_ids(manifest: &Manifest, area: usize) -> Vec<String> {
+    let blocks = manifest.area_blocks(area);
+    let ids = blocks
         .iter()
-        .filter(|(id, _)| id.as_str() != area_id)
-        .flat_map(|(_, area)| &area.blocks)
-        .collect();
-    let mut plan = RemovalPlan {
+        .map(|block| manifest.blocks[*block].id.clone());
+    ids.collect()
+}
+
+/// What is left of the installed areas that contain an area once it is taken out of them.
+#[derive(Default)]
+struct Remainder<'a> {
+    /// Ids of the installed areas that contain it: they stop being installed as a whole.
+    divided: Vec<&'a str>,
+    /// The areas beside it, and beside each area on the way up to the outermost of those: they
+    /// stay installed. Each comes with the data set of the installed area it was part of.
+    beside: Vec<(usize, &'a str)>,
+}
+
+/// Takes an area out of the installed areas that contain it. `None` when one of them cannot be
+/// divided: it, or an area on the way down, has blocks of its own, which none of the areas
+/// below could keep on the device.
+fn remainder<'a>(
+    manifest: &Manifest,
+    installed: &'a Installed,
+    area: usize,
+) -> Option<Remainder<'a>> {
+    let mut remainder = Remainder::default();
+    // The areas beside the way up that no installed area was found above so far.
+    let mut beside = Vec::new();
+    let mut only_groups = true;
+    let mut below = area;
+    for above in manifest.ancestors(area) {
+        let entry = &manifest.areas[above];
+        only_groups &= entry.blocks.is_empty();
+        let children = manifest.children(above).iter().copied();
+        beside.extend(children.filter(|child| *child != below));
+        if let Some((id, record)) = installed.areas.get_key_value(&entry.id) {
+            if !only_groups {
+                return None;
+            }
+            remainder.divided.push(id);
+            let dataset = record.dataset.as_str();
+            let kept = beside.drain(..).map(|child| (child, dataset));
+            remainder.beside.extend(kept);
+        }
+        below = above;
+    }
+    Some(remainder)
+}
+
+/// Whether an area is installed, itself or as the sum of the areas it groups.
+fn installed_whole(manifest: &Manifest, installed: &Installed, area: usize) -> bool {
+    let mut pending = vec![area];
+    while let Some(area) = pending.pop() {
+        let Some(entry) = manifest.areas.get(area) else {
+            return false;
+        };
+        if installed.areas.contains_key(&entry.id) {
+            continue;
+        }
+        let children = manifest.children(area);
+        if children.is_empty() || !entry.blocks.is_empty() {
+            return false;
+        }
+        pending.extend(children);
+    }
+    true
+}
+
+/// Whether the user can remove an area: it is installed, it is part of a larger installed area
+/// that can be divided, or it only groups areas that are all installed. An area that is on the
+/// device merely because its neighbours need all its blocks is not: nothing would be deleted.
+pub fn removable(manifest: &Manifest, installed: &Installed, area: usize) -> bool {
+    remainder(manifest, installed, area).is_some_and(|remainder| {
+        !remainder.divided.is_empty() || installed_whole(manifest, installed, area)
+    })
+}
+
+/// A removal that removes nothing.
+fn unchanged(installed: &Installed) -> RemovalPlan {
+    RemovalPlan {
+        areas: installed.areas.clone(),
         delete_files: Vec::new(),
         kept_blocks: Vec::new(),
         freed_bytes: 0,
-    };
-    for block in installed
-        .areas
-        .get(area_id)
-        .map_or(&[][..], |area| &area.blocks)
-    {
+    }
+}
+
+/// Whether a larger installed area contains an area: it is then not listed on its own.
+pub fn within_installed(manifest: &Manifest, installed: &Installed, area: usize) -> bool {
+    let mut above = manifest.ancestors(area);
+    above.any(|above| installed.areas.contains_key(&manifest.areas[above].id))
+}
+
+/// Plans the removal of an area: a block listed by another installed area stays.
+///
+/// The area goes with every installed area inside it. An installed area that contains it is
+/// replaced by the areas beside it, which stay on the device. Without a list of areas, or for
+/// an area that left it, nothing tells what contains what: the area goes alone.
+pub fn removal_plan(
+    manifest: Option<&Manifest>,
+    installed: &Installed,
+    area_id: &str,
+) -> RemovalPlan {
+    let mut areas = installed.areas.clone();
+    // The blocks that go unless an area that stays lists them.
+    let mut given_up: BTreeSet<&String> = BTreeSet::new();
+    let listed = manifest.and_then(|manifest| Some((manifest, manifest.area_index(area_id)?)));
+    match listed {
+        None => {
+            areas.remove(area_id);
+            given_up.extend(
+                installed
+                    .areas
+                    .get(area_id)
+                    .into_iter()
+                    .flat_map(|area| &area.blocks),
+            );
+        }
+        Some((manifest, area)) => {
+            // An area held by one that cannot be divided stays on the device: nothing changes.
+            let Some(remainder) = remainder(manifest, installed, area) else {
+                return unchanged(installed);
+            };
+            let inside = manifest.subtree(area);
+            for id in inside.iter().map(|inside| &manifest.areas[*inside].id) {
+                areas.remove(id);
+                given_up.extend(
+                    installed
+                        .areas
+                        .get(id)
+                        .into_iter()
+                        .flat_map(|area| &area.blocks),
+                );
+            }
+            // Of an area that is divided, only the blocks known to be those of the area that
+            // goes are given up: an older list may have named the others differently.
+            let own: BTreeSet<String> = block_ids(manifest, area).into_iter().collect();
+            for id in remainder.divided {
+                areas.remove(id);
+                let blocks = installed
+                    .areas
+                    .get(id)
+                    .into_iter()
+                    .flat_map(|area| &area.blocks);
+                given_up.extend(blocks.filter(|block| own.contains(*block)));
+            }
+            for (beside, dataset) in remainder.beside {
+                let entry = &manifest.areas[beside];
+                areas
+                    .entry(entry.id.clone())
+                    .or_insert_with(|| InstalledArea {
+                        name: entry.name.clone(),
+                        dataset: dataset.to_owned(),
+                        blocks: block_ids(manifest, beside),
+                    });
+            }
+        }
+    }
+
+    let mut plan = unchanged(installed);
+    let still_needed: BTreeSet<&String> = areas.values().flat_map(|area| &area.blocks).collect();
+    for block in given_up {
         if still_needed.contains(block) {
             plan.kept_blocks.push(block.clone());
             continue;
@@ -207,6 +360,7 @@ pub fn removal_plan(installed: &Installed, area_id: &str) -> RemovalPlan {
             }
         }
     }
+    plan.areas = areas;
     plan
 }
 

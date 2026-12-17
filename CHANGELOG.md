@@ -6,6 +6,13 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+### Changed
+
+- Offline data: an area that came with a larger one can be deleted on its own. The larger area
+  is then replaced, in the list of what is on the device, by its other parts, which stay
+  there. An area downloaded piece by piece can be deleted in one go, and an area downloaded
+  both on its own and as part of a larger one is listed once.
+
 ## [0.1.0] - 2026-12-16
 
 ### Added

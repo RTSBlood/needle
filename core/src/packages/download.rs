@@ -189,15 +189,21 @@ pub fn install(
     Ok(installed)
 }
 
-/// Removes an installed area; blocks still listed by another installed area are kept.
-pub fn remove(store: &Store, area_id: &str) -> Result<Installed, DataError> {
+/// Removes an area, installed itself or as part of a larger one; blocks still listed by another
+/// installed area are kept. `manifest` is the list of areas, when there is one: it tells which
+/// areas contain which.
+pub fn remove(
+    store: &Store,
+    manifest: Option<&Manifest>,
+    area_id: &str,
+) -> Result<Installed, DataError> {
     let mut installed = store.load_installed();
-    let plan = removal_plan(&installed, area_id);
+    let plan = removal_plan(manifest, &installed, area_id);
     store.delete_files(&plan.delete_files)?;
     for file_name in &plan.delete_files {
         installed.files.remove(file_name);
     }
-    installed.areas.remove(area_id);
+    installed.areas = plan.areas;
     store.save_installed(&installed)?;
     Ok(installed)
 }
