@@ -3098,7 +3098,20 @@
       "parent": "europe",
       "name": "Isle of Man",
       "kind": "country",
-      "source": "https://download.geofabrik.de/europe/isle-of-man/isle-of-man-latest.osm.pbf"
+      "source": "https://download.geofabrik.de/europe/isle-of-man/isle-of-man-latest.osm.pbf",
+      "names": {
+        "ar": "جزيرة مان",
+        "es": "Isla de Man",
+        "fr": "Île de Man",
+        "hi": "आइल ऑफ़ मैन",
+        "it": "isola di Man",
+        "ja": "マン島",
+        "nl": "Man",
+        "pt": "Ilha de Man",
+        "ru": "Остров Мэн",
+        "tr": "Man Adası",
+        "zh": "马恩岛"
+      }
     },
     {
       "id": "europe/italy",
@@ -5150,7 +5163,21 @@
       "parent": "africa",
       "name": "Canary Islands",
       "kind": "country",
-      "source": "https://download.geofabrik.de/africa/canary-islands/canary-islands-latest.osm.pbf"
+      "source": "https://download.geofabrik.de/africa/canary-islands/canary-islands-latest.osm.pbf",
+      "names": {
+        "ar": "جزر الكناري",
+        "de": "Kanarische Inseln",
+        "es": "Canarias",
+        "fr": "îles Canaries",
+        "hi": "कैनरी द्वीपसमूह",
+        "it": "Isole Canarie",
+        "ja": "カナリア諸島",
+        "nl": "Canarische Eilanden",
+        "pt": "Canárias",
+        "ru": "Канарские острова",
+        "tr": "Kanarya Adaları",
+        "zh": "加那利群岛"
+      }
     },
     {
       "id": "africa/cape-verde",
@@ -5219,7 +5246,20 @@
       "parent": "africa",
       "name": "Comores",
       "kind": "country",
-      "source": "https://download.geofabrik.de/africa/comores/comores-latest.osm.pbf"
+      "source": "https://download.geofabrik.de/africa/comores/comores-latest.osm.pbf",
+      "names": {
+        "ar": "جزر القمر",
+        "de": "Komoren",
+        "en": "Comoros",
+        "es": "Comoras",
+        "hi": "कोमोरोस",
+        "it": "Comore",
+        "ja": "コモロ",
+        "nl": "Comoren",
+        "ru": "Коморы",
+        "tr": "Komorlar",
+        "zh": "葛摩"
+      }
     },
     {
       "id": "africa/congo-brazzaville",
@@ -8774,11 +8814,8 @@
       "name": "Sint Maarten",
       "names": {
         "ar": "سينت مارتن",
-        "es": "San Martín",
-        "fr": "Saint-Martin",
         "hi": "सिंट मार्टेन",
         "ja": "シント・マールテン",
-        "pt": "São Martinho",
         "ru": "Синт-Мартен",
         "zh": "荷屬聖馬丁"
       },
