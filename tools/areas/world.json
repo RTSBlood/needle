@@ -2986,6 +2986,22 @@
       "source": "https://download.geofabrik.de/europe/germany/thueringen/thueringen-latest.osm.pbf"
     },
     {
+      "id": "europe/gibraltar",
+      "parent": "europe",
+      "name": "Gibraltar",
+      "names": {
+        "ar": "جبل طارق",
+        "hi": "जिब्राल्टर",
+        "it": "Gibilterra",
+        "ja": "ジブラルタル",
+        "ru": "Гибралтар",
+        "tr": "Cebelitarık",
+        "zh": "直布羅陀"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/europe/gibraltar.osm.pbf"
+    },
+    {
       "id": "europe/greece",
       "parent": "europe",
       "name": "Greece",
@@ -3815,6 +3831,21 @@
       },
       "kind": "country",
       "source": "https://download.geofabrik.de/europe/romania/romania-latest.osm.pbf"
+    },
+    {
+      "id": "europe/san-marino",
+      "parent": "europe",
+      "name": "San Marino",
+      "names": {
+        "ar": "سان مارينو",
+        "fr": "Saint-Marin",
+        "hi": "सान मारिनो",
+        "ja": "サンマリノ",
+        "ru": "Сан-Марино",
+        "zh": "圣马力诺"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/europe/san_marino.osm.pbf"
     },
     {
       "id": "europe/serbia",
@@ -4958,6 +4989,27 @@
       "source": "https://download.geofabrik.de/europe/united-kingdom/wales/wales-latest.osm.pbf"
     },
     {
+      "id": "europe/vatican-city",
+      "parent": "europe",
+      "name": "Vatican City",
+      "names": {
+        "ar": "الفاتيكان",
+        "de": "Vatikanstadt",
+        "es": "Ciudad del Vaticano",
+        "fr": "Vatican",
+        "hi": "वैटिकन नगर",
+        "it": "Città del Vaticano",
+        "ja": "バチカン",
+        "nl": "Vaticaanstad",
+        "pt": "Vaticano",
+        "ru": "Ватикан",
+        "tr": "Vatikan",
+        "zh": "梵蒂岡城國"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/europe/vatican_city.osm.pbf"
+    },
+    {
       "id": "africa",
       "name": "Africa",
       "names": {
@@ -5327,6 +5379,27 @@
       },
       "kind": "country",
       "source": "https://download.geofabrik.de/africa/gabon/gabon-latest.osm.pbf"
+    },
+    {
+      "id": "africa/gambia",
+      "parent": "africa",
+      "name": "The Gambia",
+      "names": {
+        "ar": "غامبيا",
+        "de": "Gambia",
+        "es": "Gambia",
+        "fr": "Gambie",
+        "hi": "गाम्बिया",
+        "it": "Gambia",
+        "ja": "ガンビア",
+        "nl": "Gambia",
+        "pt": "Gâmbia",
+        "ru": "Гамбия",
+        "tr": "Gambiya",
+        "zh": "岡比亞"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/africa/gambia.osm.pbf"
     },
     {
       "id": "africa/ghana",
@@ -5710,26 +5783,19 @@
       "source": "https://download.geofabrik.de/africa/sao-tome-and-principe/sao-tome-and-principe-latest.osm.pbf"
     },
     {
-      "id": "africa/senegal-and-gambia",
+      "id": "africa/senegal",
       "parent": "africa",
-      "name": "Senegal and Gambia",
+      "name": "Senegal",
       "names": {
         "ar": "السنغال",
-        "de": "Senegal",
-        "en": "Senegal",
-        "es": "Senegal",
         "fr": "Sénégal",
         "hi": "सेनेगल",
-        "it": "Senegal",
         "ja": "セネガル",
-        "nl": "Senegal",
-        "pt": "Senegal",
         "ru": "Сенегал",
-        "tr": "Senegal",
         "zh": "塞内加尔"
       },
       "kind": "country",
-      "source": "https://download.geofabrik.de/africa/senegal-and-gambia/senegal-and-gambia-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/africa/senegal.osm.pbf"
     },
     {
       "id": "africa/seychelles",
@@ -5932,6 +5998,27 @@
       "source": "https://download.geofabrik.de/africa/uganda/uganda-latest.osm.pbf"
     },
     {
+      "id": "africa/western-sahara",
+      "parent": "africa",
+      "name": "Western Sahara",
+      "names": {
+        "ar": "الصحراء الغربية",
+        "de": "Westsahara",
+        "es": "Sahara Occidental",
+        "fr": "Sahara occidental",
+        "hi": "पश्चिमी सहारा",
+        "it": "Sahara Occidentale",
+        "ja": "西サハラ",
+        "nl": "Westelijke Sahara",
+        "pt": "Sara Ocidental",
+        "ru": "Западная Сахара",
+        "tr": "Batı Sahra",
+        "zh": "西撒哈拉"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/africa/western_sahara.osm.pbf"
+    },
+    {
       "id": "africa/zambia",
       "parent": "africa",
       "name": "Zambia",
@@ -5966,6 +6053,25 @@
       },
       "kind": "country",
       "source": "https://download.geofabrik.de/africa/zimbabwe/zimbabwe-latest.osm.pbf"
+    },
+    {
+      "id": "antarctica",
+      "name": "Antarctica",
+      "names": {
+        "ar": "القارة القطبية الجنوبية",
+        "de": "Antarktika",
+        "es": "Antártida",
+        "fr": "Antarctique",
+        "hi": "अंटार्कटिका",
+        "it": "Antartide",
+        "ja": "南極大陸",
+        "pt": "Antártida",
+        "ru": "Антарктида",
+        "tr": "Antarktika",
+        "zh": "南極洲"
+      },
+      "kind": "continent",
+      "source": "https://download.geofabrik.de/antarctica/antarctica-latest.osm.pbf"
     },
     {
       "id": "asia",
@@ -6042,6 +6148,26 @@
       "source": "https://download.geofabrik.de/asia/azerbaijan/azerbaijan-latest.osm.pbf"
     },
     {
+      "id": "asia/bahrain",
+      "parent": "asia",
+      "name": "Bahrain",
+      "names": {
+        "ar": "البحرين",
+        "es": "Baréin",
+        "fr": "Bahreïn",
+        "hi": "बहरीन",
+        "it": "Bahrein",
+        "ja": "バーレーン",
+        "nl": "Bahrein",
+        "pt": "Bahrein",
+        "ru": "Бахрейн",
+        "tr": "Bahreyn",
+        "zh": "巴林"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/asia/bahrain.osm.pbf"
+    },
+    {
       "id": "asia/bangladesh",
       "parent": "asia",
       "name": "Bangladesh",
@@ -6075,6 +6201,42 @@
       },
       "kind": "country",
       "source": "https://download.geofabrik.de/asia/bhutan/bhutan-latest.osm.pbf"
+    },
+    {
+      "id": "asia/british-indian-ocean-territory",
+      "parent": "asia",
+      "name": "British Indian Ocean Territory",
+      "names": {
+        "ar": "إقليم المحيط الهندي البريطاني",
+        "de": "Britisches Territorium im Indischen Ozean",
+        "es": "Territorio Británico del Océano Índico",
+        "fr": "Territoire britannique de l’océan Indien",
+        "hi": "ब्रिटिश हिंद महासागर क्षेत्र",
+        "it": "Territorio Britannico dell'Oceano Indiano",
+        "ja": "イギリス領インド洋地域",
+        "nl": "Brits Indische Oceaanterritorium",
+        "pt": "Território Britânico do Oceano Índico",
+        "ru": "Британская территория в Индийском океане",
+        "tr": "Britanya Hint Okyanusu Toprakları",
+        "zh": "英屬印度洋領地"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/asia/british_indian_ocean_territory.osm.pbf"
+    },
+    {
+      "id": "asia/brunei",
+      "parent": "asia",
+      "name": "Brunei",
+      "names": {
+        "ar": "بروناي",
+        "es": "Brunéi",
+        "hi": "ब्रुनेई",
+        "ja": "ブルネイ",
+        "ru": "Бруней",
+        "zh": "汶莱"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/asia/brunei.osm.pbf"
     },
     {
       "id": "asia/cambodia",
@@ -6636,28 +6798,6 @@
       "source": "https://download.geofabrik.de/asia/east-timor/east-timor-latest.osm.pbf"
     },
     {
-      "id": "asia/gcc-states",
-      "parent": "asia",
-      "name": "GCC States",
-      "names": {
-        "ar": "قطر",
-        "de": "Katar",
-        "en": "Qatar",
-        "es": "Catar",
-        "fr": "Qatar",
-        "hi": "क़तर",
-        "it": "Qatar",
-        "ja": "カタール",
-        "nl": "Qatar",
-        "pt": "Catar",
-        "ru": "Катар",
-        "tr": "Katar",
-        "zh": "卡塔尔"
-      },
-      "kind": "country",
-      "source": "https://download.geofabrik.de/asia/gcc-states/gcc-states-latest.osm.pbf"
-    },
-    {
       "id": "asia/india",
       "parent": "asia",
       "name": "India",
@@ -6849,26 +6989,22 @@
       "source": "https://download.geofabrik.de/asia/iraq/iraq-latest.osm.pbf"
     },
     {
-      "id": "asia/israel-and-palestine",
+      "id": "asia/israel",
       "parent": "asia",
-      "name": "Israel and Palestine",
+      "name": "Israel",
       "names": {
-        "ar": "دولة فلسطين",
-        "de": "Palästina",
-        "en": "Palestine",
-        "es": "Palestina",
-        "fr": "État de Palestine",
-        "hi": "फ़िलिस्तीन",
-        "it": "Stato di Palestina",
-        "ja": "パレスチナ国",
-        "nl": "Palestina",
-        "pt": "Estado da Palestina",
-        "ru": "Государство Палестина",
-        "tr": "Filistin",
-        "zh": "巴勒斯坦"
+        "ar": "إسرائيل",
+        "fr": "Israël",
+        "hi": "इज़राइल",
+        "it": "Israele",
+        "ja": "イスラエル",
+        "nl": "Israël",
+        "ru": "Израиль",
+        "tr": "İsrail",
+        "zh": "以色列"
       },
       "kind": "country",
-      "source": "https://download.geofabrik.de/asia/israel-and-palestine/israel-and-palestine-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/asia/israel.osm.pbf"
     },
     {
       "id": "asia/japan",
@@ -6997,6 +7133,23 @@
       "source": "https://download.geofabrik.de/asia/kazakhstan/kazakhstan-latest.osm.pbf"
     },
     {
+      "id": "asia/kuwait",
+      "parent": "asia",
+      "name": "Kuwait",
+      "names": {
+        "ar": "الكويت",
+        "fr": "Koweït",
+        "hi": "कुवैत",
+        "ja": "クウェート",
+        "nl": "Koeweit",
+        "ru": "Кувейт",
+        "tr": "Kuveyt",
+        "zh": "科威特"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/asia/kuwait.osm.pbf"
+    },
+    {
       "id": "asia/kyrgyzstan",
       "parent": "asia",
       "name": "Kyrgyzstan",
@@ -7053,17 +7206,14 @@
       "source": "https://download.geofabrik.de/asia/lebanon/lebanon-latest.osm.pbf"
     },
     {
-      "id": "asia/malaysia-singapore-brunei",
+      "id": "asia/malaysia",
       "parent": "asia",
-      "name": "Malaysia, Singapore, and Brunei",
+      "name": "Malaysia",
       "names": {
         "ar": "ماليزيا",
-        "de": "Malaysia",
-        "en": "Malaysia",
         "es": "Malasia",
         "fr": "Malaisie",
         "hi": "मलेशिया",
-        "it": "Malaysia",
         "ja": "マレーシア",
         "nl": "Maleisië",
         "pt": "Malásia",
@@ -7072,7 +7222,7 @@
         "zh": "馬來西亞"
       },
       "kind": "country",
-      "source": "https://download.geofabrik.de/asia/malaysia-singapore-brunei/malaysia-singapore-brunei-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/asia/malaysia.osm.pbf"
     },
     {
       "id": "asia/maldives",
@@ -7172,6 +7322,23 @@
       "source": "https://download.geofabrik.de/asia/north-korea/north-korea-latest.osm.pbf"
     },
     {
+      "id": "asia/oman",
+      "parent": "asia",
+      "name": "Oman",
+      "names": {
+        "ar": "سلطنة عمان",
+        "es": "Omán",
+        "hi": "ओमान",
+        "ja": "オマーン",
+        "pt": "Omã",
+        "ru": "Оман",
+        "tr": "Umman",
+        "zh": "阿曼"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/asia/oman.osm.pbf"
+    },
+    {
       "id": "asia/pakistan",
       "parent": "asia",
       "name": "Pakistan",
@@ -7186,6 +7353,27 @@
       },
       "kind": "country",
       "source": "https://download.geofabrik.de/asia/pakistan/pakistan-latest.osm.pbf"
+    },
+    {
+      "id": "asia/palestine",
+      "parent": "asia",
+      "name": "Palestine",
+      "names": {
+        "ar": "دولة فلسطين",
+        "de": "Palästina",
+        "es": "Palestina",
+        "fr": "État de Palestine",
+        "hi": "फ़िलिस्तीन",
+        "it": "Stato di Palestina",
+        "ja": "パレスチナ国",
+        "nl": "Palestina",
+        "pt": "Estado da Palestina",
+        "ru": "Государство Палестина",
+        "tr": "Filistin",
+        "zh": "巴勒斯坦"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/asia/palestine.osm.pbf"
     },
     {
       "id": "asia/philippines",
@@ -7206,6 +7394,64 @@
       },
       "kind": "country",
       "source": "https://download.geofabrik.de/asia/philippines/philippines-latest.osm.pbf"
+    },
+    {
+      "id": "asia/qatar",
+      "parent": "asia",
+      "name": "Qatar",
+      "names": {
+        "ar": "قطر",
+        "de": "Katar",
+        "es": "Catar",
+        "hi": "क़तर",
+        "ja": "カタール",
+        "pt": "Catar",
+        "ru": "Катар",
+        "tr": "Katar",
+        "zh": "卡塔尔"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/asia/qatar.osm.pbf"
+    },
+    {
+      "id": "asia/saudi-arabia",
+      "parent": "asia",
+      "name": "Saudi Arabia",
+      "names": {
+        "ar": "السعودية",
+        "de": "Saudi-Arabien",
+        "es": "Arabia Saudí",
+        "fr": "Arabie saoudite",
+        "hi": "सऊदी अरब",
+        "it": "Arabia Saudita",
+        "ja": "サウジアラビア",
+        "nl": "Saoedi-Arabië",
+        "pt": "Arábia Saudita",
+        "ru": "Саудовская Аравия",
+        "tr": "Suudi Arabistan",
+        "zh": "沙特阿拉伯"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/asia/saudi_arabia.osm.pbf"
+    },
+    {
+      "id": "asia/singapore",
+      "parent": "asia",
+      "name": "Singapore",
+      "names": {
+        "ar": "سنغافورة",
+        "de": "Singapur",
+        "es": "Singapur",
+        "fr": "Singapour",
+        "hi": "सिंगापुर",
+        "ja": "シンガポール",
+        "pt": "Singapura",
+        "ru": "Сингапур",
+        "tr": "Singapur",
+        "zh": "新加坡"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/asia/singapore.osm.pbf"
     },
     {
       "id": "asia/south-korea",
@@ -7339,6 +7585,27 @@
       "source": "https://download.geofabrik.de/asia/turkmenistan/turkmenistan-latest.osm.pbf"
     },
     {
+      "id": "asia/united-arab-emirates",
+      "parent": "asia",
+      "name": "United Arab Emirates",
+      "names": {
+        "ar": "الإمارات العربية المتحدة",
+        "de": "Vereinigte Arabische Emirate",
+        "es": "Emiratos Árabes Unidos",
+        "fr": "Émirats arabes unis",
+        "hi": "संयुक्त अरब अमीरात",
+        "it": "Emirati Arabi Uniti",
+        "ja": "アラブ首長国連邦",
+        "nl": "Verenigde Arabische Emiraten",
+        "pt": "Emirados Árabes Unidos",
+        "ru": "Объединённые Арабские Эмираты",
+        "tr": "Birleşik Arap Emirlikleri",
+        "zh": "阿拉伯联合酋长国"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/asia/united_arab_emirates.osm.pbf"
+    },
+    {
       "id": "asia/uzbekistan",
       "parent": "asia",
       "name": "Uzbekistan",
@@ -7416,6 +7683,27 @@
       "name": "American Oceania",
       "kind": "country",
       "source": "https://download.geofabrik.de/australia-oceania/american-oceania/american-oceania-latest.osm.pbf"
+    },
+    {
+      "id": "australia-oceania/american-samoa",
+      "parent": "australia-oceania",
+      "name": "American Samoa",
+      "names": {
+        "ar": "ساموا الأمريكية",
+        "de": "Amerikanisch-Samoa",
+        "es": "Samoa Americana",
+        "fr": "Samoa américaines",
+        "hi": "अमेरिकी समोआ",
+        "it": "Samoa Americane",
+        "ja": "アメリカ領サモア",
+        "nl": "Amerikaans-Samoa",
+        "pt": "Samoa Americana",
+        "ru": "Американское Самоа",
+        "tr": "Amerikan Samoası",
+        "zh": "美屬薩摩亞"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/oceania/american_samoa.osm.pbf"
     },
     {
       "id": "australia-oceania/australia",
@@ -7633,6 +7921,41 @@
       "source": "https://download.geofabrik.de/australia-oceania/fiji/fiji-latest.osm.pbf"
     },
     {
+      "id": "australia-oceania/france-taaf",
+      "parent": "australia-oceania",
+      "name": "French Southern and Antarctic Lands",
+      "names": {
+        "ar": "أراض فرنسية جنوبية وأنتارتيكية",
+        "de": "Französische Süd- und Antarktisgebiete",
+        "es": "Tierras Australes y Antárticas Francesas",
+        "fr": "Terres australes et antarctiques françaises",
+        "hi": "दक्षिण फ्रांसीसी और अंटार्कटिक लैंड",
+        "it": "Terre Australi e Antartiche Francesi",
+        "ja": "フランス領南方・南極地域",
+        "nl": "Franse Zuidelijke Gebieden",
+        "pt": "Terras Austrais e Antárticas Francesas",
+        "ru": "Французские Южные и Антарктические территории",
+        "tr": "Fransız Güney ve Antarktika Toprakları",
+        "zh": "法属南部和南极领地"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/oceania/france_taaf.osm.pbf"
+    },
+    {
+      "id": "australia-oceania/guam",
+      "parent": "australia-oceania",
+      "name": "Guam",
+      "names": {
+        "ar": "غوام",
+        "hi": "गुआम",
+        "ja": "グアム",
+        "ru": "Гуам",
+        "zh": "關島"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/oceania/guam.osm.pbf"
+    },
+    {
       "id": "australia-oceania/kiribati",
       "parent": "australia-oceania",
       "name": "Kiribati",
@@ -7762,6 +8085,27 @@
       },
       "kind": "country",
       "source": "https://download.geofabrik.de/australia-oceania/niue/niue-latest.osm.pbf"
+    },
+    {
+      "id": "australia-oceania/northern-mariana-islands",
+      "parent": "australia-oceania",
+      "name": "Northern Mariana Islands",
+      "names": {
+        "ar": "جزر ماريانا الشمالية",
+        "de": "Nördliche Marianen",
+        "es": "Islas Marianas del Norte",
+        "fr": "îles Mariannes du Nord",
+        "hi": "उत्तरी मारियाना द्वीप",
+        "it": "Isole Marianne Settentrionali",
+        "ja": "北マリアナ諸島",
+        "nl": "Noordelijke Marianen",
+        "pt": "Marianas Setentrionais",
+        "ru": "Северные Марианские Острова",
+        "tr": "Kuzey Mariana Adaları",
+        "zh": "北马里亚纳群岛"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/oceania/northern_mariana_islands.osm.pbf"
     },
     {
       "id": "australia-oceania/palau",
@@ -7962,6 +8306,57 @@
       "kind": "continent"
     },
     {
+      "id": "central-america/anguilla",
+      "parent": "central-america",
+      "name": "Anguilla",
+      "names": {
+        "ar": "أنغويلا",
+        "es": "Anguila",
+        "hi": "अंगुइला",
+        "ja": "アンギラ",
+        "pt": "Anguila",
+        "ru": "Ангилья",
+        "zh": "安圭拉"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/central-america/anguilla.osm.pbf"
+    },
+    {
+      "id": "central-america/antigua-and-barbuda",
+      "parent": "central-america",
+      "name": "Antigua and Barbuda",
+      "names": {
+        "ar": "أنتيغوا وباربودا",
+        "de": "Antigua und Barbuda",
+        "es": "Antigua y Barbuda",
+        "fr": "Antigua-et-Barbuda",
+        "hi": "अण्टीगुआ और बारबूडा",
+        "it": "Antigua e Barbuda",
+        "ja": "アンティグア・バーブーダ",
+        "nl": "Antigua en Barbuda",
+        "pt": "Antígua e Barbuda",
+        "ru": "Антигуа и Барбуда",
+        "tr": "Antigua ve Barbuda",
+        "zh": "安提瓜和巴布达"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/central-america/antigua_and_barbuda.osm.pbf"
+    },
+    {
+      "id": "central-america/aruba",
+      "parent": "central-america",
+      "name": "Aruba",
+      "names": {
+        "ar": "أروبا",
+        "hi": "अरूबा",
+        "ja": "アルバ",
+        "ru": "Аруба",
+        "zh": "阿魯巴"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/central-america/aruba.osm.pbf"
+    },
+    {
       "id": "central-america/bahamas",
       "parent": "central-america",
       "name": "Bahamas",
@@ -7979,6 +8374,21 @@
       "source": "https://download.geofabrik.de/central-america/bahamas/bahamas-latest.osm.pbf"
     },
     {
+      "id": "central-america/barbados",
+      "parent": "central-america",
+      "name": "Barbados",
+      "names": {
+        "ar": "باربادوس",
+        "fr": "Barbade",
+        "hi": "बारबाडोस",
+        "ja": "バルバドス",
+        "ru": "Барбадос",
+        "zh": "巴巴多斯"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/central-america/barbados.osm.pbf"
+    },
+    {
       "id": "central-america/belize",
       "parent": "central-america",
       "name": "Belize",
@@ -7992,6 +8402,47 @@
       },
       "kind": "country",
       "source": "https://download.geofabrik.de/central-america/belize/belize-latest.osm.pbf"
+    },
+    {
+      "id": "central-america/british-virgin-islands",
+      "parent": "central-america",
+      "name": "British Virgin Islands",
+      "names": {
+        "ar": "جزر عذراء بريطانية",
+        "de": "Britische Jungferninseln",
+        "es": "Islas Vírgenes Británicas",
+        "fr": "îles Vierges britanniques",
+        "hi": "ब्रिटिश वर्जिन द्वीपसमूह",
+        "it": "Isole Vergini Britanniche",
+        "ja": "イギリス領ヴァージン諸島",
+        "nl": "Britse Maagdeneilanden",
+        "pt": "Ilhas Virgens Britânicas",
+        "ru": "Британские Виргинские Острова",
+        "tr": "Britanya Virjin Adaları",
+        "zh": "英屬維爾京群島"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/central-america/british_virgin_islands.osm.pbf"
+    },
+    {
+      "id": "central-america/cayman-islands",
+      "parent": "central-america",
+      "name": "Cayman Islands",
+      "names": {
+        "ar": "جزر كايمان",
+        "es": "Islas Caimán",
+        "fr": "îles Caïmans",
+        "hi": "केमन द्वीपसमूह",
+        "it": "Isole Cayman",
+        "ja": "ケイマン諸島",
+        "nl": "Kaaimaneilanden",
+        "pt": "Ilhas Cayman",
+        "ru": "Каймановы Острова",
+        "tr": "Cayman Adaları",
+        "zh": "開曼群島"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/central-america/cayman_islands.osm.pbf"
     },
     {
       "id": "central-america/costa-rica",
@@ -8025,6 +8476,59 @@
       "source": "https://download.geofabrik.de/central-america/cuba/cuba-latest.osm.pbf"
     },
     {
+      "id": "central-america/curacao",
+      "parent": "central-america",
+      "name": "Curaçao",
+      "names": {
+        "ar": "كوراساو",
+        "es": "Curazao",
+        "hi": "कुराकाओ",
+        "ja": "キュラソー",
+        "pt": "Curaçau",
+        "ru": "Кюрасао",
+        "zh": "库拉索"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/central-america/curacao.osm.pbf"
+    },
+    {
+      "id": "central-america/dominica",
+      "parent": "central-america",
+      "name": "Dominica",
+      "names": {
+        "ar": "دومينيكا",
+        "fr": "Dominique",
+        "hi": "डोमिनिका",
+        "ja": "ドミニカ国",
+        "ru": "Доминика",
+        "tr": "Dominika",
+        "zh": "多米尼克"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/central-america/dominica.osm.pbf"
+    },
+    {
+      "id": "central-america/dominican-republic",
+      "parent": "central-america",
+      "name": "Dominican Republic",
+      "names": {
+        "ar": "جمهورية الدومينيكان",
+        "de": "Dominikanische Republik",
+        "es": "República Dominicana",
+        "fr": "République dominicaine",
+        "hi": "डोमिनिकन गणराज्य",
+        "it": "Repubblica Dominicana",
+        "ja": "ドミニカ共和国",
+        "nl": "Dominicaanse Republiek",
+        "pt": "República Dominicana",
+        "ru": "Доминиканская Республика",
+        "tr": "Dominik Cumhuriyeti",
+        "zh": "多明尼加"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/central-america/dominican_republic.osm.pbf"
+    },
+    {
       "id": "central-america/el-salvador",
       "parent": "central-america",
       "name": "El Salvador",
@@ -8038,6 +8542,23 @@
       },
       "kind": "country",
       "source": "https://download.geofabrik.de/central-america/el-salvador/el-salvador-latest.osm.pbf"
+    },
+    {
+      "id": "central-america/grenada",
+      "parent": "central-america",
+      "name": "Grenada",
+      "names": {
+        "ar": "غرنادة",
+        "es": "Granada",
+        "fr": "Grenade",
+        "hi": "ग्रेनाडा",
+        "ja": "グレナダ",
+        "pt": "Granada",
+        "ru": "Гренада",
+        "zh": "格瑞那達"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/central-america/grenada.osm.pbf"
     },
     {
       "id": "central-america/guatemala",
@@ -8054,26 +8575,21 @@
       "source": "https://download.geofabrik.de/central-america/guatemala/guatemala-latest.osm.pbf"
     },
     {
-      "id": "central-america/haiti-and-domrep",
+      "id": "central-america/haiti",
       "parent": "central-america",
-      "name": "Haiti and Dominican Republic",
+      "name": "Haiti",
       "names": {
         "ar": "هايتي",
-        "de": "Haiti",
-        "en": "Haiti",
         "es": "Haití",
         "fr": "Haïti",
         "hi": "हैती",
-        "it": "Haiti",
         "ja": "ハイチ",
         "nl": "Haïti",
-        "pt": "Haiti",
         "ru": "Гаити",
-        "tr": "Haiti",
         "zh": "海地"
       },
       "kind": "country",
-      "source": "https://download.geofabrik.de/central-america/haiti-and-domrep/haiti-and-domrep-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/central-america/haiti.osm.pbf"
     },
     {
       "id": "central-america/honduras",
@@ -8108,6 +8624,21 @@
       "source": "https://download.geofabrik.de/central-america/jamaica/jamaica-latest.osm.pbf"
     },
     {
+      "id": "central-america/montserrat",
+      "parent": "central-america",
+      "name": "Montserrat",
+      "names": {
+        "ar": "مونتسيرات",
+        "hi": "मॉण्टसेराट",
+        "ja": "モントセラト",
+        "pt": "Monserrate",
+        "ru": "Монтсеррат",
+        "zh": "蒙塞拉特島"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/central-america/montserrat.osm.pbf"
+    },
+    {
       "id": "central-america/nicaragua",
       "parent": "central-america",
       "name": "Nicaragua",
@@ -8138,6 +8669,163 @@
       },
       "kind": "country",
       "source": "https://download.geofabrik.de/central-america/panama/panama-latest.osm.pbf"
+    },
+    {
+      "id": "central-america/saint-barthelemy",
+      "parent": "central-america",
+      "name": "Saint Barthélemy",
+      "names": {
+        "ar": "سان بارتيلمي",
+        "de": "Saint-Barthélemy",
+        "es": "San Bartolomé",
+        "fr": "Saint-Barthélemy",
+        "hi": "सेंट बार्थेलेमी",
+        "it": "Saint-Barthélemy",
+        "ja": "サン・バルテルミー島",
+        "nl": "Saint-Barthélemy",
+        "pt": "São Bartolomeu",
+        "ru": "Сен-Бартелеми",
+        "zh": "聖巴泰勒米"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/central-america/saint_barthelemy.osm.pbf"
+    },
+    {
+      "id": "central-america/saint-kitts-and-nevis",
+      "parent": "central-america",
+      "name": "Saint Kitts and Nevis",
+      "names": {
+        "ar": "سانت كيتس ونيفيس",
+        "de": "St. Kitts und Nevis",
+        "es": "San Cristóbal y Nieves",
+        "fr": "Saint-Christophe-et-Niévès",
+        "hi": "सन्त किट्स और नेविस",
+        "it": "Saint Kitts e Nevis",
+        "ja": "セントクリストファー・ネイビス",
+        "nl": "Saint Kitts en Nevis",
+        "pt": "São Cristóvão e Neves",
+        "ru": "Сент-Китс и Невис",
+        "tr": "Saint Kitts ve Nevis",
+        "zh": "聖克里斯多福及尼維斯"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/central-america/saint_kitts_and_nevis.osm.pbf"
+    },
+    {
+      "id": "central-america/saint-lucia",
+      "parent": "central-america",
+      "name": "Saint Lucia",
+      "names": {
+        "ar": "سانت لوسيا",
+        "de": "St. Lucia",
+        "es": "Santa Lucía",
+        "fr": "Sainte-Lucie",
+        "hi": "सेंट लूसिया",
+        "ja": "セントルシア",
+        "pt": "Santa Lúcia",
+        "ru": "Сент-Люсия",
+        "zh": "圣卢西亚"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/central-america/saint_lucia.osm.pbf"
+    },
+    {
+      "id": "central-america/saint-martin",
+      "parent": "central-america",
+      "name": "Saint-Martin",
+      "names": {
+        "ar": "تجمع سان مارتين",
+        "es": "San Martín",
+        "hi": "सेंट मार्टिन की सामूहिकता",
+        "ja": "サン・マルタン",
+        "nl": "Sint-Maarten",
+        "pt": "São Martinho",
+        "ru": "Сен-Мартен",
+        "tr": "Saint Martin",
+        "zh": "法屬聖馬丁"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/central-america/saint_martin.osm.pbf"
+    },
+    {
+      "id": "central-america/saint-vincent-and-the-grenadines",
+      "parent": "central-america",
+      "name": "Saint Vincent and the Grenadines",
+      "names": {
+        "ar": "سانت فينسنت والغرينادين",
+        "de": "St. Vincent und die Grenadinen",
+        "es": "San Vicente y las Granadinas",
+        "fr": "Saint-Vincent-et-les-Grenadines",
+        "hi": "सन्त विन्सेण्ट और ग्रेनाडाइन्स",
+        "it": "Saint Vincent e Grenadine",
+        "ja": "セントビンセント・グレナディーン",
+        "nl": "Saint Vincent en de Grenadines",
+        "pt": "São Vicente e Granadinas",
+        "ru": "Сент-Винсент и Гренадины",
+        "tr": "Saint Vincent ve Grenadinler",
+        "zh": "圣文森特和格林纳丁斯"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/central-america/saint_vincent_and_the_grenadines.osm.pbf"
+    },
+    {
+      "id": "central-america/sint-maarten",
+      "parent": "central-america",
+      "name": "Sint Maarten",
+      "names": {
+        "ar": "سينت مارتن",
+        "es": "San Martín",
+        "fr": "Saint-Martin",
+        "hi": "सिंट मार्टेन",
+        "ja": "シント・マールテン",
+        "pt": "São Martinho",
+        "ru": "Синт-Мартен",
+        "zh": "荷屬聖馬丁"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/central-america/sint_maarten.osm.pbf"
+    },
+    {
+      "id": "central-america/trinidad-and-tobago",
+      "parent": "central-america",
+      "name": "Trinidad and Tobago",
+      "names": {
+        "ar": "ترينيداد وتوباغو",
+        "de": "Trinidad und Tobago",
+        "es": "Trinidad y Tobago",
+        "fr": "Trinité-et-Tobago",
+        "hi": "त्रिनिदाद और टोबैगो",
+        "it": "Trinidad e Tobago",
+        "ja": "トリニダード・トバゴ",
+        "nl": "Trinidad en Tobago",
+        "pt": "Trindade e Tobago",
+        "ru": "Тринидад и Тобаго",
+        "tr": "Trinidad ve Tobago",
+        "zh": "千里達及托巴哥"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/central-america/trinidad_and_tobago.osm.pbf"
+    },
+    {
+      "id": "central-america/turks-and-caicos-islands",
+      "parent": "central-america",
+      "name": "Turks and Caicos Islands",
+      "names": {
+        "ar": "جزر توركس وكيكوس",
+        "de": "Turks- und Caicosinseln",
+        "es": "Islas Turcas y Caicos",
+        "fr": "Îles Turques et Caïques",
+        "hi": "तुर्क और केकोस द्वीपसमूह",
+        "it": "Turks e Caicos",
+        "ja": "タークス・カイコス諸島",
+        "nl": "Turks- en Caicoseilanden",
+        "pt": "Ilhas Turcas e Caicos",
+        "ru": "Тёркс и Кайкос",
+        "tr": "Turks ve Caicos Adaları",
+        "zh": "特克斯和凯科斯群岛"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/central-america/turks_and_caicos_islands.osm.pbf"
     },
     {
       "id": "north-america",
@@ -8503,6 +9191,26 @@
       },
       "kind": "country",
       "source": "https://download.geofabrik.de/north-america/mexico/mexico-latest.osm.pbf"
+    },
+    {
+      "id": "north-america/saint-pierre-et-miquelon",
+      "parent": "north-america",
+      "name": "Saint Pierre and Miquelon",
+      "names": {
+        "ar": "سان بيير وميكلون",
+        "de": "Saint-Pierre und Miquelon",
+        "es": "San Pedro y Miquelón",
+        "fr": "Saint-Pierre-et-Miquelon",
+        "hi": "सन्त पियर और मिकलान",
+        "it": "Saint-Pierre e Miquelon",
+        "ja": "サンピエール島・ミクロン島",
+        "nl": "Saint-Pierre en Miquelon",
+        "pt": "Saint-Pierre e Miquelon",
+        "ru": "Сен-Пьер и Микелон",
+        "zh": "圣皮埃尔和密克隆"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/north-america/saint_pierre_et_miquelon.osm.pbf"
     },
     {
       "id": "north-america/us",
@@ -9362,6 +10070,87 @@
       },
       "kind": "region",
       "source": "https://download.geofabrik.de/north-america/us/wyoming/wyoming-latest.osm.pbf"
+    },
+    {
+      "id": "russia",
+      "name": "Russia",
+      "names": {
+        "ar": "روسيا",
+        "de": "Russland",
+        "es": "Rusia",
+        "fr": "Russie",
+        "hi": "रूस",
+        "ja": "ロシア",
+        "nl": "Rusland",
+        "pt": "Rússia",
+        "ru": "Россия",
+        "tr": "Rusya",
+        "zh": "俄罗斯"
+      },
+      "kind": "continent"
+    },
+    {
+      "id": "russia/central-fed-district",
+      "parent": "russia",
+      "name": "Central Federal District",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/russia/central-fed-district/central-fed-district-latest.osm.pbf"
+    },
+    {
+      "id": "russia/crimean-fed-district",
+      "parent": "russia",
+      "name": "Crimean Federal District",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/russia/crimean-fed-district/crimean-fed-district-latest.osm.pbf"
+    },
+    {
+      "id": "russia/far-eastern-fed-district",
+      "parent": "russia",
+      "name": "Far Eastern Federal District",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/russia/far-eastern-fed-district/far-eastern-fed-district-latest.osm.pbf"
+    },
+    {
+      "id": "russia/north-caucasus-fed-district",
+      "parent": "russia",
+      "name": "North Caucasus Federal District",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/russia/north-caucasus-fed-district/north-caucasus-fed-district-latest.osm.pbf"
+    },
+    {
+      "id": "russia/northwestern-fed-district",
+      "parent": "russia",
+      "name": "Northwestern Federal District",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/russia/northwestern-fed-district/northwestern-fed-district-latest.osm.pbf"
+    },
+    {
+      "id": "russia/siberian-fed-district",
+      "parent": "russia",
+      "name": "Siberian Federal District",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/russia/siberian-fed-district/siberian-fed-district-latest.osm.pbf"
+    },
+    {
+      "id": "russia/south-fed-district",
+      "parent": "russia",
+      "name": "South Federal District",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/russia/south-fed-district/south-fed-district-latest.osm.pbf"
+    },
+    {
+      "id": "russia/ural-fed-district",
+      "parent": "russia",
+      "name": "Ural Federal District",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/russia/ural-fed-district/ural-fed-district-latest.osm.pbf"
+    },
+    {
+      "id": "russia/volga-fed-district",
+      "parent": "russia",
+      "name": "Volga Federal District",
+      "kind": "region",
+      "source": "https://download.geofabrik.de/russia/volga-fed-district/volga-fed-district-latest.osm.pbf"
     },
     {
       "id": "south-america",
