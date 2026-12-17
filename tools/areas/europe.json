@@ -51,7 +51,7 @@
         "zh": "安道尔"
       },
       "kind": "country",
-      "source": "https://download.geofabrik.de/europe/andorra/andorra-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/andorra.osm.pbf"
     },
     {
       "id": "europe/austria",
@@ -70,7 +70,7 @@
         "zh": "奧地利"
       },
       "kind": "country",
-      "source": "https://download.geofabrik.de/europe/austria/austria-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/austria.osm.pbf"
     },
     {
       "id": "europe/belarus",
@@ -110,7 +110,7 @@
         "zh": "比利時"
       },
       "kind": "country",
-      "source": "https://download.geofabrik.de/europe/belgium/belgium-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/belgium.osm.pbf"
     },
     {
       "id": "europe/bosnia-herzegovina",
@@ -233,7 +233,7 @@
         "zh": "南捷克州"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/czech-republic/jihocesky/jihocesky-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/czech_republic/jihocesky.osm.pbf"
     },
     {
       "id": "europe/czech-republic/jihomoravsky",
@@ -254,7 +254,7 @@
         "zh": "南摩拉維亞州"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/czech-republic/jihomoravsky/jihomoravsky-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/czech_republic/jihomoravsky.osm.pbf"
     },
     {
       "id": "europe/czech-republic/karlovarsky",
@@ -275,7 +275,7 @@
         "zh": "卡羅維發利州"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/czech-republic/karlovarsky/karlovarsky-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/czech_republic/karlovarsky.osm.pbf"
     },
     {
       "id": "europe/czech-republic/kralovehradecky",
@@ -296,7 +296,7 @@
         "zh": "赫拉德茨-克拉洛韋州"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/czech-republic/kralovehradecky/kralovehradecky-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/czech_republic/kralovehradecky.osm.pbf"
     },
     {
       "id": "europe/czech-republic/liberecky",
@@ -317,7 +317,7 @@
         "zh": "利贝雷茨州"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/czech-republic/liberecky/liberecky-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/czech_republic/liberecky.osm.pbf"
     },
     {
       "id": "europe/czech-republic/moravskoslezky",
@@ -359,7 +359,7 @@
         "zh": "奥洛莫乌茨州"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/czech-republic/olomoucky/olomoucky-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/czech_republic/olomoucky.osm.pbf"
     },
     {
       "id": "europe/czech-republic/pardubicky",
@@ -380,28 +380,28 @@
         "zh": "帕爾杜比采州"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/czech-republic/pardubicky/pardubicky-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/czech_republic/pardubicky.osm.pbf"
     },
     {
       "id": "europe/czech-republic/plzensky",
       "parent": "europe/czech-republic",
       "name": "Plzeňský kraj",
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/czech-republic/plzensky/plzensky-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/czech_republic/plzensky.osm.pbf"
     },
     {
       "id": "europe/czech-republic/praha",
       "parent": "europe/czech-republic",
       "name": "Praha",
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/czech-republic/praha/praha-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/czech_republic/praha.osm.pbf"
     },
     {
       "id": "europe/czech-republic/stredocesky",
       "parent": "europe/czech-republic",
       "name": "Středočeský kraj (with Praha)",
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/czech-republic/stredocesky/stredocesky-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/czech_republic/stredocesky.osm.pbf"
     },
     {
       "id": "europe/czech-republic/ustecky",
@@ -422,7 +422,7 @@
         "zh": "烏斯季州"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/czech-republic/ustecky/ustecky-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/czech_republic/ustecky.osm.pbf"
     },
     {
       "id": "europe/czech-republic/vysocina",
@@ -443,7 +443,7 @@
         "zh": "维索奇纳州"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/czech-republic/vysocina/vysocina-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/czech_republic/vysocina.osm.pbf"
     },
     {
       "id": "europe/czech-republic/zlinsky",
@@ -464,7 +464,7 @@
         "zh": "兹林州"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/czech-republic/zlinsky/zlinsky-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/czech_republic/zlinsky.osm.pbf"
     },
     {
       "id": "europe/denmark",
@@ -485,7 +485,7 @@
         "zh": "丹麥"
       },
       "kind": "country",
-      "source": "https://download.geofabrik.de/europe/denmark/denmark-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/denmark.osm.pbf"
     },
     {
       "id": "europe/estonia",
@@ -545,7 +545,7 @@
         "zh": "芬蘭"
       },
       "kind": "country",
-      "source": "https://download.geofabrik.de/europe/finland/finland-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/finland.osm.pbf"
     },
     {
       "id": "europe/france",
@@ -583,8 +583,7 @@
         "tr": "Alsas",
         "zh": "阿尔萨斯"
       },
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/alsace/alsace-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/alsace/bas-rhin",
@@ -638,8 +637,7 @@
         "tr": "Akitanya",
         "zh": "阿基坦"
       },
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/aquitaine/aquitaine-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/aquitaine/dordogne",
@@ -740,8 +738,7 @@
         "ru": "Овернь",
         "zh": "奥弗涅"
       },
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/auvergne/auvergne-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/auvergne/allier",
@@ -821,8 +818,7 @@
         "tr": "Aşağı Normandiya",
         "zh": "下诺曼底"
       },
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/basse-normandie/basse-normandie-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/basse-normandie/calvados",
@@ -890,8 +886,7 @@
         "tr": "Burgonya",
         "zh": "勃艮第"
       },
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/bourgogne/bourgogne-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/bourgogne/cote-d-or",
@@ -976,8 +971,7 @@
         "tr": "Bretonya",
         "zh": "布列塔尼大區"
       },
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/bretagne/bretagne-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/bretagne/cotes-d-armor",
@@ -1057,8 +1051,7 @@
         "tr": "Merkez-Val de Loire",
         "zh": "中央-盧瓦爾河谷大區"
       },
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/centre/centre-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/centre/cher",
@@ -1165,8 +1158,7 @@
         "ru": "Шампань — Арденны",
         "zh": "香槟-阿登"
       },
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/champagne-ardenne/champagne-ardenne-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/champagne-ardenne/ardennes",
@@ -1251,8 +1243,7 @@
         "tr": "Korsika",
         "zh": "科西嘉"
       },
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/corse/corse-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/corse/corse-du-sud",
@@ -1301,8 +1292,7 @@
         "ru": "Франш-Конте",
         "zh": "弗朗什-孔泰"
       },
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/franche-comte/franche-comte-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/franche-comte/doubs",
@@ -1422,8 +1412,7 @@
         "tr": "Yukarı Normandiya",
         "zh": "上諾曼地"
       },
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/haute-normandie/haute-normandie-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/haute-normandie/eure",
@@ -1470,8 +1459,7 @@
         "ru": "Иль-де-Франс",
         "zh": "法蘭西島大區"
       },
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/ile-de-france/ile-de-france-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/ile-de-france/essonne",
@@ -1615,8 +1603,7 @@
         "ru": "Лангедок — Руссильон",
         "zh": "朗格多克-鲁西永"
       },
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/languedoc-roussillon/languedoc-roussillon-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/languedoc-roussillon/aude",
@@ -1700,8 +1687,7 @@
       "id": "europe/france/limousin",
       "parent": "europe/france",
       "name": "Limousin",
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/limousin/limousin-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/limousin/correze",
@@ -1766,8 +1752,7 @@
         "ru": "Лотарингия",
         "zh": "洛林"
       },
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/lorraine/lorraine-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/lorraine/meurthe-et-moselle",
@@ -1883,8 +1868,7 @@
         "ru": "Юг — Пиренеи",
         "zh": "南部-比利牛斯"
       },
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/midi-pyrenees/midi-pyrenees-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/midi-pyrenees/ariege",
@@ -2024,8 +2008,7 @@
         "ru": "Нор — Па-де-Кале",
         "zh": "北部-加来海峡"
       },
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/nord-pas-de-calais/nord-pas-de-calais-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/nord-pas-de-calais/nord",
@@ -2075,8 +2058,7 @@
         "ru": "Пеи-де-ла-Луар",
         "zh": "卢瓦尔河地区大区"
       },
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/pays-de-la-loire/pays-de-la-loire-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/pays-de-la-loire/loire-atlantique",
@@ -2173,8 +2155,7 @@
         "ru": "Пикардия",
         "zh": "皮卡第"
       },
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/picardie/picardie-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/picardie/aisne",
@@ -2231,8 +2212,7 @@
         "ru": "Пуату — Шаранта",
         "zh": "普瓦图-夏朗德"
       },
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/poitou-charentes/poitou-charentes-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/poitou-charentes/charente",
@@ -2309,8 +2289,7 @@
         "ru": "Прованс — Альпы — Лазурный Берег",
         "zh": "普罗旺斯-阿尔卑斯-蔚蓝海岸大区"
       },
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/provence-alpes-cote-d-azur/provence-alpes-cote-d-azur-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/provence-alpes-cote-d-azur/alpes-de-haute-provence",
@@ -2448,8 +2427,7 @@
         "ru": "Рона — Альпы",
         "zh": "罗讷-阿尔卑斯"
       },
-      "kind": "region",
-      "source": "https://download.geofabrik.de/europe/france/rhone-alpes/rhone-alpes-latest.osm.pbf"
+      "kind": "region"
     },
     {
       "id": "europe/france/rhone-alpes/ain",
@@ -3257,7 +3235,7 @@
         "zh": "卢森堡"
       },
       "kind": "country",
-      "source": "https://download.geofabrik.de/europe/luxembourg/luxembourg-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/luxembourg.osm.pbf"
     },
     {
       "id": "europe/macedonia",
@@ -3332,7 +3310,7 @@
         "zh": "摩納哥"
       },
       "kind": "country",
-      "source": "https://download.geofabrik.de/europe/monaco/monaco-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/monaco.osm.pbf"
     },
     {
       "id": "europe/montenegro",
@@ -3385,7 +3363,7 @@
         "zh": "德伦特省"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/netherlands/drenthe/drenthe-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/netherlands/drenthe.osm.pbf"
     },
     {
       "id": "europe/netherlands/flevoland",
@@ -3401,7 +3379,7 @@
         "zh": "弗莱福兰省"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/netherlands/flevoland/flevoland-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/netherlands/flevoland.osm.pbf"
     },
     {
       "id": "europe/netherlands/friesland",
@@ -3420,7 +3398,7 @@
         "zh": "弗里斯兰省"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/netherlands/friesland/friesland-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/netherlands/friesland.osm.pbf"
     },
     {
       "id": "europe/netherlands/gelderland",
@@ -3438,7 +3416,7 @@
         "zh": "海尔德兰省"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/netherlands/gelderland/gelderland-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/netherlands/gelderland.osm.pbf"
     },
     {
       "id": "europe/netherlands/groningen",
@@ -3456,7 +3434,7 @@
         "zh": "格罗宁根省"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/netherlands/groningen/groningen-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/netherlands/groningen.osm.pbf"
     },
     {
       "id": "europe/netherlands/limburg",
@@ -3475,7 +3453,7 @@
         "zh": "林堡省"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/netherlands/limburg/limburg-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/netherlands/limburg.osm.pbf"
     },
     {
       "id": "europe/netherlands/noord-brabant",
@@ -3496,7 +3474,7 @@
         "zh": "北布拉班特省"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/netherlands/noord-brabant/noord-brabant-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/netherlands/noord_brabant.osm.pbf"
     },
     {
       "id": "europe/netherlands/noord-holland",
@@ -3517,7 +3495,7 @@
         "zh": "北荷兰省"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/netherlands/noord-holland/noord-holland-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/netherlands/noord_holland.osm.pbf"
     },
     {
       "id": "europe/netherlands/overijssel",
@@ -3532,7 +3510,7 @@
         "zh": "上艾瑟尔省"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/netherlands/overijssel/overijssel-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/netherlands/overijssel.osm.pbf"
     },
     {
       "id": "europe/netherlands/utrecht",
@@ -3547,7 +3525,7 @@
         "zh": "乌得勒支省"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/netherlands/utrecht/utrecht-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/netherlands/utrecht.osm.pbf"
     },
     {
       "id": "europe/netherlands/zeeland",
@@ -3566,7 +3544,7 @@
         "zh": "泽兰省"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/netherlands/zeeland/zeeland-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/netherlands/zeeland.osm.pbf"
     },
     {
       "id": "europe/netherlands/zuid-holland",
@@ -3587,7 +3565,7 @@
         "zh": "南荷蘭省"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/netherlands/zuid-holland/zuid-holland-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/netherlands/zuid_holland.osm.pbf"
     },
     {
       "id": "europe/norway",
@@ -3676,112 +3654,112 @@
       "parent": "europe/poland",
       "name": "Województwo dolnośląskie<br />(Lower Silesian Voivodeship)",
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/poland/dolnoslaskie/dolnoslaskie-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/poland/dolnoslaskie.osm.pbf"
     },
     {
       "id": "europe/poland/kujawsko-pomorskie",
       "parent": "europe/poland",
       "name": "Województwo kujawsko-pomorskie<br />(Kuyavian-Pomeranian Voivodeship)",
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/poland/kujawsko-pomorskie/kujawsko-pomorskie-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/poland/kujawsko_pomorskie.osm.pbf"
     },
     {
       "id": "europe/poland/lodzkie",
       "parent": "europe/poland",
       "name": "Województwo łódzkie<br />(Łódź Voivodeship)",
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/poland/lodzkie/lodzkie-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/poland/lodzkie.osm.pbf"
     },
     {
       "id": "europe/poland/lubelskie",
       "parent": "europe/poland",
       "name": "Województwo lubelskie<br />(Lublin Voivodeship)",
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/poland/lubelskie/lubelskie-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/poland/lubelskie.osm.pbf"
     },
     {
       "id": "europe/poland/lubuskie",
       "parent": "europe/poland",
       "name": "Województwo lubuskie<br />(Lubusz Voivodeship)",
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/poland/lubuskie/lubuskie-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/poland/lubuskie.osm.pbf"
     },
     {
       "id": "europe/poland/malopolskie",
       "parent": "europe/poland",
       "name": "Województwo małopolskie<br />(Lesser Poland Voivodeship)",
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/poland/malopolskie/malopolskie-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/poland/malopolskie.osm.pbf"
     },
     {
       "id": "europe/poland/mazowieckie",
       "parent": "europe/poland",
       "name": "Województwo mazowieckie<br />(Mazovian Voivodeship)",
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/poland/mazowieckie/mazowieckie-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/poland/mazowieckie.osm.pbf"
     },
     {
       "id": "europe/poland/opolskie",
       "parent": "europe/poland",
       "name": "Województwo opolskie<br />(Opole Voivodeship)",
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/poland/opolskie/opolskie-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/poland/opolskie.osm.pbf"
     },
     {
       "id": "europe/poland/podkarpackie",
       "parent": "europe/poland",
       "name": "Województwo podkarpackie<br />(Subcarpathian Voivodeship)",
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/poland/podkarpackie/podkarpackie-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/poland/podkarpackie.osm.pbf"
     },
     {
       "id": "europe/poland/podlaskie",
       "parent": "europe/poland",
       "name": "Województwo podlaskie<br />(Podlaskie Voivodeship)",
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/poland/podlaskie/podlaskie-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/poland/podlaskie.osm.pbf"
     },
     {
       "id": "europe/poland/pomorskie",
       "parent": "europe/poland",
       "name": "Województwo pomorskie<br />(Pomeranian Voivodeship)",
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/poland/pomorskie/pomorskie-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/poland/pomorskie.osm.pbf"
     },
     {
       "id": "europe/poland/slaskie",
       "parent": "europe/poland",
       "name": "Województwo śląskie<br />(Silesian Voivodeship)",
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/poland/slaskie/slaskie-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/poland/slaskie.osm.pbf"
     },
     {
       "id": "europe/poland/swietokrzyskie",
       "parent": "europe/poland",
       "name": "Województwo świętokrzyskie<br />(Świętokrzyskie Voivodeship)",
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/poland/swietokrzyskie/swietokrzyskie-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/poland/swietokrzyskie.osm.pbf"
     },
     {
       "id": "europe/poland/warminsko-mazurskie",
       "parent": "europe/poland",
       "name": "Województwo warmińsko-mazurskie<br />(Warmian-Masurian Voivodeship)",
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/poland/warminsko-mazurskie/warminsko-mazurskie-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/poland/warminsko_mazurskie.osm.pbf"
     },
     {
       "id": "europe/poland/wielkopolskie",
       "parent": "europe/poland",
       "name": "Województwo wielkopolskie<br />(Greater Poland Voivodeship)",
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/poland/wielkopolskie/wielkopolskie-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/poland/wielkopolskie.osm.pbf"
     },
     {
       "id": "europe/poland/zachodniopomorskie",
       "parent": "europe/poland",
       "name": "Województwo zachodniopomorskie<br />(West Pomeranian Voivodeship)",
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/poland/zachodniopomorskie/zachodniopomorskie-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/poland/zachodniopomorskie.osm.pbf"
     },
     {
       "id": "europe/portugal",
@@ -3816,7 +3794,7 @@
         "zh": "亚速尔群岛"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/azores/azores-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/portugal/azores.osm.pbf"
     },
     {
       "id": "europe/romania",
@@ -3876,7 +3854,7 @@
         "zh": "斯洛伐克"
       },
       "kind": "country",
-      "source": "https://download.geofabrik.de/europe/slovakia/slovakia-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/slovakia.osm.pbf"
     },
     {
       "id": "europe/slovenia",
@@ -3937,7 +3915,7 @@
         "zh": "安達盧西亞"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/spain/andalucia/andalucia-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/spain/andalucia.osm.pbf"
     },
     {
       "id": "europe/spain/aragon",
@@ -3957,7 +3935,7 @@
         "zh": "阿拉贡"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/spain/aragon/aragon-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/spain/aragon.osm.pbf"
     },
     {
       "id": "europe/spain/asturias",
@@ -3977,7 +3955,7 @@
         "zh": "阿斯图里亚斯自治区"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/spain/asturias/asturias-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/spain/asturias.osm.pbf"
     },
     {
       "id": "europe/spain/cantabria",
@@ -3996,7 +3974,7 @@
         "zh": "坎塔布里亚自治区"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/spain/cantabria/cantabria-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/spain/cantabria.osm.pbf"
     },
     {
       "id": "europe/spain/castilla-la-mancha",
@@ -4017,7 +3995,7 @@
         "zh": "卡斯蒂利亚-拉曼查自治区"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/spain/castilla-la-mancha/castilla-la-mancha-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/spain/castilla_la_mancha.osm.pbf"
     },
     {
       "id": "europe/spain/castilla-y-leon",
@@ -4038,7 +4016,7 @@
         "zh": "卡斯蒂利亚-莱昂自治区"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/spain/castilla-y-leon/castilla-y-leon-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/spain/castilla_y_leon.osm.pbf"
     },
     {
       "id": "europe/spain/cataluna",
@@ -4092,7 +4070,7 @@
         "zh": "埃斯特雷马杜拉自治区"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/spain/extremadura/extremadura-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/spain/extremadura.osm.pbf"
     },
     {
       "id": "europe/spain/galicia",
@@ -4112,7 +4090,7 @@
         "zh": "加利西亚自治区"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/spain/galicia/galicia-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/spain/galicia.osm.pbf"
     },
     {
       "id": "europe/spain/islas-baleares",
@@ -4141,7 +4119,7 @@
         "zh": "拉里奥哈自治区"
       },
       "kind": "region",
-      "source": "https://download.geofabrik.de/europe/spain/la-rioja/la-rioja-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/spain/la_rioja.osm.pbf"
     },
     {
       "id": "europe/spain/madrid",
@@ -4275,7 +4253,7 @@
         "zh": "瑞典"
       },
       "kind": "country",
-      "source": "https://download.geofabrik.de/europe/sweden/sweden-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/sweden.osm.pbf"
     },
     {
       "id": "europe/switzerland",
@@ -4296,7 +4274,7 @@
         "zh": "瑞士"
       },
       "kind": "country",
-      "source": "https://download.geofabrik.de/europe/switzerland/switzerland-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/switzerland.osm.pbf"
     },
     {
       "id": "europe/turkey",
@@ -4317,7 +4295,7 @@
         "zh": "土耳其"
       },
       "kind": "country",
-      "source": "https://download.geofabrik.de/europe/turkey/turkey-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/turkey.osm.pbf"
     },
     {
       "id": "europe/ukraine",
@@ -4336,7 +4314,7 @@
         "zh": "烏克蘭"
       },
       "kind": "country",
-      "source": "https://download.geofabrik.de/europe/ukraine/ukraine-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/ukraine.osm.pbf"
     },
     {
       "id": "europe/united-kingdom",
@@ -4564,7 +4542,7 @@
       "parent": "europe/united-kingdom/england",
       "name": "Greater London",
       "kind": "district",
-      "source": "https://download.geofabrik.de/europe/united-kingdom/england/greater-london/greater-london-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/united_kingdom/england/greater_london.osm.pbf"
     },
     {
       "id": "europe/united-kingdom/england/greater-manchester",
@@ -4880,7 +4858,7 @@
       "parent": "europe/united-kingdom/england",
       "name": "West Midlands",
       "kind": "district",
-      "source": "https://download.geofabrik.de/europe/united-kingdom/england/west-midlands/west-midlands-latest.osm.pbf"
+      "source": "https://download.openstreetmap.fr/extracts/europe/united_kingdom/england/west_midlands.osm.pbf"
     },
     {
       "id": "europe/united-kingdom/england/west-sussex",
