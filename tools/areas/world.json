@@ -8465,6 +8465,27 @@
       "source": "https://download.openstreetmap.fr/extracts/central-america/british_virgin_islands.osm.pbf"
     },
     {
+      "id": "central-america/caribbean-netherlands",
+      "parent": "central-america",
+      "name": "Caribbean Netherlands",
+      "names": {
+        "ar": "الجزر الكاريبية الهولندية",
+        "de": "Karibische Niederlande",
+        "es": "Caribe neerlandés",
+        "fr": "Pays-Bas caribéens",
+        "hi": "कैरेबियाई नीदरलैंड",
+        "it": "Paesi Bassi caraibici",
+        "ja": "ボネール、シント・ユースタティウスおよびサバ",
+        "nl": "Caribisch Nederland",
+        "pt": "Países Baixos Caribenhos",
+        "ru": "Бонайре, Синт-Эстатиус и Саба",
+        "tr": "Karayip Hollandası",
+        "zh": "荷蘭加勒比區"
+      },
+      "kind": "country",
+      "source": "https://download.openstreetmap.fr/extracts/central-america/caribbean.osm.pbf"
+    },
+    {
       "id": "central-america/cayman-islands",
       "parent": "central-america",
       "name": "Cayman Islands",
