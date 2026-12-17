@@ -7455,13 +7455,6 @@
       "source": "https://download.geofabrik.de/australia-oceania/australia/act/act-latest.osm.pbf"
     },
     {
-      "id": "australia-oceania/australia/ashmore-cartier",
-      "parent": "australia-oceania/australia",
-      "name": "Ashmore and Cartier Islands",
-      "kind": "region",
-      "source": "https://download.geofabrik.de/australia-oceania/australia/ashmore-cartier/ashmore-cartier-latest.osm.pbf"
-    },
-    {
       "id": "australia-oceania/australia/christmas-island",
       "parent": "australia-oceania/australia",
       "name": "Christmas Island",
@@ -7474,20 +7467,6 @@
       "name": "Cocos (Keeling) Islands",
       "kind": "region",
       "source": "https://download.geofabrik.de/australia-oceania/australia/cocos-islands/cocos-islands-latest.osm.pbf"
-    },
-    {
-      "id": "australia-oceania/australia/coral-sea-islands",
-      "parent": "australia-oceania/australia",
-      "name": "Coral Sea Islands",
-      "kind": "region",
-      "source": "https://download.geofabrik.de/australia-oceania/australia/coral-sea-islands/coral-sea-islands-latest.osm.pbf"
-    },
-    {
-      "id": "australia-oceania/australia/heard-mcdonald",
-      "parent": "australia-oceania/australia",
-      "name": "Heard Island and McDonald Islands",
-      "kind": "region",
-      "source": "https://download.geofabrik.de/australia-oceania/australia/heard-mcdonald/heard-mcdonald-latest.osm.pbf"
     },
     {
       "id": "australia-oceania/australia/new-south-wales",
@@ -7652,28 +7631,6 @@
       },
       "kind": "country",
       "source": "https://download.geofabrik.de/australia-oceania/fiji/fiji-latest.osm.pbf"
-    },
-    {
-      "id": "australia-oceania/ile-de-clipperton",
-      "parent": "australia-oceania",
-      "name": "Île de Clipperton",
-      "names": {
-        "ar": "بولنيزيا الفرنسية",
-        "de": "Französisch-Polynesien",
-        "en": "French Polynesia",
-        "es": "Polinesia Francesa",
-        "fr": "Polynésie française",
-        "hi": "फ़्रान्सीसी पॉलिनेशिया",
-        "it": "Polinesia francese",
-        "ja": "フランス領ポリネシア",
-        "nl": "Frans-Polynesië",
-        "pt": "Polinésia Francesa",
-        "ru": "Французская Полинезия",
-        "tr": "Fransız Polinezyası",
-        "zh": "法屬玻里尼西亞"
-      },
-      "kind": "country",
-      "source": "https://download.geofabrik.de/australia-oceania/ile-de-clipperton/ile-de-clipperton-latest.osm.pbf"
     },
     {
       "id": "australia-oceania/kiribati",
@@ -7920,20 +7877,6 @@
       },
       "kind": "country",
       "source": "https://download.geofabrik.de/australia-oceania/solomon-islands/solomon-islands-latest.osm.pbf"
-    },
-    {
-      "id": "australia-oceania/tokelau",
-      "parent": "australia-oceania",
-      "name": "Tokelau",
-      "names": {
-        "ar": "توكيلاو",
-        "hi": "टोकेलाऊ",
-        "ja": "トケラウ",
-        "ru": "Токелау",
-        "zh": "托克劳"
-      },
-      "kind": "country",
-      "source": "https://download.geofabrik.de/australia-oceania/tokelau/tokelau-latest.osm.pbf"
     },
     {
       "id": "australia-oceania/tonga",
