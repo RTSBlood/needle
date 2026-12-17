@@ -6,6 +6,8 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-17
+
 ### Changed
 
 - Offline data: an area that came with a larger one can be deleted on its own. The larger area

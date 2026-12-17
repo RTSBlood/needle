@@ -1,0 +1,1 @@
+Offline data: an area that came with a larger one can be deleted on its own. The other parts of the larger area stay on the device.
