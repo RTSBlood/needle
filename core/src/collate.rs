@@ -9,8 +9,9 @@
 //! These are the rules of the Unicode collation (CLDR) for the languages of the app, written
 //! out for the letters that the names of places are made of. Chinese has no alphabet: it
 //! orders its characters by their reading in Mandarin written in Latin letters (pinyin), and
-//! `collate/pinyin.txt` is the table of that order. In Japanese, Chinese characters come
-//! after the kana, in the order of their codes.
+//! `collate/pinyin.txt` is the table of that order. Japanese puts these characters after its
+//! kana, in the order of its national standard, which follows their usual reading:
+//! `collate/kanji.txt` is that table.
 
 use std::sync::OnceLock;
 
@@ -187,25 +188,49 @@ const ALEF: char = '\u{627}';
 /// The alef with a madda, which counts as two alefs.
 const ALEF_MADDA: char = '\u{622}';
 
-/// The Chinese characters of the main block of Unicode in the order of their reading, within
-/// a text that tells where the order comes from.
-const PINYIN: &str = include_str!("collate/pinyin.txt");
-/// The code of the first character of that block.
+/// A table of Chinese characters in the order that a language gives them.
+struct HanOrder {
+    /// The characters in order, within a text that tells where the order comes from.
+    text: &'static str,
+    /// The words that are not read like their first character alone: before the second
+    /// character, the first is filed right after a third.
+    compounds: &'static [(char, char, char)],
+    /// The place in the table of each character of the main block of Unicode, counted from 1,
+    /// and 0 for those that the table lacks. Worked out when a first name needs it.
+    ranks: OnceLock<Vec<u16>>,
+}
+
+/// Chinese orders its characters by their reading in Mandarin written in Latin letters
+/// (pinyin). The Unicode collation lists three words that are read otherwise.
+static PINYIN: HanOrder = HanOrder {
+    text: include_str!("collate/pinyin.txt"),
+    compounds: &[
+        // Chongqing: "chóng", where the character alone is read "zhòng".
+        ('重', '庆', '虫'),
+        // Shenyang: "shěn", ahead of the character alone.
+        ('沈', '阳', '弞'),
+        // The Tibetan language: "zàng", where the character alone is read "cáng".
+        ('藏', '文', '銺'),
+    ],
+    ranks: OnceLock::new(),
+};
+
+/// Japanese orders them the way its national standard does, by their usual reading.
+static KANJI: HanOrder = HanOrder {
+    text: include_str!("collate/kanji.txt"),
+    compounds: &[],
+    ranks: OnceLock::new(),
+};
+
+/// The code of the first Chinese character of the main block of Unicode.
 const FIRST_HAN: u32 = 0x4e00;
 /// How many characters the block holds.
 const HAN_COUNT: usize = 0x5200;
-/// Added to the code of a Chinese character that the table lacks: it comes after the others.
+/// Added to the place of a Chinese character in a table: these characters then come after
+/// the kana, whose codes are smaller.
+const LISTED: u32 = 0x4000;
+/// Added to the code of a Chinese character that a table lacks: it comes after the others.
 const UNLISTED: u32 = 0x1_0000;
-/// The words that Chinese does not read like their first character alone, as the Unicode
-/// collation lists them: before the second character, the first is filed right after a third.
-const COMPOUNDS: [(char, char, char); 3] = [
-    // Chongqing: "chóng", where the character alone is read "zhòng".
-    ('重', '庆', '虫'),
-    // Shenyang: "shěn", ahead of the character alone.
-    ('沈', '阳', '弞'),
-    // The Tibetan language: "zàng", where the character alone is read "cáng".
-    ('藏', '文', '銺'),
-];
 
 /// The scripts that the languages of the app are written in.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -243,9 +268,11 @@ struct Key {
     /// The script of the language, when its names come before those in Latin letters.
     first: Option<Script>,
     japanese: bool,
+    /// The order of Chinese characters, in the languages that have one.
+    han_order: Option<&'static HanOrder>,
     /// The vowel that a long vowel mark would repeat: the one of the kana just before.
     vowel: Option<char>,
-    /// In Chinese, the character just before and the place of its weight: a word may read it
+    /// The Chinese character just before and the place of its weight: a word may read it
     /// otherwise.
     han: Option<(char, usize)>,
 }
@@ -269,6 +296,11 @@ impl Key {
                 _ => None,
             },
             japanese: primary == "ja",
+            han_order: match primary {
+                "zh" => Some(&PINYIN),
+                "ja" => Some(&KANJI),
+                _ => None,
+            },
             vowel: None,
             han: None,
         }
@@ -317,7 +349,10 @@ impl Key {
                     self.vowel = row.map(|(vowel, _)| *vowel);
                     self.letter(plain, 0);
                 }
-                Script::Han if self.first == Some(Script::Han) => self.add_han(letter, han),
+                Script::Han => match self.han_order {
+                    Some(order) => self.add_han(order, letter, han),
+                    None => self.letter(letter, 0),
+                },
                 _ if letter == ALEF_MADDA => {
                     self.letter(ALEF, 0);
                     self.letter(ALEF, 0);
@@ -350,8 +385,13 @@ impl Key {
 
     /// Adds a letter, or the letter that comes `step` after it.
     fn letter(&mut self, letter: char, step: u32) {
-        let script = script(letter);
-        let class = if script == Script::Latin {
+        let class = self.class(script(letter));
+        self.push(class, u32::from(letter), step);
+    }
+
+    /// The kind of weight of the letters of a script.
+    fn class(&self, script: Script) -> u32 {
+        if script == Script::Latin {
             LATIN
         } else if self.first == Some(script) {
             FIRST
@@ -359,27 +399,31 @@ impl Key {
             NEXT
         } else {
             OTHER
-        };
-        self.push(class, u32::from(letter), step);
+        }
     }
 
-    /// Adds a Chinese character of a Chinese list, by its reading. `before` is the character
-    /// just before it, if any, and the place of its weight.
-    fn add_han(&mut self, letter: char, before: Option<(char, usize)>) {
+    /// Adds a Chinese character in a language that has an order for them. `before` is the
+    /// character just before it, if any, and the place of its weight.
+    fn add_han(&mut self, order: &HanOrder, letter: char, before: Option<(char, usize)>) {
+        let class = self.class(Script::Han);
         let compound = before.and_then(|(first, place)| {
-            let word = COMPOUNDS
-                .iter()
+            let words = order.compounds.iter();
+            let word = words
+                .copied()
                 .find(|(start, end, _)| (*start, *end) == (first, letter))?;
-            Some((pinyin_rank(word.2)?, place))
+            Some((order.rank(word.2)?, place))
         });
         if let Some((rank, place)) = compound
             && let Some(weight) = self.letters.get_mut(place)
         {
-            *weight = weight_of(FIRST, rank, AFTER);
+            *weight = weight_of(class, LISTED + rank, AFTER);
         }
         self.han = Some((letter, self.letters.len()));
-        let code = pinyin_rank(letter).unwrap_or(UNLISTED + u32::from(letter));
-        self.push(FIRST, code, 0);
+        let code = match order.rank(letter) {
+            Some(rank) => LISTED + rank,
+            None => UNLISTED + u32::from(letter),
+        };
+        self.push(class, code, 0);
     }
 
     fn push(&mut self, class: u32, code: u32, step: u32) {
@@ -392,24 +436,25 @@ fn weight_of(class: u32, code: u32, step: u32) -> u32 {
     (class << 28) | (code << 4) | step
 }
 
-/// The place of a Chinese character in the order of the readings, counted from 1. `None` for
-/// a character that the table lacks.
-fn pinyin_rank(letter: char) -> Option<u32> {
-    static RANKS: OnceLock<Vec<u16>> = OnceLock::new();
-    let place = |letter: char| {
-        let place = usize::try_from(u32::from(letter).checked_sub(FIRST_HAN)?).ok()?;
-        (place < HAN_COUNT).then_some(place)
-    };
-    let ranks = RANKS.get_or_init(|| {
-        let mut ranks = vec![0; HAN_COUNT];
-        // The text around the table has no Chinese character: only the table is read.
-        for (position, place) in PINYIN.chars().filter_map(place).enumerate() {
-            ranks[place] = u16::try_from(position + 1).unwrap_or(u16::MAX);
-        }
-        ranks
-    });
-    let rank = ranks[place(letter)?];
-    (rank != 0).then(|| u32::from(rank))
+impl HanOrder {
+    /// The place of a Chinese character in the table, counted from 1. `None` for a character
+    /// that the table lacks.
+    fn rank(&self, letter: char) -> Option<u32> {
+        let place = |letter: char| {
+            let place = usize::try_from(u32::from(letter).checked_sub(FIRST_HAN)?).ok()?;
+            (place < HAN_COUNT).then_some(place)
+        };
+        let ranks = self.ranks.get_or_init(|| {
+            let mut ranks = vec![0; HAN_COUNT];
+            // The text around the table has no Chinese character: only the table is read.
+            for (position, place) in self.text.chars().filter_map(place).enumerate() {
+                ranks[place] = u16::try_from(position + 1).unwrap_or(u16::MAX);
+            }
+            ranks
+        });
+        let rank = ranks[place(letter)?];
+        (rank != 0).then(|| u32::from(rank))
+    }
 }
 
 /// The full-width forms of ASCII, which Chinese and Japanese texts use, as ASCII.
@@ -458,6 +503,10 @@ fn mark(letter: char) -> Option<u32> {
     };
     if let Some(position) = MARKS.chars().position(|mark| mark == plain) {
         return u32::try_from(position + 1).ok();
+    }
+    // The sign that repeats a Chinese character in Japanese is no letter.
+    if letter == '\u{3005}' {
+        return Some(LAST_MARK - 1);
     }
     let sign = letter.is_ascii_punctuation()
         || matches!(
@@ -908,6 +957,29 @@ mod tests {
                 "日本",
             ],
         );
+        // The Chinese characters of Japanese (kanji) come in the order of the Japanese
+        // standard, by their usual reading: "ei", "kan", "chū", "nan", "nichi", "hoku".
+        assert_order(
+            "ja",
+            &[
+                "フランス",
+                "英国",
+                "韓国",
+                "中国",
+                "南アフリカ",
+                "日本",
+                "北マケドニア",
+            ],
+        );
+        // The sign that repeats a kanji comes before any kanji.
+        assert_order("ja", &["日々", "日日", "日本"]);
+        // A kanji that the standard lacks comes after those it has; the table holds the 6355
+        // of the standard, each once.
+        assert!(sort_key("熙", "ja") < sort_key("\u{4e02}", "ja"));
+        let block = '\u{4e00}'..='\u{9fff}';
+        let mut ranks: Vec<u32> = block.filter_map(|letter| KANJI.rank(letter)).collect();
+        ranks.sort_unstable();
+        assert!(ranks.iter().copied().eq(1..=6355));
         assert!(same_letters("ja", "かな", "カナ"));
         assert!(same_letters("ja", "コート", "コオト"));
         assert!(!same_letters("ja", "ンー", "ンン"));
@@ -941,17 +1013,18 @@ mod tests {
         );
         // The traditional form of a character is filed next to the simplified one.
         assert_order("zh-Hans", &["丹麦", "丹麥", "德国", "德國", "法国"]);
-        // Japanese reads these characters otherwise: there they stay in the order of their
-        // codes, after the kana.
+        // Japanese reads these characters otherwise and has another order for them, where the
+        // last two names change places.
         assert_order("ja", &["フランス", "中国", "日本"]);
         // A character that the table lacks comes after those it has, and before Latin letters.
         let key = |name| sort_key(name, "zh-Hans");
         assert!(key("中") < key("\u{3400}"));
         assert!(key("\u{3400}") < key("a"));
-        assert_eq!(pinyin_rank('\u{3400}'), None);
-        assert_eq!(pinyin_rank('a'), None);
+        assert_eq!(PINYIN.rank('\u{3400}'), None);
+        assert_eq!(PINYIN.rank('a'), None);
         // The table holds every character of the block, each once.
-        let mut ranks: Vec<u32> = ('\u{4e00}'..='\u{9fff}').filter_map(pinyin_rank).collect();
+        let block = '\u{4e00}'..='\u{9fff}';
+        let mut ranks: Vec<u32> = block.filter_map(|letter| PINYIN.rank(letter)).collect();
         ranks.sort_unstable();
         assert!(ranks.iter().copied().eq(1..=0x5200));
     }
