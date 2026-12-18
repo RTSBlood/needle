@@ -304,6 +304,14 @@ the MIT license for most of them.
 `webpki-roots` holds the list of certificate authorities published by Mozilla, which the
 variant with network access uses to check that it really talks to GitHub.
 
+## Order of Chinese characters
+
+To sort lists in Chinese, the app holds a table of the Chinese characters in the order of
+their reading: [core/src/collate/pinyin.txt](core/src/collate/pinyin.txt). The table is
+derived from the collation data of the [Unicode CLDR](https://cldr.unicode.org) project,
+© Unicode, Inc., under the Unicode License v3 (`Unicode-3.0`), whose text is at the top of
+that file.
+
 ## Street data
 
 The offline street data is derived from [OpenStreetMap](https://www.openstreetmap.org/copyright),
