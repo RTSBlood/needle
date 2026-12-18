@@ -6,6 +6,8 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-18
+
 ### Fixed
 
 - Offline data: the lists of areas follow the alphabet of the language of the app. Accents and

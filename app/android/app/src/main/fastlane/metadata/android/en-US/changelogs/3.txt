@@ -1,0 +1,1 @@
+Offline data: the lists of areas follow the alphabet of your language. Accents and capital letters no longer send a name to the end of a list, and the search finds more names typed without their accents.
