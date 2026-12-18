@@ -1,1 +1,1 @@
-Offline data: in Japanese, the names that start with a Chinese character are in the order of the Japanese standard, which follows their usual reading.
+Offline data: in Japanese, names written in kanji are sorted by pronunciation, as the official Japanese character list orders them, instead of by character code.

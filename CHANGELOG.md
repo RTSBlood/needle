@@ -10,8 +10,8 @@ All notable changes to this project are documented in this file. The format foll
 
 ### Changed
 
-- Offline data: in Japanese, the names that start with a Chinese character are in the order of
-  the Japanese standard for these characters, which follows their usual reading.
+- Offline data: in Japanese, names written in kanji are sorted by pronunciation, as the official
+  Japanese character list orders them, instead of by character code.
 
 ## [0.1.3] - 2026-12-18
 
