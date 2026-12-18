@@ -6,6 +6,8 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-18
+
 ### Changed
 
 - Offline data: in Chinese, the lists of areas are in the order of the readings of the

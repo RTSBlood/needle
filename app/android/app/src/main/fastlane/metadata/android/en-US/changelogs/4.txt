@@ -1,0 +1,1 @@
+Offline data: in Chinese, the lists of areas are in the order of the readings of the characters (pinyin), as Chinese dictionaries are.
