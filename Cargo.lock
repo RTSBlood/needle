@@ -2666,7 +2666,7 @@ dependencies = [
 
 [[package]]
 name = "needle-app"
-version = "0.1.3"
+version = "0.1.4"
 dependencies = [
  "i-slint-backend-testing",
  "jni 0.22.4",
@@ -2678,7 +2678,7 @@ dependencies = [
 
 [[package]]
 name = "needle-core"
-version = "0.1.3"
+version = "0.1.4"
 dependencies = [
  "memmap2 0.9.12",
  "rustls",
@@ -2691,7 +2691,7 @@ dependencies = [
 
 [[package]]
 name = "needle-data"
-version = "0.1.3"
+version = "0.1.4"
 dependencies = [
  "needle-core",
  "osmpbf",

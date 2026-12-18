@@ -6,6 +6,8 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-18
+
 ### Changed
 
 - Offline data: in Japanese, the names that start with a Chinese character are in the order of
