@@ -30,6 +30,7 @@ use std::fmt;
 
 use serde::{Deserialize, Serialize};
 
+use crate::collate::unaccented;
 use crate::streets::{FORMAT_VERSION, Tile};
 
 /// The only manifest version this code reads.
@@ -363,27 +364,14 @@ fn is_sha256(text: &str) -> bool {
 /// Lower case, with the accents of Latin letters removed, for forgiving searches.
 fn folded(text: &str) -> String {
     let mut folded = String::with_capacity(text.len());
-    for character in text.chars().flat_map(char::to_lowercase) {
-        match character {
-            'à'..='å' | 'ā' | 'ă' | 'ą' => folded.push('a'),
-            'ç' | 'ć' | 'č' => folded.push('c'),
-            'ď' | 'đ' => folded.push('d'),
-            'è'..='ë' | 'ē' | 'ė' | 'ę' | 'ě' => folded.push('e'),
-            'ğ' => folded.push('g'),
-            'ì'..='ï' | 'ī' | 'į' | 'ı' => folded.push('i'),
-            'ł' => folded.push('l'),
-            'ñ' | 'ń' | 'ň' => folded.push('n'),
-            'ò'..='ö' | 'ø' | 'ō' | 'ő' => folded.push('o'),
-            'ř' => folded.push('r'),
-            'ś' | 'š' | 'ş' => folded.push('s'),
-            'ť' | 'ţ' => folded.push('t'),
-            'ù'..='ü' | 'ū' | 'ů' | 'ű' | 'ų' => folded.push('u'),
-            'ý' | 'ÿ' => folded.push('y'),
-            'ź' | 'ż' | 'ž' => folded.push('z'),
-            'æ' => folded.push_str("ae"),
-            'œ' => folded.push_str("oe"),
-            'ß' => folded.push_str("ss"),
-            other => folded.push(other),
+    for letter in text.chars().flat_map(char::to_lowercase) {
+        match unaccented(letter) {
+            Some(plain) => folded.push_str(plain),
+            // The Turkish "ı" is typed as an "i".
+            None if letter == 'ı' => folded.push('i'),
+            // An accent written apart from its letter: the lower case of "İ" ends with one.
+            None if ('\u{300}'..='\u{36f}').contains(&letter) => {}
+            None => folded.push(letter),
         }
     }
     folded

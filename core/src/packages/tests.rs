@@ -352,6 +352,27 @@ fn search_ignores_case_and_accents() {
 }
 
 #[test]
+fn search_finds_a_name_typed_without_its_accents() {
+    let text = format!(
+        r#"{{
+  "manifest_version": 1, "data_format": 1, "dataset": "2026-12-03",
+  "attribution": "fictional", "releases": ["{RELEASE}"], "blocks": [],
+  "areas": [
+    {{"id": "east", "name": "İstanbul", "kind": "region"}},
+    {{"id": "west", "name": "Timiș", "names": {{"pl": "Łódź"}}, "kind": "region"}}
+  ]
+}}"#
+    );
+    let manifest = Manifest::parse(text.as_bytes()).unwrap();
+    // The capital "İ" and the dotless "ı" of Turkish are both found by typing "i".
+    assert_eq!(manifest.search("istanbul"), [0]);
+    assert_eq!(manifest.search("ISTANBUL"), [0]);
+    assert_eq!(manifest.search("ıstanbul"), [0]);
+    assert_eq!(manifest.search("timis"), [1]);
+    assert_eq!(manifest.search("lodz"), [1]);
+}
+
+#[test]
 fn unusable_manifests_are_refused_for_the_right_reason() {
     let good = manifest_json(None);
     let parse = |text: String| Manifest::parse(text.as_bytes());

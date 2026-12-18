@@ -13,6 +13,8 @@ All notable changes to this project are documented in this file. The format foll
   E), Turkish and Spanish keep the letters of their alphabets at their place, and the names in
   the script of the language come before those left in Latin letters. Chinese characters are
   still in the order of their codes.
+- Offline data: the search finds more names typed without their accents, such as "İstanbul"
+  typed "istanbul".
 
 ## [0.1.1] - 2026-12-17
 
