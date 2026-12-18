@@ -12,7 +12,8 @@ use i_slint_backend_testing::{TestingBackend, TestingBackendOptions};
 use needle::controller::Controller;
 use needle::platform::Platform;
 use needle::simulator::{self, SimulatedPlatform};
-use needle::{AppWindow, AreaState, Data, DataActivity, DataConfirm, DataProblem, Prefs};
+use needle::{AppWindow, AreaState, Choice, Data, DataActivity, DataConfirm, DataProblem, Prefs};
+use needle_core::locale::LANGUAGES;
 use slint::{ComponentHandle, Model};
 
 /// Runs the event loop for a while, so that the reports of the worker thread arrive.
@@ -208,6 +209,34 @@ fn areas_are_listed_downloaded_shared_and_deleted() {
     data.invoke_accept();
     assert_eq!(files(&blocks).len(), 2);
     assert_eq!(mine(&data), ["Quarry County"]);
+
+    // The lists follow the alphabet of the language of the app. In French an accent leaves a
+    // name in its place; in Turkish "ç" is a letter of its own, between "c" and "d".
+    let choose = |tag: &str| {
+        let position = LANGUAGES.iter().position(|language| language.tag == tag);
+        // Position 0 follows the device.
+        prefs.invoke_set_choice(
+            Choice::Language,
+            i32::try_from(position.unwrap()).unwrap() + 1,
+        );
+    };
+    let shown = |data: &Data<'_>| -> Vec<String> {
+        let rows = data.get_rows();
+        rows.iter().map(|row| row.name.into()).collect()
+    };
+    data.invoke_download("demo/hills".into());
+    data.invoke_accept();
+    wait(&data);
+    assert_eq!(shown(&data), ["Coastland", "Hillmark"]);
+    assert_eq!(mine(&data), ["Hillmark", "Quarry County"]);
+    choose("fr");
+    assert_eq!(shown(&data), ["Éperon", "Littoral"]);
+    assert_eq!(mine(&data), ["Éperon", "Grandes Carrières"]);
+    choose("tr");
+    assert_eq!(shown(&data), ["Çakıllı Kıyı", "Dağ Ülkesi"]);
+    assert_eq!(mine(&data), ["Dağ Ülkesi", "Taş Ocağı"]);
+    choose("en");
+    assert_eq!(shown(&data), ["Coastland", "Hillmark"]);
 
     data.invoke_remove_all();
     assert_eq!(data.get_confirm(), DataConfirm::RemoveAll);

@@ -5,6 +5,7 @@
 //! milliseconds on a monotonic clock unless a name says otherwise.
 
 pub mod alert;
+pub mod collate;
 pub mod dashboard;
 pub mod filter;
 pub mod fix;

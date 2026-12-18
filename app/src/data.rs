@@ -12,6 +12,7 @@ use std::sync::{Arc, Mutex, PoisonError};
 use std::thread;
 use std::time::{Duration, Instant};
 
+use needle_core::collate::sort_key;
 use needle_core::packages::{
     AreaStatus, DataError, InstallPlan, Installed, Job, Manifest, ManifestError, NetError,
     Progress, Store, Transport, UpdatePlan, area_bytes, area_status, fetch_manifest, install,
@@ -634,7 +635,8 @@ impl DataManager {
 }
 
 impl State {
-    /// The areas to show: the search results, or the content of the open area.
+    /// The areas to show: the search results, or the content of the open area, in the
+    /// alphabetical order of the user's language.
     fn rows(&self, manifest: &Manifest) -> Vec<AreaRow> {
         let searching = !self.query.is_empty();
         let areas = if searching {
@@ -651,7 +653,7 @@ impl State {
             .into_iter()
             .map(|area| self.row(manifest, area, searching))
             .collect();
-        rows.sort_by_cached_key(|row| row.name.to_lowercase());
+        rows.sort_by_cached_key(|row| sort_key(&row.name, &self.language));
         rows
     }
 
@@ -685,7 +687,7 @@ impl State {
                 }
             })
             .collect();
-        rows.sort_by_cached_key(|row| row.name.to_lowercase());
+        rows.sort_by_cached_key(|row| sort_key(&row.name, &self.language));
         rows
     }
 

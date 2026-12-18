@@ -274,7 +274,7 @@ pub fn demo_downloads() -> Vec<(String, Vec<u8>)> {
         blocks: blocks.to_vec(),
     };
     let coast = Some("demo/coast");
-    let areas = [
+    let mut areas = [
         area("demo", None, "Demoland", AreaKind::Continent, &[]),
         area(
             "demo/coast",
@@ -305,6 +305,20 @@ pub fn demo_downloads() -> Vec<(String, Vec<u8>)> {
             &[1, 2],
         ),
     ];
+    // Names in two other languages, as real lists have: a list is then sorted in the alphabet
+    // of the language it is shown in.
+    let translations = [
+        ("demo/coast", "Littoral", "Çakıllı Kıyı"),
+        ("demo/coast/harbour", "Port-Neuf", "Liman İlçesi"),
+        ("demo/coast/quarry", "Grandes Carrières", "Taş Ocağı"),
+        ("demo/hills", "Éperon", "Dağ Ülkesi"),
+    ];
+    for (id, french, turkish) in translations {
+        for area in areas.iter_mut().filter(|area| area.id == id) {
+            area.names.insert("fr".to_owned(), french.to_owned());
+            area.names.insert("tr".to_owned(), turkish.to_owned());
+        }
+    }
     let manifest = write_manifest(
         "2026-01-01",
         "Fictional data for the simulator",

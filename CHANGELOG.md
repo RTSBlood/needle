@@ -6,6 +6,14 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+### Fixed
+
+- Offline data: the lists of areas follow the alphabet of the language of the app. Accents and
+  capital letters no longer send a name after the others ("Éthiopie" stands with the names in
+  E), Turkish and Spanish keep the letters of their alphabets at their place, and the names in
+  the script of the language come before those left in Latin letters. Chinese characters are
+  still in the order of their codes.
+
 ## [0.1.1] - 2026-12-17
 
 ### Changed
